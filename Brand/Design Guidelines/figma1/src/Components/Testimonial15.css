@@ -1,0 +1,306 @@
+
+.Testimonial15_Testimonial15 {
+	position: relative;
+	left: 0px;
+	top: 0px;
+	margin: auto;
+	width: 100%;
+	height: 100vh;
+	overflow: auto;
+	display: flex;
+	flex-direction: column;
+	padding-top: 112px;
+	padding-right: 64px;
+	padding-bottom: 112px;
+	padding-left: 64px;
+	box-sizing: border-box;
+	align-items: center;
+	background: rgba(249,248,244,1.00);
+}
+.Testimonial15_Testimonial15 .Content {
+	position: relative;
+	flex: none;
+	margin-bottom: 24px;
+	width: 1312px;
+	height: 640px;
+	display: flex;
+	box-sizing: border-box;
+	align-items: center;
+}
+.Testimonial15_Testimonial15 .Content .PlaceholderImage {
+	position: relative;
+	flex: none;
+	margin-right: 80px;
+	width: 616px;
+	height: 640px;
+	object-fit: cover;
+	overflow: hidden;
+}
+.Testimonial15_Testimonial15 .Content .Content_1 {
+	position: relative;
+	flex: none;
+	margin-right: 80px;
+	width: 616px;
+	height: 313.888916015625px;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+}
+.Testimonial15_Testimonial15 .Content .Content_1 .Stars {
+	position: relative;
+	flex: none;
+	margin-bottom: 32px;
+	width: 115.999755859375px;
+	height: 18.8889102935791px;
+	display: flex;
+	box-sizing: border-box;
+}
+.Testimonial15_Testimonial15 .Content .Content_1 .Stars .Vector {
+	position: relative;
+	flex: none;
+	margin-right: 4px;
+	width: 17.241372846664632%;
+	height: 100%;
+}
+.Testimonial15_Testimonial15 .Content .Content_1 .Stars .Vector_1 {
+	position: relative;
+	flex: none;
+	margin-right: 4px;
+	width: 17.241372846664632%;
+	height: 100%;
+}
+.Testimonial15_Testimonial15 .Content .Content_1 .Stars .Vector_2 {
+	position: relative;
+	flex: none;
+	margin-right: 4px;
+	width: 17.241372846664632%;
+	height: 100%;
+}
+.Testimonial15_Testimonial15 .Content .Content_1 .Stars .Vector_3 {
+	position: relative;
+	flex: none;
+	margin-right: 4px;
+	width: 17.241372846664632%;
+	height: 100%;
+}
+.Testimonial15_Testimonial15 .Content .Content_1 .Stars .Vector_4 {
+	position: relative;
+	flex: none;
+	margin-right: 4px;
+	width: 17.241372846664632%;
+	height: 100%;
+}
+.Testimonial15_Testimonial15 .Content .Content_1 .LoremipsumdolorsitametconsecteturadipiscingelitSuspendissevariusenimineroselementumtristiqueDuiscursusmiquisviverraornareerosdolorinterdumnullautcommododiamliberovitaeerat {
+	position: relative;
+	flex: none;
+	margin-bottom: 32px;
+	height: 170px;
+	align-self: stretch;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 24px;
+	font-weight: 700;
+	line-height: 33.599998474121094px;
+}
+.Testimonial15_Testimonial15 .Content .Content_1 .Avatar {
+	position: relative;
+	flex: none;
+	margin-bottom: 32px;
+	width: 362px;
+	height: 61px;
+	display: flex;
+	box-sizing: border-box;
+	align-items: center;
+}
+.Testimonial15_Testimonial15 .Content .Content_1 .Avatar .AvatarContent {
+	position: relative;
+	flex: none;
+	margin-right: 20px;
+	width: 202px;
+	height: 48px;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+}
+.Testimonial15_Testimonial15 .Content .Content_1 .Avatar .AvatarContent .NameSurname {
+	position: relative;
+	flex: none;
+	margin-bottom: NaNpx;
+	width: 128px;
+	height: 24px;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 600;
+	line-height: 24px;
+}
+.Testimonial15_Testimonial15 .Content .Content_1 .Avatar .AvatarContent .PositionCompanyname {
+	position: relative;
+	flex: none;
+	margin-bottom: NaNpx;
+	width: 202px;
+	height: 24px;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 400;
+	line-height: 24px;
+}
+.Testimonial15_Testimonial15 .Content .Content_1 .Avatar .Divider {
+	position: relative;
+	flex: none;
+	margin-right: 20px;
+	width: 0.0000026663947210181504px;
+	height: 61px;
+	border: 1px solid rgba(55.25000050663948,55.25000050663948,55.25000050663948,1);
+}
+.Testimonial15_Testimonial15 .Content .Content_1 .Avatar .WebflowBlack {
+	position: relative;
+	flex: none;
+	margin-right: 20px;
+	width: 120px;
+	height: 48px;
+}
+.Testimonial15_Testimonial15 .Content .Content_1 .Avatar .WebflowBlack .Vector_5 {
+	position: absolute;
+	left: 3px;
+	top: 9.75px;
+	width: 95%;
+	height: 59.74609057108561%;
+}
+.Testimonial15_Testimonial15 .Content_2 {
+	position: relative;
+	flex: none;
+	margin-bottom: 24px;
+	width: 1312px;
+	height: 48px;
+	display: flex;
+	box-sizing: border-box;
+	justify-content: space-between;
+	align-items: center;
+}
+.Testimonial15_Testimonial15 .Content_2 .SliderDots {
+	position: relative;
+	flex: none;
+	width: 72px;
+	height: 8px;
+	display: flex;
+	box-sizing: border-box;
+}
+.Testimonial15_Testimonial15 .Content_2 .SliderDots .Dot {
+	position: relative;
+	flex: none;
+	margin-right: 8px;
+	width: 11.11111111111111%;
+	height: 100%;
+	background: rgba(55,55,55,1.00);
+	border-radius: 50%;
+}
+.Testimonial15_Testimonial15 .Content_2 .SliderDots .Dot_1 {
+	position: relative;
+	flex: none;
+	margin-right: 8px;
+	width: 11.11111111111111%;
+	height: 100%;
+	background: rgba(141,141,141,1.00);
+	border-radius: 50%;
+}
+.Testimonial15_Testimonial15 .Content_2 .SliderDots .Dot_2 {
+	position: relative;
+	flex: none;
+	margin-right: 8px;
+	width: 11.11111111111111%;
+	height: 100%;
+	background: rgba(141,141,141,1.00);
+	border-radius: 50%;
+}
+.Testimonial15_Testimonial15 .Content_2 .SliderDots .Dot_3 {
+	position: relative;
+	flex: none;
+	margin-right: 8px;
+	width: 11.11111111111111%;
+	height: 100%;
+	background: rgba(141,141,141,1.00);
+	border-radius: 50%;
+}
+.Testimonial15_Testimonial15 .Content_2 .SliderDots .Dot_4 {
+	position: relative;
+	flex: none;
+	margin-right: 8px;
+	width: 11.11111111111111%;
+	height: 100%;
+	background: rgba(141,141,141,1.00);
+	border-radius: 50%;
+}
+.Testimonial15_Testimonial15 .Content_2 .SliderButtons {
+	position: relative;
+	flex: none;
+	width: 111px;
+	height: 48px;
+	display: flex;
+	box-sizing: border-box;
+}
+.Testimonial15_Testimonial15 .Content_2 .SliderButtons .Button {
+	position: relative;
+	flex: none;
+	margin-right: 15px;
+	width: 48px;
+	height: 48px;
+	display: flex;
+	padding-top: 12px;
+	padding-right: 12px;
+	padding-bottom: 12px;
+	padding-left: 12px;
+	box-sizing: border-box;
+	justify-content: center;
+	align-items: center;
+	border-radius: 50px;
+	border: 1px solid rgba(55.25000050663948,55.25000050663948,55.25000050663948,1);
+	box-sizing: border-box;
+}
+.Testimonial15_Testimonial15 .Content_2 .SliderButtons .Button .Icon {
+	position: relative;
+	flex: none;
+	margin-right: 8px;
+	width: 24px;
+	height: 24px;
+}
+.Testimonial15_Testimonial15 .Content_2 .SliderButtons .Button .Icon .Vector_6 {
+	position: absolute;
+	left: 4px;
+	top: 4px;
+	width: 66.66666666666666%;
+	height: 66.66666666666666%;
+}
+.Testimonial15_Testimonial15 .Content_2 .SliderButtons .Button_1 {
+	position: relative;
+	flex: none;
+	margin-right: 15px;
+	width: 48px;
+	height: 48px;
+	display: flex;
+	padding-top: 12px;
+	padding-right: 12px;
+	padding-bottom: 12px;
+	padding-left: 12px;
+	box-sizing: border-box;
+	justify-content: center;
+	align-items: center;
+	border-radius: 50px;
+	border: 1px solid rgba(55.25000050663948,55.25000050663948,55.25000050663948,1);
+	box-sizing: border-box;
+}
+.Testimonial15_Testimonial15 .Content_2 .SliderButtons .Button_1 .Icon_1 {
+	position: relative;
+	flex: none;
+	margin-right: 8px;
+	width: 24px;
+	height: 24px;
+}
+.Testimonial15_Testimonial15 .Content_2 .SliderButtons .Button_1 .Icon_1 .Vector_7 {
+	position: absolute;
+	left: 4px;
+	top: 4px;
+	width: 66.66666666666666%;
+	height: 66.66666666666666%;
+}

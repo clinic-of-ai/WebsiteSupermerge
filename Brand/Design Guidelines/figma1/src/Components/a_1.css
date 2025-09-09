@@ -1,0 +1,67 @@
+
+.a_1_a {
+	position: relative;
+	left: 0px;
+	top: 0px;
+	margin: auto;
+	width: 100%;
+	height: 100vh;
+	overflow: auto;
+	display: flex;
+	padding-top: 57.92px;
+	padding-right: 72.4px;
+	padding-bottom: 57.92px;
+	padding-left: 217.20000000000002px;
+	box-sizing: border-box;
+	align-items: center;
+	background: rgba(239,245,240,1.00);
+	border-radius: 695.04px;
+}
+.a_1_a .Seemore {
+	position: relative;
+	flex: none;
+	margin-right: 311.32px;
+	width: 579.2px;
+	height: 144.8px;
+	display: flex;
+	justify-content: center;
+	text-align: center;
+	align-items: center;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 125.00439544677735px;
+	font-weight: 500;
+	line-height: 144.8px;
+}
+.a_1_a .div {
+	position: relative;
+	flex: none;
+	margin-right: 311.32px;
+	width: 260.64px;
+	height: 260.64px;
+	background: rgba(255,255,255,1.00);
+}
+.a_1_a .div ._640120add2569eeddbf10c4e_arrowblacksvg {
+	position: absolute;
+	left: 331.8333333333333%;
+	top: 362%;
+	transform: translate(-50%, -50%);
+	width: 130.32px;
+	height: 130.32px;
+	display: flex;
+	box-sizing: border-box;
+}
+.a_1_a .div ._640120add2569eeddbf10c4e_arrowblacksvg ._640120add2569eeddbf10c4e_arrowblacksvg_1 {
+	position: relative;
+	flex: none;
+	margin-right: NaNpx;
+	width: 130.32px;
+	height: 130.32px;
+}
+.a_1_a .div ._640120add2569eeddbf10c4e_arrowblacksvg ._640120add2569eeddbf10c4e_arrowblacksvg_1 .Vector {
+	position: absolute;
+	left: 9.05px;
+	top: 11.977109375px;
+	width: 86.1109733581543%;
+	height: 81.61819246080186%;
+}

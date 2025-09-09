@@ -1,0 +1,31 @@
+
+.graphic1_graphic1 {
+	position: relative;
+	left: 0px;
+	top: 0px;
+	margin: auto;
+	width: 100%;
+	height: 100vh;
+	overflow: auto;
+}
+.graphic1_graphic1 .graphic {
+	position: absolute;
+	left: 0px;
+	top: 0px;
+	width: 100.00103936679122%;
+	height: 100.00105042388473%;
+}
+.graphic1_graphic1 .graphic .Path1542 {
+	position: absolute;
+	left: 0px;
+	top: 143.76658203125px;
+	width: 100%;
+	height: 90.01653902676264%;
+}
+.graphic1_graphic1 .graphic .Path1543 {
+	position: absolute;
+	left: 177.007763671875px;
+	top: 0px;
+	width: 50.98827827584552%;
+	height: 51.19597242964805%;
+}

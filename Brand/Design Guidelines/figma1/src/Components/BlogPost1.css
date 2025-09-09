@@ -1,0 +1,1048 @@
+
+.BlogPost1_BlogPost1 {
+	position: relative;
+	left: 0px;
+	top: 0px;
+	margin: auto;
+	width: 100%;
+	height: 100vh;
+	overflow: auto;
+	display: flex;
+	flex-direction: column;
+	padding-top: 112px;
+	padding-right: 64px;
+	padding-bottom: 112px;
+	padding-left: 64px;
+	box-sizing: border-box;
+	justify-content: center;
+	align-items: center;
+	background: rgba(249,248,244,1.00);
+}
+.BlogPost1_BlogPost1 .BlogHeader {
+	position: relative;
+	flex: none;
+	margin-bottom: 80px;
+	width: 768px;
+	height: 202px;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+}
+.BlogPost1_BlogPost1 .BlogHeader .Content {
+	position: relative;
+	flex: none;
+	margin-bottom: 48px;
+	height: 106px;
+	align-self: stretch;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+}
+.BlogPost1_BlogPost1 .BlogHeader .Content .Breadcrumbs {
+	position: relative;
+	flex: none;
+	margin-bottom: 24px;
+	width: 144px;
+	height: 24px;
+	display: flex;
+	box-sizing: border-box;
+	align-items: center;
+}
+.BlogPost1_BlogPost1 .BlogHeader .Content .Breadcrumbs .Blog {
+	position: relative;
+	flex: none;
+	margin-right: 8px;
+	width: 35px;
+	height: 24px;
+	display: flex;
+	justify-content: center;
+	text-align: center;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 400;
+	line-height: 24px;
+}
+.BlogPost1_BlogPost1 .BlogHeader .Content .Breadcrumbs .Icon {
+	position: relative;
+	flex: none;
+	margin-right: 8px;
+	width: 16px;
+	height: 16px;
+}
+.BlogPost1_BlogPost1 .BlogHeader .Content .Breadcrumbs .Icon .Vector {
+	position: absolute;
+	left: 6px;
+	top: 3px;
+	width: 31.25%;
+	height: 62.5%;
+}
+.BlogPost1_BlogPost1 .BlogHeader .Content .Breadcrumbs .Category {
+	position: relative;
+	flex: none;
+	margin-right: 8px;
+	width: 77px;
+	height: 24px;
+	display: flex;
+	justify-content: center;
+	text-align: center;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 600;
+	line-height: 24px;
+}
+.BlogPost1_BlogPost1 .BlogHeader .Content .Blogtitleheadingwillgohere {
+	position: relative;
+	flex: none;
+	margin-bottom: 24px;
+	height: 58px;
+	align-self: stretch;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 48px;
+	font-weight: 700;
+	line-height: 57.60000228881836px;
+}
+.BlogPost1_BlogPost1 .BlogHeader .Content_1 {
+	position: relative;
+	flex: none;
+	margin-bottom: 48px;
+	height: 48px;
+	align-self: stretch;
+	display: flex;
+	box-sizing: border-box;
+	justify-content: space-between;
+	align-items: center;
+}
+.BlogPost1_BlogPost1 .BlogHeader .Content_1 .Avatar {
+	position: relative;
+	flex: none;
+	width: 240px;
+	height: 48px;
+	display: flex;
+	box-sizing: border-box;
+	align-items: center;
+}
+.BlogPost1_BlogPost1 .BlogHeader .Content_1 .Avatar .PlaceholderImage {
+	position: relative;
+	flex: none;
+	margin-right: 16px;
+	width: 48px;
+	height: 48px;
+	object-fit: cover;
+	overflow: hidden;
+}
+.BlogPost1_BlogPost1 .BlogHeader .Content_1 .Avatar .Content_2 {
+	position: relative;
+	flex: none;
+	margin-right: 16px;
+	width: 176px;
+	height: 48px;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+}
+.BlogPost1_BlogPost1 .BlogHeader .Content_1 .Avatar .Content_2 .Fullname {
+	position: relative;
+	flex: none;
+	margin-bottom: NaNpx;
+	width: 70px;
+	height: 21px;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 14px;
+	font-weight: 600;
+	line-height: 21px;
+}
+.BlogPost1_BlogPost1 .BlogHeader .Content_1 .Avatar .Content_2 .Time {
+	position: relative;
+	flex: none;
+	margin-bottom: NaNpx;
+	width: 176px;
+	height: 27px;
+	display: flex;
+	box-sizing: border-box;
+	align-items: center;
+}
+.BlogPost1_BlogPost1 .BlogHeader .Content_1 .Avatar .Content_2 .Time ._11Jan2022 {
+	position: relative;
+	flex: none;
+	margin-right: 8px;
+	width: 76px;
+	height: 21px;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 14px;
+	font-weight: 400;
+	line-height: 21px;
+}
+.BlogPost1_BlogPost1 .BlogHeader .Content_1 .Avatar .Content_2 .Time ._ {
+	position: relative;
+	flex: none;
+	margin-right: 8px;
+	width: 8px;
+	height: 27px;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 18px;
+	font-weight: 400;
+	line-height: 27px;
+}
+.BlogPost1_BlogPost1 .BlogHeader .Content_1 .Avatar .Content_2 .Time ._5minread {
+	position: relative;
+	flex: none;
+	margin-right: 8px;
+	width: 76px;
+	height: 21px;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 14px;
+	font-weight: 400;
+	line-height: 21px;
+}
+.BlogPost1_BlogPost1 .BlogHeader .Content_1 .ShareButtons {
+	position: relative;
+	flex: none;
+	width: 152px;
+	height: 32px;
+	display: flex;
+	box-sizing: border-box;
+}
+.BlogPost1_BlogPost1 .BlogHeader .Content_1 .ShareButtons .ShareButton {
+	position: relative;
+	flex: none;
+	margin-right: 8px;
+	width: 32px;
+	height: 32px;
+	display: flex;
+	flex-direction: column;
+	padding-top: 4px;
+	padding-right: 4px;
+	padding-bottom: 4px;
+	padding-left: 4px;
+	box-sizing: border-box;
+	justify-content: center;
+	align-items: center;
+	background: rgba(244,244,244,1.00);
+	border-radius: 64px;
+}
+.BlogPost1_BlogPost1 .BlogHeader .Content_1 .ShareButtons .ShareButton .IconLink {
+	position: relative;
+	flex: none;
+	margin-bottom: NaNpx;
+	width: 24px;
+	height: 24px;
+}
+.BlogPost1_BlogPost1 .BlogHeader .Content_1 .ShareButtons .ShareButton .IconLink .Vector_1 {
+	position: absolute;
+	left: 3px;
+	top: 3px;
+	width: 74.99959468841553%;
+	height: 74.99986489613852%;
+}
+.BlogPost1_BlogPost1 .BlogHeader .Content_1 .ShareButtons .ShareButton_1 {
+	position: relative;
+	flex: none;
+	margin-right: 8px;
+	width: 32px;
+	height: 32px;
+	display: flex;
+	flex-direction: column;
+	padding-top: 4px;
+	padding-right: 4px;
+	padding-bottom: 4px;
+	padding-left: 4px;
+	box-sizing: border-box;
+	justify-content: center;
+	align-items: center;
+	background: rgba(244,244,244,1.00);
+	border-radius: 64px;
+}
+.BlogPost1_BlogPost1 .BlogHeader .Content_1 .ShareButtons .ShareButton_1 .IconLinkedIn {
+	position: relative;
+	flex: none;
+	margin-bottom: NaNpx;
+	width: 24px;
+	height: 24px;
+}
+.BlogPost1_BlogPost1 .BlogHeader .Content_1 .ShareButtons .ShareButton_1 .IconLinkedIn .Vector_2 {
+	position: absolute;
+	left: 3px;
+	top: 3px;
+	width: 75%;
+	height: 75%;
+}
+.BlogPost1_BlogPost1 .BlogHeader .Content_1 .ShareButtons .ShareButton_2 {
+	position: relative;
+	flex: none;
+	margin-right: 8px;
+	width: 32px;
+	height: 32px;
+	display: flex;
+	flex-direction: column;
+	padding-top: 4px;
+	padding-right: 4px;
+	padding-bottom: 4px;
+	padding-left: 4px;
+	box-sizing: border-box;
+	justify-content: center;
+	align-items: center;
+	background: rgba(244,244,244,1.00);
+	border-radius: 64px;
+}
+.BlogPost1_BlogPost1 .BlogHeader .Content_1 .ShareButtons .ShareButton_2 .IconTwitter {
+	position: relative;
+	flex: none;
+	margin-bottom: NaNpx;
+	width: 24px;
+	height: 24px;
+}
+.BlogPost1_BlogPost1 .BlogHeader .Content_1 .ShareButtons .ShareButton_2 .IconTwitter .Vector_3 {
+	position: absolute;
+	left: 3px;
+	top: 4.5px;
+	width: 74.99996821085611%;
+	height: 63.74988158543905%;
+}
+.BlogPost1_BlogPost1 .BlogHeader .Content_1 .ShareButtons .ShareButton_3 {
+	position: relative;
+	flex: none;
+	margin-right: 8px;
+	width: 32px;
+	height: 32px;
+	display: flex;
+	flex-direction: column;
+	padding-top: 4px;
+	padding-right: 4px;
+	padding-bottom: 4px;
+	padding-left: 4px;
+	box-sizing: border-box;
+	justify-content: center;
+	align-items: center;
+	background: rgba(244,244,244,1.00);
+	border-radius: 64px;
+}
+.BlogPost1_BlogPost1 .BlogHeader .Content_1 .ShareButtons .ShareButton_3 .IconFacebook {
+	position: relative;
+	flex: none;
+	margin-bottom: NaNpx;
+	width: 24px;
+	height: 24px;
+}
+.BlogPost1_BlogPost1 .BlogHeader .Content_1 .ShareButtons .ShareButton_3 .IconFacebook .Vector_4 {
+	position: absolute;
+	left: 7px;
+	top: 3px;
+	width: 41.66666666666667%;
+	height: 75%;
+}
+.BlogPost1_BlogPost1 .PlaceholderImage_1 {
+	position: relative;
+	flex: none;
+	margin-bottom: 80px;
+	height: 600px;
+	align-self: stretch;
+	object-fit: cover;
+	overflow: hidden;
+}
+.BlogPost1_BlogPost1 .Content_3 {
+	position: relative;
+	flex: none;
+	margin-bottom: 80px;
+	width: 768px;
+	height: 1951px;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+}
+.BlogPost1_BlogPost1 .Content_3 .Content_4 {
+	position: relative;
+	flex: none;
+	margin-bottom: 48px;
+	width: 768px;
+	height: 1798px;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+}
+.BlogPost1_BlogPost1 .Content_3 .Content_4 .RichText {
+	position: relative;
+	flex: none;
+	margin-bottom: 64px;
+	height: 1659px;
+	align-self: stretch;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+}
+.BlogPost1_BlogPost1 .Content_3 .Content_4 .RichText .Content_5 {
+	position: relative;
+	flex: none;
+	margin-bottom: NaNpx;
+	height: 96px;
+	align-self: stretch;
+	display: flex;
+	flex-direction: column;
+	padding-top: 24px;
+	padding-bottom: 24px;
+	box-sizing: border-box;
+}
+.BlogPost1_BlogPost1 .Content_3 .Content_4 .RichText .Content_5 .Introduction {
+	position: relative;
+	flex: none;
+	margin-bottom: NaNpx;
+	height: 48px;
+	align-self: stretch;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 40px;
+	font-weight: 700;
+	line-height: 48px;
+}
+.BlogPost1_BlogPost1 .Content_3 .Content_4 .RichText .Content_6 {
+	position: relative;
+	flex: none;
+	margin-bottom: NaNpx;
+	height: 88px;
+	align-self: stretch;
+	display: flex;
+	flex-direction: column;
+	padding-bottom: 16px;
+	box-sizing: border-box;
+}
+.BlogPost1_BlogPost1 .Content_3 .Content_4 .RichText .Content_6 .MitinciduntelitidquisqueligulaacdiamametVeletiamsuspendissemorbieleifendfaucibusegetvestibulumfelisDictumquismontessitsitTellusaliquamenimurnaetiamMaurisposuerevulputatearcuametvitaenisitellustinciduntAtfeugiatsapienvariusid {
+	position: relative;
+	flex: none;
+	margin-bottom: NaNpx;
+	height: 72px;
+	align-self: stretch;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 400;
+	line-height: 24px;
+}
+.BlogPost1_BlogPost1 .Content_3 .Content_4 .RichText .Content_7 {
+	position: relative;
+	flex: none;
+	margin-bottom: NaNpx;
+	height: 112px;
+	align-self: stretch;
+	display: flex;
+	flex-direction: column;
+	padding-bottom: 16px;
+	box-sizing: border-box;
+}
+.BlogPost1_BlogPost1 .Content_3 .Content_4 .RichText .Content_7 .EgetquismienimleolaciniapharetrasemperEgetinvolutpatmollisatvolutpatlectusvelitsedauctorPorttitorfamesarcuquisfusceaugueenimQuisathabitantdiamatSuscipittristiquerisusatdonecInturpisveletquamimperdietIpsummolestiealiquetsodalesidestacvolutpat {
+	position: relative;
+	flex: none;
+	margin-bottom: NaNpx;
+	height: 96px;
+	align-self: stretch;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 400;
+	line-height: 24px;
+}
+.BlogPost1_BlogPost1 .Content_3 .Content_4 .RichText .Content_8 {
+	position: relative;
+	flex: none;
+	margin-bottom: NaNpx;
+	height: 533px;
+	align-self: stretch;
+	display: flex;
+	flex-direction: column;
+	padding-top: 48px;
+	padding-bottom: 48px;
+	box-sizing: border-box;
+	align-items: center;
+}
+.BlogPost1_BlogPost1 .Content_3 .Content_4 .RichText .Content_8 .PlaceholderImage_2 {
+	position: relative;
+	flex: none;
+	margin-bottom: 16px;
+	height: 400px;
+	align-self: stretch;
+	object-fit: cover;
+	overflow: hidden;
+}
+.BlogPost1_BlogPost1 .Content_3 .Content_4 .RichText .Content_8 .CaptionFigure {
+	position: relative;
+	flex: none;
+	margin-bottom: 16px;
+	height: 21px;
+	align-self: stretch;
+	display: flex;
+	box-sizing: border-box;
+}
+.BlogPost1_BlogPost1 .Content_3 .Content_4 .RichText .Content_8 .CaptionFigure .Rectangle3 {
+	position: relative;
+	flex: none;
+	margin-right: 8px;
+	height: 21px;
+	align-self: stretch;
+	background: rgba(55,55,55,1.00);
+}
+.BlogPost1_BlogPost1 .Content_3 .Content_4 .RichText .Content_8 .CaptionFigure .Imagecaptiongoeshere {
+	position: relative;
+	flex: none;
+	margin-right: 8px;
+	width: 758px;
+	height: 21px;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 14px;
+	font-weight: 400;
+	line-height: 21px;
+}
+.BlogPost1_BlogPost1 .Content_3 .Content_4 .RichText .Content_9 {
+	position: relative;
+	flex: none;
+	margin-bottom: NaNpx;
+	height: 120px;
+	align-self: stretch;
+	display: flex;
+	flex-direction: column;
+	padding-top: 20px;
+	padding-bottom: 16px;
+	box-sizing: border-box;
+}
+.BlogPost1_BlogPost1 .Content_3 .Content_4 .RichText .Content_9 .DolorenimeutortorurnasedduisnullaAliquamvestibulumnullaodionislvitaeInaliquetpellentesqueaeneanhacvestibulumturpismibibendumdiamTemporintegeraliquaminvitaemalesuadafringilla {
+	position: relative;
+	flex: none;
+	margin-bottom: NaNpx;
+	height: 84px;
+	align-self: stretch;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 20px;
+	font-weight: 700;
+	line-height: 28px;
+}
+.BlogPost1_BlogPost1 .Content_3 .Content_4 .RichText .Content_10 {
+	position: relative;
+	flex: none;
+	margin-bottom: NaNpx;
+	height: 88px;
+	align-self: stretch;
+	display: flex;
+	flex-direction: column;
+	padding-bottom: 16px;
+	box-sizing: border-box;
+}
+.BlogPost1_BlogPost1 .Content_3 .Content_4 .RichText .Content_10 .CollaborativelydeployintuitivepartnershipswhereascustomizedemarketsEnergisticallymaintainperformancebasedstrategicthemeareaswhereasjustintimemethodologiesPhosfluorescentlydrivefunctionalizedintellectualcapitaland {
+	position: relative;
+	flex: none;
+	margin-bottom: NaNpx;
+	height: 72px;
+	align-self: stretch;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 400;
+	line-height: 24px;
+}
+.BlogPost1_BlogPost1 .Content_3 .Content_4 .RichText .Content_11 {
+	position: relative;
+	flex: none;
+	margin-bottom: NaNpx;
+	height: 136px;
+	align-self: stretch;
+	display: flex;
+	padding-top: 20px;
+	padding-bottom: 32px;
+	box-sizing: border-box;
+}
+.BlogPost1_BlogPost1 .Content_3 .Content_4 .RichText .Content_11 .Figure {
+	position: relative;
+	flex: none;
+	margin-right: NaNpx;
+	width: 768px;
+	height: 84px;
+	display: flex;
+	box-sizing: border-box;
+	background: rgba(255,255,255,0.00);
+}
+.BlogPost1_BlogPost1 .Content_3 .Content_4 .RichText .Content_11 .Figure .Divider {
+	position: relative;
+	flex: none;
+	margin-right: 24px;
+	height: 84px;
+	align-self: stretch;
+	background: rgba(55,55,55,1.00);
+}
+.BlogPost1_BlogPost1 .Content_3 .Content_4 .RichText .Content_11 .Figure .IpsumsitmattisnullaquamnullaGravidaidgravidaacenimmaurisidNonpellentesquecongueegetconsecteturturpisSapiendictummolestiesemtemporDiamelitorcitinciduntaeneantempus {
+	position: relative;
+	flex: none;
+	margin-right: 24px;
+	width: 742px;
+	height: 84px;
+	color: rgba(55,55,55,1.00);
+	font-family: Inter;
+	font-size: 20px;
+	font-weight: 400;
+	font-style: italic;
+	line-height: 28px;
+}
+.BlogPost1_BlogPost1 .Content_3 .Content_4 .RichText .Content_12 {
+	position: relative;
+	flex: none;
+	margin-bottom: NaNpx;
+	height: 112px;
+	align-self: stretch;
+	display: flex;
+	flex-direction: column;
+	padding-bottom: 16px;
+	box-sizing: border-box;
+}
+.BlogPost1_BlogPost1 .Content_3 .Content_4 .RichText .Content_12 .TristiqueodiosenectusnamposuereornareleometusultriciesBlanditduisultriciesvulputatemorbifeugiatcrasplaceratelitAliquamtellusloremsedacMontessedmattispellentesquesuscipitaccumsanCursusviverraaeneanmagnarisuselementumfaucibusmolestiepellentesqueArcuultriciessedmaurisvestibulum {
+	position: relative;
+	flex: none;
+	margin-bottom: NaNpx;
+	height: 96px;
+	align-self: stretch;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 400;
+	line-height: 24px;
+}
+.BlogPost1_BlogPost1 .Content_3 .Content_4 .RichText .Content_13 {
+	position: relative;
+	flex: none;
+	margin-bottom: NaNpx;
+	height: 86px;
+	align-self: stretch;
+	display: flex;
+	flex-direction: column;
+	padding-top: 24px;
+	padding-bottom: 20px;
+	box-sizing: border-box;
+}
+.BlogPost1_BlogPost1 .Content_3 .Content_4 .RichText .Content_13 .Conclusion {
+	position: relative;
+	flex: none;
+	margin-bottom: NaNpx;
+	height: 42px;
+	align-self: stretch;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 32px;
+	font-weight: 700;
+	line-height: 41.599998474121094px;
+}
+.BlogPost1_BlogPost1 .Content_3 .Content_4 .RichText .Content_14 {
+	position: relative;
+	flex: none;
+	margin-bottom: NaNpx;
+	height: 88px;
+	align-self: stretch;
+	display: flex;
+	flex-direction: column;
+	padding-bottom: 16px;
+	box-sizing: border-box;
+}
+.BlogPost1_BlogPost1 .Content_3 .Content_4 .RichText .Content_14 .MorbisedimperdietinipsumadipiscingelitduilectusTellusidscelerisqueestultriciesultriciesDuisestsitsedleonislblanditelitsagittisQuisquetristiqueconsequatquamsedNislatscelerisqueametnullapurushabitasse {
+	position: relative;
+	flex: none;
+	margin-bottom: NaNpx;
+	height: 72px;
+	align-self: stretch;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 400;
+	line-height: 24px;
+}
+.BlogPost1_BlogPost1 .Content_3 .Content_4 .RichText .Content_15 {
+	position: relative;
+	flex: none;
+	margin-bottom: NaNpx;
+	height: 88px;
+	align-self: stretch;
+	display: flex;
+	flex-direction: column;
+	padding-bottom: 16px;
+	box-sizing: border-box;
+}
+.BlogPost1_BlogPost1 .Content_3 .Content_4 .RichText .Content_15 .NuncsedfaucibusbibendumfeugiatsedinterdumIpsumegestascondimentummimassaIntinciduntpharetraconsectetursedduisfacilisismetusEtiamegestasinnecsedetQuislobortisatsitdictumegetnibhtortorcommodocursus {
+	position: relative;
+	flex: none;
+	margin-bottom: NaNpx;
+	height: 72px;
+	align-self: stretch;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 400;
+	line-height: 24px;
+}
+.BlogPost1_BlogPost1 .Content_3 .Content_4 .RichText .Content_16 {
+	position: relative;
+	flex: none;
+	margin-bottom: NaNpx;
+	height: 112px;
+	align-self: stretch;
+	display: flex;
+	flex-direction: column;
+	padding-bottom: 16px;
+	box-sizing: border-box;
+}
+.BlogPost1_BlogPost1 .Content_3 .Content_4 .RichText .Content_16 .OdiofelissagittismorbifeugiattortorvitaefeugiatfuscealiquetNamelementumurnanisialiqueteratdolorenimOrnareidmorbiegetipsumAliquamsenectusnequeutidegetconsecteturdictumDonecposuerepharetraodioconsequatscelerisqueetnunctortorNullaadipiscingerataeratCondimentumloremposueregravidaenimposuerecursusdiam {
+	position: relative;
+	flex: none;
+	margin-bottom: NaNpx;
+	height: 96px;
+	align-self: stretch;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 400;
+	line-height: 24px;
+}
+.BlogPost1_BlogPost1 .Content_3 .Content_4 .Content_17 {
+	position: relative;
+	flex: none;
+	margin-bottom: 64px;
+	height: 75px;
+	align-self: stretch;
+	display: flex;
+	box-sizing: border-box;
+	justify-content: space-between;
+	align-items: flex-end;
+}
+.BlogPost1_BlogPost1 .Content_3 .Content_4 .Content_17 .Share {
+	position: relative;
+	flex: none;
+	width: 152px;
+	height: 75px;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+}
+.BlogPost1_BlogPost1 .Content_3 .Content_4 .Content_17 .Share .Sharethispost {
+	position: relative;
+	flex: none;
+	margin-bottom: 16px;
+	height: 27px;
+	align-self: stretch;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 18px;
+	font-weight: 600;
+	line-height: 27px;
+}
+.BlogPost1_BlogPost1 .Content_3 .Content_4 .Content_17 .Share .ShareButtons_1 {
+	position: relative;
+	flex: none;
+	margin-bottom: 16px;
+	width: 152px;
+	height: 32px;
+	display: flex;
+	box-sizing: border-box;
+}
+.BlogPost1_BlogPost1 .Content_3 .Content_4 .Content_17 .Share .ShareButtons_1 .ShareButton_4 {
+	position: relative;
+	flex: none;
+	margin-right: 8px;
+	width: 32px;
+	height: 32px;
+	display: flex;
+	flex-direction: column;
+	padding-top: 4px;
+	padding-right: 4px;
+	padding-bottom: 4px;
+	padding-left: 4px;
+	box-sizing: border-box;
+	justify-content: center;
+	align-items: center;
+	background: rgba(244,244,244,1.00);
+	border-radius: 64px;
+}
+.BlogPost1_BlogPost1 .Content_3 .Content_4 .Content_17 .Share .ShareButtons_1 .ShareButton_4 .IconLink_1 {
+	position: relative;
+	flex: none;
+	margin-bottom: NaNpx;
+	width: 24px;
+	height: 24px;
+}
+.BlogPost1_BlogPost1 .Content_3 .Content_4 .Content_17 .Share .ShareButtons_1 .ShareButton_4 .IconLink_1 .Vector_5 {
+	position: absolute;
+	left: 3px;
+	top: 3px;
+	width: 74.99959468841553%;
+	height: 74.99986489613852%;
+}
+.BlogPost1_BlogPost1 .Content_3 .Content_4 .Content_17 .Share .ShareButtons_1 .ShareButton_5 {
+	position: relative;
+	flex: none;
+	margin-right: 8px;
+	width: 32px;
+	height: 32px;
+	display: flex;
+	flex-direction: column;
+	padding-top: 4px;
+	padding-right: 4px;
+	padding-bottom: 4px;
+	padding-left: 4px;
+	box-sizing: border-box;
+	justify-content: center;
+	align-items: center;
+	background: rgba(244,244,244,1.00);
+	border-radius: 64px;
+}
+.BlogPost1_BlogPost1 .Content_3 .Content_4 .Content_17 .Share .ShareButtons_1 .ShareButton_5 .IconLinkedIn_1 {
+	position: relative;
+	flex: none;
+	margin-bottom: NaNpx;
+	width: 24px;
+	height: 24px;
+}
+.BlogPost1_BlogPost1 .Content_3 .Content_4 .Content_17 .Share .ShareButtons_1 .ShareButton_5 .IconLinkedIn_1 .Vector_6 {
+	position: absolute;
+	left: 3px;
+	top: 3px;
+	width: 75%;
+	height: 75%;
+}
+.BlogPost1_BlogPost1 .Content_3 .Content_4 .Content_17 .Share .ShareButtons_1 .ShareButton_6 {
+	position: relative;
+	flex: none;
+	margin-right: 8px;
+	width: 32px;
+	height: 32px;
+	display: flex;
+	flex-direction: column;
+	padding-top: 4px;
+	padding-right: 4px;
+	padding-bottom: 4px;
+	padding-left: 4px;
+	box-sizing: border-box;
+	justify-content: center;
+	align-items: center;
+	background: rgba(244,244,244,1.00);
+	border-radius: 64px;
+}
+.BlogPost1_BlogPost1 .Content_3 .Content_4 .Content_17 .Share .ShareButtons_1 .ShareButton_6 .IconTwitter_1 {
+	position: relative;
+	flex: none;
+	margin-bottom: NaNpx;
+	width: 24px;
+	height: 24px;
+}
+.BlogPost1_BlogPost1 .Content_3 .Content_4 .Content_17 .Share .ShareButtons_1 .ShareButton_6 .IconTwitter_1 .Vector_7 {
+	position: absolute;
+	left: 2.9990234375px;
+	top: 4.5px;
+	width: 74.99996821085611%;
+	height: 63.74988158543905%;
+}
+.BlogPost1_BlogPost1 .Content_3 .Content_4 .Content_17 .Share .ShareButtons_1 .ShareButton_7 {
+	position: relative;
+	flex: none;
+	margin-right: 8px;
+	width: 32px;
+	height: 32px;
+	display: flex;
+	flex-direction: column;
+	padding-top: 4px;
+	padding-right: 4px;
+	padding-bottom: 4px;
+	padding-left: 4px;
+	box-sizing: border-box;
+	justify-content: center;
+	align-items: center;
+	background: rgba(244,244,244,1.00);
+	border-radius: 64px;
+}
+.BlogPost1_BlogPost1 .Content_3 .Content_4 .Content_17 .Share .ShareButtons_1 .ShareButton_7 .IconFacebook_1 {
+	position: relative;
+	flex: none;
+	margin-bottom: NaNpx;
+	width: 24px;
+	height: 24px;
+}
+.BlogPost1_BlogPost1 .Content_3 .Content_4 .Content_17 .Share .ShareButtons_1 .ShareButton_7 .IconFacebook_1 .Vector_8 {
+	position: absolute;
+	left: 7px;
+	top: 3px;
+	width: 41.66666666666667%;
+	height: 75%;
+}
+.BlogPost1_BlogPost1 .Content_3 .Content_4 .Content_17 .Tags {
+	position: relative;
+	flex: none;
+	width: 332px;
+	height: 29px;
+	display: flex;
+	box-sizing: border-box;
+}
+.BlogPost1_BlogPost1 .Content_3 .Content_4 .Content_17 .Tags .Tag {
+	position: relative;
+	flex: none;
+	margin-right: 8px;
+	width: 74px;
+	height: 29px;
+	display: flex;
+	padding-top: 4px;
+	padding-right: 8px;
+	padding-bottom: 4px;
+	padding-left: 8px;
+	box-sizing: border-box;
+	background: rgba(244,244,244,1.00);
+}
+.BlogPost1_BlogPost1 .Content_3 .Content_4 .Content_17 .Tags .Tag .Tagone {
+	position: relative;
+	flex: none;
+	margin-right: NaNpx;
+	width: 58px;
+	height: 21px;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 14px;
+	font-weight: 600;
+	line-height: 21px;
+}
+.BlogPost1_BlogPost1 .Content_3 .Content_4 .Content_17 .Tags .Tag_1 {
+	position: relative;
+	flex: none;
+	margin-right: 8px;
+	width: 73px;
+	height: 29px;
+	display: flex;
+	padding-top: 4px;
+	padding-right: 8px;
+	padding-bottom: 4px;
+	padding-left: 8px;
+	box-sizing: border-box;
+	background: rgba(244,244,244,1.00);
+}
+.BlogPost1_BlogPost1 .Content_3 .Content_4 .Content_17 .Tags .Tag_1 .Tagtwo {
+	position: relative;
+	flex: none;
+	margin-right: NaNpx;
+	width: 57px;
+	height: 21px;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 14px;
+	font-weight: 600;
+	line-height: 21px;
+}
+.BlogPost1_BlogPost1 .Content_3 .Content_4 .Content_17 .Tags .Tag_2 {
+	position: relative;
+	flex: none;
+	margin-right: 8px;
+	width: 85px;
+	height: 29px;
+	display: flex;
+	padding-top: 4px;
+	padding-right: 8px;
+	padding-bottom: 4px;
+	padding-left: 8px;
+	box-sizing: border-box;
+	background: rgba(244,244,244,1.00);
+}
+.BlogPost1_BlogPost1 .Content_3 .Content_4 .Content_17 .Tags .Tag_2 .Tagthree {
+	position: relative;
+	flex: none;
+	margin-right: NaNpx;
+	width: 69px;
+	height: 21px;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 14px;
+	font-weight: 600;
+	line-height: 21px;
+}
+.BlogPost1_BlogPost1 .Content_3 .Content_4 .Content_17 .Tags .Tag_3 {
+	position: relative;
+	flex: none;
+	margin-right: 8px;
+	width: 76px;
+	height: 29px;
+	display: flex;
+	padding-top: 4px;
+	padding-right: 8px;
+	padding-bottom: 4px;
+	padding-left: 8px;
+	box-sizing: border-box;
+	background: rgba(244,244,244,1.00);
+}
+.BlogPost1_BlogPost1 .Content_3 .Content_4 .Content_17 .Tags .Tag_3 .Tagfour {
+	position: relative;
+	flex: none;
+	margin-right: NaNpx;
+	width: 60px;
+	height: 21px;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 14px;
+	font-weight: 600;
+	line-height: 21px;
+}
+.BlogPost1_BlogPost1 .Content_3 .Divider_1 {
+	position: relative;
+	flex: none;
+	margin-bottom: 48px;
+	width: 768px;
+	height: 1px;
+	background: rgba(55,55,55,1.00);
+}
+.BlogPost1_BlogPost1 .Content_3 .Avatar_1 {
+	position: relative;
+	flex: none;
+	margin-bottom: 48px;
+	width: 275px;
+	height: 56px;
+	display: flex;
+	box-sizing: border-box;
+	align-items: center;
+}
+.BlogPost1_BlogPost1 .Content_3 .Avatar_1 .AvatarImage {
+	position: relative;
+	flex: none;
+	margin-right: 16px;
+	width: 56px;
+	height: 56px;
+	object-fit: cover;
+	overflow: hidden;
+	border-radius: 50%;
+	background-size: cover;
+}
+.BlogPost1_BlogPost1 .Content_3 .Avatar_1 .AvatarContent {
+	position: relative;
+	flex: none;
+	margin-right: 16px;
+	width: 203px;
+	height: 48px;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+}
+.BlogPost1_BlogPost1 .Content_3 .Avatar_1 .AvatarContent .FullName {
+	position: relative;
+	flex: none;
+	margin-bottom: NaNpx;
+	width: 82px;
+	height: 24px;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 600;
+	line-height: 24px;
+}
+.BlogPost1_BlogPost1 .Content_3 .Avatar_1 .AvatarContent .JobtitleCompanyname {
+	position: relative;
+	flex: none;
+	margin-bottom: NaNpx;
+	width: 203px;
+	height: 24px;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 400;
+	line-height: 24px;
+}

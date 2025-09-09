@@ -1,0 +1,17 @@
+
+.graphic_1_graphic {
+	position: relative;
+	left: 0px;
+	top: 0px;
+	margin: auto;
+	width: 100%;
+	height: 100vh;
+	overflow: auto;
+}
+.graphic_1_graphic .graphic_1 {
+	position: absolute;
+	left: 0px;
+	top: 0px;
+	width: 100.00263662899242%;
+	height: 100.00044878791361%;
+}

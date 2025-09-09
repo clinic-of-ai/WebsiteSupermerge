@@ -1,0 +1,17 @@
+
+.cube_cube {
+	position: relative;
+	left: 0px;
+	top: 0px;
+	margin: auto;
+	width: 100%;
+	height: 100vh;
+	overflow: auto;
+}
+.cube_cube .cube_1 {
+	position: absolute;
+	left: -0.02197265625px;
+	top: 0.00274658203125px;
+	width: 100.00059604644775%;
+	height: 99.99994845003695%;
+}

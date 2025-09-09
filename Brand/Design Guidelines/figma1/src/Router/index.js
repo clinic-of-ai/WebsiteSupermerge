@@ -1,0 +1,289 @@
+import React from 'react';
+import { BrowserRouter as Router, Route, Switch } from 'react-router-dom';
+import HomePage from '../Components/index';
+import Thumbnail from '../Components/thumbnail';
+import Thumbnail_1 from '../Components/thumbnail_1';
+import Group198 from '../Components/Group198';
+import _3 from '../Components/_3';
+import _4 from '../Components/_4';
+import Group202 from '../Components/Group202';
+import _2 from '../Components/_2';
+import Group200 from '../Components/Group200';
+import _1 from '../Components/_1';
+import Group2031 from '../Components/Group2031';
+import _5 from '../Components/_5';
+import Arrowblack from '../Components/arrowblack';
+import Arrowwhite from '../Components/arrowwhite';
+import FAVICON from '../Components/FAVICON';
+import FAVICON_1 from '../Components/FAVICON_1';
+import SHARE from '../Components/SHARE';
+import SHARE_1 from '../Components/SHARE_1';
+import Thumb from '../Components/thumb';
+import Logodarwin from '../Components/logodarwin';
+import Logodarwinwhite from '../Components/logodarwinwhite';
+import Blog35 from '../Components/Blog35';
+import Layout251 from '../Components/Layout251';
+import Layout250 from '../Components/Layout250';
+import Layout25 from '../Components/Layout25';
+import Footer2 from '../Components/Footer2';
+import Row from '../Components/Row';
+import Row_1 from '../Components/Row_1';
+import A from '../Components/a';
+import A_1 from '../Components/a_1';
+import A_2 from '../Components/a_2';
+import Module from '../Components/module';
+import Graphic1 from '../Components/graphic1';
+import Module2 from '../Components/module2';
+import Cube from '../Components/cube';
+import World from '../Components/world';
+import Search from '../Components/search';
+import Graphic from '../Components/graphic';
+import Searchdetailed from '../Components/searchdetailed';
+import Layout238 from '../Components/Layout238';
+import Json from '../Components/json';
+import Json_1 from '../Components/json_1';
+import Documentation from '../Components/Documentation';
+import StyleGuide from '../Components/StyleGuide';
+import Changelog from '../Components/Changelog';
+import Thumbnail from '../Components/Thumbnail';
+import Thumbnail_1 from '../Components/Thumbnail_1';
+import Thumbnail_2 from '../Components/thumbnail_2';
+import Group198_1 from '../Components/Group198_1';
+import _3_1 from '../Components/_3_1';
+import _4_1 from '../Components/_4_1';
+import Group202_1 from '../Components/Group202_1';
+import _2_1 from '../Components/_2_1';
+import Group200_1 from '../Components/Group200_1';
+import _1_1 from '../Components/_1_1';
+import Group2031_1 from '../Components/Group2031_1';
+import _5_1 from '../Components/_5_1';
+import Arrowblack_1 from '../Components/arrowblack_1';
+import Arrowwhite_1 from '../Components/arrowwhite_1';
+import FAVICON_2 from '../Components/FAVICON_2';
+import FAVICON_3 from '../Components/FAVICON_3';
+import SHARE_2 from '../Components/SHARE_2';
+import SHARE_3 from '../Components/SHARE_3';
+import Thumb_1 from '../Components/thumb_1';
+import Logodarwin_1 from '../Components/logodarwin_1';
+import Logodarwinwhite_1 from '../Components/logodarwinwhite_1';
+import Blog35_1 from '../Components/Blog35_1';
+import Layout251_1 from '../Components/Layout251_1';
+import Layout250_1 from '../Components/Layout250_1';
+import Layout25_1 from '../Components/Layout25_1';
+import Footer2_1 from '../Components/Footer2_1';
+import A_3 from '../Components/a_3';
+import A_4 from '../Components/a_4';
+import A_5 from '../Components/a_5';
+import Module_1 from '../Components/module_1';
+import Graphic1_1 from '../Components/graphic1_1';
+import Module2_1 from '../Components/module2_1';
+import Cube_1 from '../Components/cube_1';
+import World_1 from '../Components/world_1';
+import Search_1 from '../Components/search_1';
+import Graphic_1 from '../Components/graphic_1';
+import Searchdetailed_1 from '../Components/searchdetailed_1';
+import Layout238_1 from '../Components/Layout238_1';
+import Layout1 from '../Components/Layout1';
+import Layout251_2 from '../Components/Layout251_2';
+import Layout250_2 from '../Components/Layout250_2';
+import Layout25_2 from '../Components/Layout25_2';
+import Header24 from '../Components/Header24';
+import Navbar5 from '../Components/Navbar5';
+import Navbar3 from '../Components/Navbar3';
+import Navbar2 from '../Components/Navbar2';
+import Navbar1 from '../Components/Navbar1';
+import Footer4 from '../Components/Footer4';
+import Footer3 from '../Components/Footer3';
+import Footer1 from '../Components/Footer1';
+import Header62 from '../Components/Header62';
+import Header44 from '../Components/Header44';
+import Header26 from '../Components/Header26';
+import Header5 from '../Components/Header5';
+import Header1 from '../Components/Header1';
+import Layout250_3 from '../Components/Layout250_3';
+import Layout242 from '../Components/Layout242';
+import Layout239 from '../Components/Layout239';
+import Layout237 from '../Components/Layout237';
+import Layout207 from '../Components/Layout207';
+import Layout192 from '../Components/Layout192';
+import Layout141 from '../Components/Layout141';
+import Layout28 from '../Components/Layout28';
+import Layout1_1 from '../Components/Layout1_1';
+import CTA26 from '../Components/CTA26';
+import CTA8 from '../Components/CTA8';
+import Contact20 from '../Components/Contact20';
+import Contact7 from '../Components/Contact7';
+import Contact6 from '../Components/Contact6';
+import Contact1 from '../Components/Contact1';
+import Gallery21 from '../Components/Gallery21';
+import Gallery10 from '../Components/Gallery10';
+import Gallery7 from '../Components/Gallery7';
+import Gallery3 from '../Components/Gallery3';
+import Pricing18 from '../Components/Pricing18';
+import Pricing11 from '../Components/Pricing11';
+import Pricing5 from '../Components/Pricing5';
+import Testimonial17 from '../Components/Testimonial17';
+import Testimonial15 from '../Components/Testimonial15';
+import Testimonial1 from '../Components/Testimonial1';
+import FAQ6 from '../Components/FAQ6';
+import FAQ1 from '../Components/FAQ1';
+import Logo2 from '../Components/Logo2';
+import Logo1 from '../Components/Logo1';
+import Team8 from '../Components/Team8';
+import Team5 from '../Components/Team5';
+import Blog8 from '../Components/Blog8';
+import Blog5 from '../Components/Blog5';
+import Blog44 from '../Components/Blog44';
+import Blog33 from '../Components/Blog33';
+import BlogPost1 from '../Components/BlogPost1';
+import Banners10 from '../Components/Banners10';
+import Banners7 from '../Components/Banners7';
+import Documentation_1 from '../Components/Documentation_1';
+const RouterDOM = () => {
+	return (
+		<Router>
+			<Switch>
+				<Route exact path="/"><HomePage /></Route>
+				<Route exact path="/thumbnail"><Thumbnail /></Route>
+				<Route exact path="/thumbnail_1"><Thumbnail_1 /></Route>
+				<Route exact path="/group198"><Group198 /></Route>
+				<Route exact path="/_3"><_3 /></Route>
+				<Route exact path="/_4"><_4 /></Route>
+				<Route exact path="/group202"><Group202 /></Route>
+				<Route exact path="/_2"><_2 /></Route>
+				<Route exact path="/group200"><Group200 /></Route>
+				<Route exact path="/_1"><_1 /></Route>
+				<Route exact path="/group2031"><Group2031 /></Route>
+				<Route exact path="/_5"><_5 /></Route>
+				<Route exact path="/arrowblack"><Arrowblack /></Route>
+				<Route exact path="/arrowwhite"><Arrowwhite /></Route>
+				<Route exact path="/favicon"><FAVICON /></Route>
+				<Route exact path="/favicon_1"><FAVICON_1 /></Route>
+				<Route exact path="/share"><SHARE /></Route>
+				<Route exact path="/share_1"><SHARE_1 /></Route>
+				<Route exact path="/thumb"><Thumb /></Route>
+				<Route exact path="/logodarwin"><Logodarwin /></Route>
+				<Route exact path="/logodarwinwhite"><Logodarwinwhite /></Route>
+				<Route exact path="/blog35"><Blog35 /></Route>
+				<Route exact path="/layout251"><Layout251 /></Route>
+				<Route exact path="/layout250"><Layout250 /></Route>
+				<Route exact path="/layout25"><Layout25 /></Route>
+				<Route exact path="/footer2"><Footer2 /></Route>
+				<Route exact path="/row"><Row /></Route>
+				<Route exact path="/row_1"><Row_1 /></Route>
+				<Route exact path="/a"><A /></Route>
+				<Route exact path="/a_1"><A_1 /></Route>
+				<Route exact path="/a_2"><A_2 /></Route>
+				<Route exact path="/module"><Module /></Route>
+				<Route exact path="/graphic1"><Graphic1 /></Route>
+				<Route exact path="/module2"><Module2 /></Route>
+				<Route exact path="/cube"><Cube /></Route>
+				<Route exact path="/world"><World /></Route>
+				<Route exact path="/search"><Search /></Route>
+				<Route exact path="/graphic"><Graphic /></Route>
+				<Route exact path="/searchdetailed"><Searchdetailed /></Route>
+				<Route exact path="/layout238"><Layout238 /></Route>
+				<Route exact path="/json"><Json /></Route>
+				<Route exact path="/json_1"><Json_1 /></Route>
+				<Route exact path="/documentation"><Documentation /></Route>
+				<Route exact path="/styleguide"><StyleGuide /></Route>
+				<Route exact path="/changelog"><Changelog /></Route>
+				<Route exact path="/thumbnail"><Thumbnail /></Route>
+				<Route exact path="/thumbnail_1"><Thumbnail_1 /></Route>
+				<Route exact path="/thumbnail_2"><Thumbnail_2 /></Route>
+				<Route exact path="/group198_1"><Group198_1 /></Route>
+				<Route exact path="/_3_1"><_3_1 /></Route>
+				<Route exact path="/_4_1"><_4_1 /></Route>
+				<Route exact path="/group202_1"><Group202_1 /></Route>
+				<Route exact path="/_2_1"><_2_1 /></Route>
+				<Route exact path="/group200_1"><Group200_1 /></Route>
+				<Route exact path="/_1_1"><_1_1 /></Route>
+				<Route exact path="/group2031_1"><Group2031_1 /></Route>
+				<Route exact path="/_5_1"><_5_1 /></Route>
+				<Route exact path="/arrowblack_1"><Arrowblack_1 /></Route>
+				<Route exact path="/arrowwhite_1"><Arrowwhite_1 /></Route>
+				<Route exact path="/favicon_2"><FAVICON_2 /></Route>
+				<Route exact path="/favicon_3"><FAVICON_3 /></Route>
+				<Route exact path="/share_2"><SHARE_2 /></Route>
+				<Route exact path="/share_3"><SHARE_3 /></Route>
+				<Route exact path="/thumb_1"><Thumb_1 /></Route>
+				<Route exact path="/logodarwin_1"><Logodarwin_1 /></Route>
+				<Route exact path="/logodarwinwhite_1"><Logodarwinwhite_1 /></Route>
+				<Route exact path="/blog35_1"><Blog35_1 /></Route>
+				<Route exact path="/layout251_1"><Layout251_1 /></Route>
+				<Route exact path="/layout250_1"><Layout250_1 /></Route>
+				<Route exact path="/layout25_1"><Layout25_1 /></Route>
+				<Route exact path="/footer2_1"><Footer2_1 /></Route>
+				<Route exact path="/a_3"><A_3 /></Route>
+				<Route exact path="/a_4"><A_4 /></Route>
+				<Route exact path="/a_5"><A_5 /></Route>
+				<Route exact path="/module_1"><Module_1 /></Route>
+				<Route exact path="/graphic1_1"><Graphic1_1 /></Route>
+				<Route exact path="/module2_1"><Module2_1 /></Route>
+				<Route exact path="/cube_1"><Cube_1 /></Route>
+				<Route exact path="/world_1"><World_1 /></Route>
+				<Route exact path="/search_1"><Search_1 /></Route>
+				<Route exact path="/graphic_1"><Graphic_1 /></Route>
+				<Route exact path="/searchdetailed_1"><Searchdetailed_1 /></Route>
+				<Route exact path="/layout238_1"><Layout238_1 /></Route>
+				<Route exact path="/layout1"><Layout1 /></Route>
+				<Route exact path="/layout251_2"><Layout251_2 /></Route>
+				<Route exact path="/layout250_2"><Layout250_2 /></Route>
+				<Route exact path="/layout25_2"><Layout25_2 /></Route>
+				<Route exact path="/header24"><Header24 /></Route>
+				<Route exact path="/navbar5"><Navbar5 /></Route>
+				<Route exact path="/navbar3"><Navbar3 /></Route>
+				<Route exact path="/navbar2"><Navbar2 /></Route>
+				<Route exact path="/navbar1"><Navbar1 /></Route>
+				<Route exact path="/footer4"><Footer4 /></Route>
+				<Route exact path="/footer3"><Footer3 /></Route>
+				<Route exact path="/footer1"><Footer1 /></Route>
+				<Route exact path="/header62"><Header62 /></Route>
+				<Route exact path="/header44"><Header44 /></Route>
+				<Route exact path="/header26"><Header26 /></Route>
+				<Route exact path="/header5"><Header5 /></Route>
+				<Route exact path="/header1"><Header1 /></Route>
+				<Route exact path="/layout250_3"><Layout250_3 /></Route>
+				<Route exact path="/layout242"><Layout242 /></Route>
+				<Route exact path="/layout239"><Layout239 /></Route>
+				<Route exact path="/layout237"><Layout237 /></Route>
+				<Route exact path="/layout207"><Layout207 /></Route>
+				<Route exact path="/layout192"><Layout192 /></Route>
+				<Route exact path="/layout141"><Layout141 /></Route>
+				<Route exact path="/layout28"><Layout28 /></Route>
+				<Route exact path="/layout1_1"><Layout1_1 /></Route>
+				<Route exact path="/cta26"><CTA26 /></Route>
+				<Route exact path="/cta8"><CTA8 /></Route>
+				<Route exact path="/contact20"><Contact20 /></Route>
+				<Route exact path="/contact7"><Contact7 /></Route>
+				<Route exact path="/contact6"><Contact6 /></Route>
+				<Route exact path="/contact1"><Contact1 /></Route>
+				<Route exact path="/gallery21"><Gallery21 /></Route>
+				<Route exact path="/gallery10"><Gallery10 /></Route>
+				<Route exact path="/gallery7"><Gallery7 /></Route>
+				<Route exact path="/gallery3"><Gallery3 /></Route>
+				<Route exact path="/pricing18"><Pricing18 /></Route>
+				<Route exact path="/pricing11"><Pricing11 /></Route>
+				<Route exact path="/pricing5"><Pricing5 /></Route>
+				<Route exact path="/testimonial17"><Testimonial17 /></Route>
+				<Route exact path="/testimonial15"><Testimonial15 /></Route>
+				<Route exact path="/testimonial1"><Testimonial1 /></Route>
+				<Route exact path="/faq6"><FAQ6 /></Route>
+				<Route exact path="/faq1"><FAQ1 /></Route>
+				<Route exact path="/logo2"><Logo2 /></Route>
+				<Route exact path="/logo1"><Logo1 /></Route>
+				<Route exact path="/team8"><Team8 /></Route>
+				<Route exact path="/team5"><Team5 /></Route>
+				<Route exact path="/blog8"><Blog8 /></Route>
+				<Route exact path="/blog5"><Blog5 /></Route>
+				<Route exact path="/blog44"><Blog44 /></Route>
+				<Route exact path="/blog33"><Blog33 /></Route>
+				<Route exact path="/blogpost1"><BlogPost1 /></Route>
+				<Route exact path="/banners10"><Banners10 /></Route>
+				<Route exact path="/banners7"><Banners7 /></Route>
+				<Route exact path="/documentation_1"><Documentation_1 /></Route>
+			</Switch>
+		</Router>
+	);
+}
+export default RouterDOM;

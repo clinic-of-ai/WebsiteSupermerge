@@ -1,0 +1,131 @@
+
+.thumb_1_thumb {
+	position: relative;
+	left: 0px;
+	top: 0px;
+	margin: auto;
+	width: 100%;
+	height: 100vh;
+	overflow: auto;
+	background: rgba(255,255,255,1.00);
+}
+.thumb_1_thumb .Rectangle131 {
+	position: absolute;
+	left: 5.625px;
+	top: 0px;
+	width: 100%;
+	height: 100%;
+	background: rgba(25,21,20,1.00);
+	border-radius: 28.799999999999997px;
+}
+.thumb_1_thumb .Group {
+	position: absolute;
+	left: 272.7251953125px;
+	top: 234.81796874999998px;
+	width: 62.32449849446614%;
+	height: 38.40158613901289%;
+}
+.thumb_1_thumb .Group .Vector {
+	position: absolute;
+	left: 152.49140624999998px;
+	top: 112.4765625px;
+	width: 65.98096298239808%;
+	height: 61.25623489289646%;
+}
+.thumb_1_thumb .Group .Vector_1 {
+	position: absolute;
+	left: 396.6720703125px;
+	top: 226.6634765625px;
+	width: 11.5626194812174%;
+	height: 21.92516438218963%;
+}
+.thumb_1_thumb .Group .Vector_2 {
+	position: absolute;
+	left: 0px;
+	top: 0px;
+	width: 100%;
+	height: 99.99794388236887%;
+}
+.thumb_1_thumb .Rectangle132 {
+	position: absolute;
+	left: 1.2px;
+	top: 0px;
+	width: 100.33333333333334%;
+	height: 100%;
+	background: linear-gradient(0deg, rgba(255,255,255,1.00), rgba(255,255,255,1.00)),linear-gradient(90deg, rgba(255, 255, 255, 1.00) 0.0%, rgba(25, 21, 20, 1.00) 15.6%, rgba(22, 19, 18, 1.00) 35.5%, rgba(21, 19, 18, 1.00) 93.3%, rgba(25, 21, 20, 1.00) 100.0%);
+}
+.thumb_1_thumb .Group4109 {
+	position: absolute;
+	left: 97.2px;
+	top: 85.2px;
+	width: 16.351244608561196%;
+	height: 9.523809523809524%;
+}
+.thumb_1_thumb .Group4109 .Group4107 {
+	position: absolute;
+	left: 0px;
+	top: 1.9482421875px;
+	width: 29.75149119591338%;
+	height: 97.29478200276692%;
+}
+.thumb_1_thumb .Group4109 .Group4107 .Path60119 {
+	position: absolute;
+	left: 0px;
+	top: 0px;
+	width: 100%;
+	height: 100%;
+}
+.thumb_1_thumb .Group4109 .Group4108 {
+	position: absolute;
+	left: 77.8359375px;
+	top: 0px;
+	width: 66.94271670691559%;
+	height: 99.99918619791667%;
+}
+.thumb_1_thumb .Group4109 .Group4108 .DarwinData {
+	position: absolute;
+	left: 0px;
+	top: 0px;
+	width: 99.99998838324916%;
+	height: 49.29908182032731%;
+}
+.thumb_1_thumb .Group4109 .Group4108 .DarwinData_1 {
+	position: absolute;
+	left: 0px;
+	top: 37.9359375px;
+	width: 68.23575475598493%;
+	height: 47.31120464542355%;
+}
+.thumb_1_thumb .Resultsthatwillmakeyouwonderwhyyoudidntfindussooner {
+	position: absolute;
+	left: 91.2px;
+	top: 223.2px;
+	width: 60.083333333333336%;
+	height: 31.9047619047619%;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 67.2px;
+	font-weight: 700;
+	line-height: 80.64000549316405px;
+}
+.thumb_1_thumb .Weguideyouthroughtheprocessbycreatingcustomcosteffectivesolutionsthatdeliverrealbusinessvalue {
+	position: absolute;
+	left: 91.2px;
+	top: 506.4px;
+	width: 60.083333333333336%;
+	height: 11.428571428571429%;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 28.799999999999997px;
+	font-weight: 400;
+	line-height: 43.199999999999996px;
+}
+.thumb_1_thumb .PlaceholderImage {
+	position: absolute;
+	left: 1017.5999999999999px;
+	top: 78px;
+	width: 46.58333333333333%;
+	height: 79.36507936507937%;
+	object-fit: cover;
+	overflow: hidden;
+}

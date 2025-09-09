@@ -1,0 +1,73 @@
+
+.module_1_module {
+	position: relative;
+	left: 0px;
+	top: 0px;
+	margin: auto;
+	width: 100%;
+	height: 100vh;
+	overflow: auto;
+}
+.module_1_module .module_1 {
+	position: absolute;
+	left: 0px;
+	top: 0px;
+	width: 100%;
+	height: 99.9990463256836%;
+}
+.module_1_module .module_1 .Path1541 {
+	position: absolute;
+	left: 0px;
+	top: 0px;
+	width: 100%;
+	height: 100%;
+}
+.module_1_module .module_1 .Rectangle164 {
+	position: absolute;
+	left: 937.33125px;
+	top: 1338.2320312499999px;
+	width: 3.18118953704834%;
+	height: 3.218857192133176%;
+}
+.module_1_module .module_1 .Rectangle165 {
+	position: absolute;
+	left: 1033.33125px;
+	top: 1338.44765625px;
+	width: 3.1971979141235356%;
+	height: 3.2066936503858856%;
+}
+.module_1_module .module_1 .Rectangle166 {
+	position: absolute;
+	left: 1128.825px;
+	top: 1338.18984375px;
+	width: 3.1863120396931968%;
+	height: 3.2358224043724078%;
+}
+.module_1_module .module_1 .Rectangle167 {
+	position: absolute;
+	left: 1224.9375px;
+	top: 1338.28359375px;
+	width: 3.173505465189616%;
+	height: 3.237422647491406%;
+}
+.module_1_module .module_1 .Rectangle168 {
+	position: absolute;
+	left: 841.5749999999999px;
+	top: 1338.39140625px;
+	width: 3.1920754114786787%;
+	height: 3.1929298655195963%;
+}
+.module_1_module .module_1 .Rectangle169 {
+	position: absolute;
+	left: 749.75625px;
+	top: 1338.39140625px;
+	width: 3.1920754114786787%;
+	height: 3.1929298655195963%;
+}
+.module_1_module .module_1 .Rectangle170 {
+	position: absolute;
+	left: 1320.6187499999999px;
+	top: 1338.30703125px;
+	width: 3.1968774795532227%;
+	height: 3.211175021284708%;
+}

@@ -1,0 +1,450 @@
+
+.Testimonial17_Testimonial17 {
+	position: relative;
+	left: 0px;
+	top: 0px;
+	margin: auto;
+	width: 100%;
+	height: 100vh;
+	overflow: auto;
+	display: flex;
+	flex-direction: column;
+	padding-top: 112px;
+	padding-right: 64px;
+	padding-bottom: 112px;
+	padding-left: 64px;
+	box-sizing: border-box;
+	align-items: center;
+	background: rgba(249,248,244,1.00);
+}
+.Testimonial17_Testimonial17 .SectionTitle {
+	position: relative;
+	flex: none;
+	margin-bottom: 80px;
+	width: 560px;
+	height: 167px;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+	align-items: center;
+}
+.Testimonial17_Testimonial17 .SectionTitle .Customertestimonials {
+	position: relative;
+	flex: none;
+	margin-bottom: 24px;
+	width: 560px;
+	height: 116px;
+	display: flex;
+	justify-content: center;
+	text-align: center;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 48px;
+	font-weight: 700;
+	line-height: 57.60000228881836px;
+}
+.Testimonial17_Testimonial17 .SectionTitle .Loremipsumdolorsitametconsecteturadipiscingelit {
+	position: relative;
+	flex: none;
+	margin-bottom: 24px;
+	width: 560px;
+	height: 27px;
+	display: flex;
+	justify-content: center;
+	text-align: center;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 18px;
+	font-weight: 400;
+	line-height: 27px;
+}
+.Testimonial17_Testimonial17 .Content {
+	position: relative;
+	flex: none;
+	margin-bottom: 80px;
+	height: 337.888916015625px;
+	align-self: stretch;
+	display: flex;
+	box-sizing: border-box;
+}
+.Testimonial17_Testimonial17 .Content .Column {
+	position: relative;
+	flex: none;
+	margin-right: 32px;
+	width: 416px;
+	height: 337.888916015625px;
+	display: flex;
+	flex-direction: column;
+	padding-top: 32px;
+	padding-right: 32px;
+	padding-bottom: 32px;
+	padding-left: 32px;
+	box-sizing: border-box;
+	border: 1px solid rgba(55.25000050663948,55.25000050663948,55.25000050663948,1);
+	box-sizing: border-box;
+}
+.Testimonial17_Testimonial17 .Content .Column .Stars {
+	position: relative;
+	flex: none;
+	margin-bottom: 32px;
+	width: 115.999755859375px;
+	height: 18.8889102935791px;
+	display: flex;
+	box-sizing: border-box;
+}
+.Testimonial17_Testimonial17 .Content .Column .Stars .Vector {
+	position: relative;
+	flex: none;
+	margin-right: 4px;
+	width: 17.241372846664632%;
+	height: 100%;
+}
+.Testimonial17_Testimonial17 .Content .Column .Stars .Vector_1 {
+	position: relative;
+	flex: none;
+	margin-right: 4px;
+	width: 17.241372846664632%;
+	height: 100%;
+}
+.Testimonial17_Testimonial17 .Content .Column .Stars .Vector_2 {
+	position: relative;
+	flex: none;
+	margin-right: 4px;
+	width: 17.241372846664632%;
+	height: 100%;
+}
+.Testimonial17_Testimonial17 .Content .Column .Stars .Vector_3 {
+	position: relative;
+	flex: none;
+	margin-right: 4px;
+	width: 17.241372846664632%;
+	height: 100%;
+}
+.Testimonial17_Testimonial17 .Content .Column .Stars .Vector_4 {
+	position: relative;
+	flex: none;
+	margin-right: 4px;
+	width: 17.241372846664632%;
+	height: 100%;
+}
+.Testimonial17_Testimonial17 .Content .Column .LoremipsumdolorsitametconsecteturadipiscingelitSuspendissevariusenimineroselementumtristiqueDuiscursusmiquisviverraornare {
+	position: relative;
+	flex: none;
+	margin-bottom: 32px;
+	height: 135px;
+	align-self: stretch;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 18px;
+	font-weight: 400;
+	line-height: 27px;
+}
+.Testimonial17_Testimonial17 .Content .Column .Avatar {
+	position: relative;
+	flex: none;
+	margin-bottom: 32px;
+	width: 274px;
+	height: 56px;
+	display: flex;
+	box-sizing: border-box;
+	align-items: center;
+}
+.Testimonial17_Testimonial17 .Content .Column .Avatar .AvatarImage {
+	position: relative;
+	flex: none;
+	margin-right: 16px;
+	width: 56px;
+	height: 56px;
+	object-fit: cover;
+	overflow: hidden;
+	border-radius: 50%;
+	background-size: cover;
+}
+.Testimonial17_Testimonial17 .Content .Column .Avatar .AvatarContent {
+	position: relative;
+	flex: none;
+	margin-right: 16px;
+	width: 202px;
+	height: 48px;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+}
+.Testimonial17_Testimonial17 .Content .Column .Avatar .AvatarContent .NameSurname {
+	position: relative;
+	flex: none;
+	margin-bottom: NaNpx;
+	width: 128px;
+	height: 24px;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 600;
+	line-height: 24px;
+}
+.Testimonial17_Testimonial17 .Content .Column .Avatar .AvatarContent .PositionCompanyname {
+	position: relative;
+	flex: none;
+	margin-bottom: NaNpx;
+	width: 202px;
+	height: 24px;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 400;
+	line-height: 24px;
+}
+.Testimonial17_Testimonial17 .Content .Column_1 {
+	position: relative;
+	flex: none;
+	margin-right: 32px;
+	width: 416px;
+	height: 337.888916015625px;
+	display: flex;
+	flex-direction: column;
+	padding-top: 32px;
+	padding-right: 32px;
+	padding-bottom: 32px;
+	padding-left: 32px;
+	box-sizing: border-box;
+	border: 1px solid rgba(55.25000050663948,55.25000050663948,55.25000050663948,1);
+	box-sizing: border-box;
+}
+.Testimonial17_Testimonial17 .Content .Column_1 .Stars_1 {
+	position: relative;
+	flex: none;
+	margin-bottom: 32px;
+	width: 115.999755859375px;
+	height: 18.8889102935791px;
+	display: flex;
+	box-sizing: border-box;
+}
+.Testimonial17_Testimonial17 .Content .Column_1 .Stars_1 .Vector_5 {
+	position: relative;
+	flex: none;
+	margin-right: 4px;
+	width: 17.241372846664632%;
+	height: 100%;
+}
+.Testimonial17_Testimonial17 .Content .Column_1 .Stars_1 .Vector_6 {
+	position: relative;
+	flex: none;
+	margin-right: 4px;
+	width: 17.241372846664632%;
+	height: 100%;
+}
+.Testimonial17_Testimonial17 .Content .Column_1 .Stars_1 .Vector_7 {
+	position: relative;
+	flex: none;
+	margin-right: 4px;
+	width: 17.241372846664632%;
+	height: 100%;
+}
+.Testimonial17_Testimonial17 .Content .Column_1 .Stars_1 .Vector_8 {
+	position: relative;
+	flex: none;
+	margin-right: 4px;
+	width: 17.241372846664632%;
+	height: 100%;
+}
+.Testimonial17_Testimonial17 .Content .Column_1 .Stars_1 .Vector_9 {
+	position: relative;
+	flex: none;
+	margin-right: 4px;
+	width: 17.241372846664632%;
+	height: 100%;
+}
+.Testimonial17_Testimonial17 .Content .Column_1 .LoremipsumdolorsitametconsecteturadipiscingelitSuspendissevariusenimineroselementumtristiqueDuiscursusmiquisviverraornare_1 {
+	position: relative;
+	flex: none;
+	margin-bottom: 32px;
+	height: 135px;
+	align-self: stretch;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 18px;
+	font-weight: 400;
+	line-height: 27px;
+}
+.Testimonial17_Testimonial17 .Content .Column_1 .Avatar_1 {
+	position: relative;
+	flex: none;
+	margin-bottom: 32px;
+	width: 274px;
+	height: 56px;
+	display: flex;
+	box-sizing: border-box;
+	align-items: center;
+}
+.Testimonial17_Testimonial17 .Content .Column_1 .Avatar_1 .AvatarImage_1 {
+	position: relative;
+	flex: none;
+	margin-right: 16px;
+	width: 56px;
+	height: 56px;
+	object-fit: cover;
+	overflow: hidden;
+	border-radius: 50%;
+	background-size: cover;
+}
+.Testimonial17_Testimonial17 .Content .Column_1 .Avatar_1 .AvatarContent_1 {
+	position: relative;
+	flex: none;
+	margin-right: 16px;
+	width: 202px;
+	height: 48px;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+}
+.Testimonial17_Testimonial17 .Content .Column_1 .Avatar_1 .AvatarContent_1 .NameSurname_1 {
+	position: relative;
+	flex: none;
+	margin-bottom: NaNpx;
+	width: 128px;
+	height: 24px;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 600;
+	line-height: 24px;
+}
+.Testimonial17_Testimonial17 .Content .Column_1 .Avatar_1 .AvatarContent_1 .PositionCompanyname_1 {
+	position: relative;
+	flex: none;
+	margin-bottom: NaNpx;
+	width: 202px;
+	height: 24px;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 400;
+	line-height: 24px;
+}
+.Testimonial17_Testimonial17 .Content .Column_2 {
+	position: relative;
+	flex: none;
+	margin-right: 32px;
+	width: 416px;
+	height: 337.888916015625px;
+	display: flex;
+	flex-direction: column;
+	padding-top: 32px;
+	padding-right: 32px;
+	padding-bottom: 32px;
+	padding-left: 32px;
+	box-sizing: border-box;
+	border: 1px solid rgba(55.25000050663948,55.25000050663948,55.25000050663948,1);
+	box-sizing: border-box;
+}
+.Testimonial17_Testimonial17 .Content .Column_2 .Stars_2 {
+	position: relative;
+	flex: none;
+	margin-bottom: 32px;
+	width: 115.999755859375px;
+	height: 18.8889102935791px;
+	display: flex;
+	box-sizing: border-box;
+}
+.Testimonial17_Testimonial17 .Content .Column_2 .Stars_2 .Vector_10 {
+	position: relative;
+	flex: none;
+	margin-right: 4px;
+	width: 17.241372846664632%;
+	height: 100%;
+}
+.Testimonial17_Testimonial17 .Content .Column_2 .Stars_2 .Vector_11 {
+	position: relative;
+	flex: none;
+	margin-right: 4px;
+	width: 17.241372846664632%;
+	height: 100%;
+}
+.Testimonial17_Testimonial17 .Content .Column_2 .Stars_2 .Vector_12 {
+	position: relative;
+	flex: none;
+	margin-right: 4px;
+	width: 17.241372846664632%;
+	height: 100%;
+}
+.Testimonial17_Testimonial17 .Content .Column_2 .Stars_2 .Vector_13 {
+	position: relative;
+	flex: none;
+	margin-right: 4px;
+	width: 17.241372846664632%;
+	height: 100%;
+}
+.Testimonial17_Testimonial17 .Content .Column_2 .Stars_2 .Vector_14 {
+	position: relative;
+	flex: none;
+	margin-right: 4px;
+	width: 17.241372846664632%;
+	height: 100%;
+}
+.Testimonial17_Testimonial17 .Content .Column_2 .LoremipsumdolorsitametconsecteturadipiscingelitSuspendissevariusenimineroselementumtristiqueDuiscursusmiquisviverraornare_2 {
+	position: relative;
+	flex: none;
+	margin-bottom: 32px;
+	height: 135px;
+	align-self: stretch;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 18px;
+	font-weight: 400;
+	line-height: 27px;
+}
+.Testimonial17_Testimonial17 .Content .Column_2 .Avatar_2 {
+	position: relative;
+	flex: none;
+	margin-bottom: 32px;
+	width: 274px;
+	height: 56px;
+	display: flex;
+	box-sizing: border-box;
+	align-items: center;
+}
+.Testimonial17_Testimonial17 .Content .Column_2 .Avatar_2 .AvatarImage_2 {
+	position: relative;
+	flex: none;
+	margin-right: 16px;
+	width: 56px;
+	height: 56px;
+	object-fit: cover;
+	overflow: hidden;
+	border-radius: 50%;
+	background-size: cover;
+}
+.Testimonial17_Testimonial17 .Content .Column_2 .Avatar_2 .AvatarContent_2 {
+	position: relative;
+	flex: none;
+	margin-right: 16px;
+	width: 202px;
+	height: 48px;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+}
+.Testimonial17_Testimonial17 .Content .Column_2 .Avatar_2 .AvatarContent_2 .NameSurname_2 {
+	position: relative;
+	flex: none;
+	margin-bottom: NaNpx;
+	width: 128px;
+	height: 24px;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 600;
+	line-height: 24px;
+}
+.Testimonial17_Testimonial17 .Content .Column_2 .Avatar_2 .AvatarContent_2 .PositionCompanyname_2 {
+	position: relative;
+	flex: none;
+	margin-bottom: NaNpx;
+	width: 202px;
+	height: 24px;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 400;
+	line-height: 24px;
+}

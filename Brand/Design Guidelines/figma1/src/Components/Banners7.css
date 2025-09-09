@@ -1,0 +1,156 @@
+
+.Banners7_Banners7 {
+	position: relative;
+	left: 0px;
+	top: 0px;
+	margin: auto;
+	width: 100%;
+	height: 100vh;
+	overflow: auto;
+	display: flex;
+	flex-direction: column;
+	padding-right: 64px;
+	padding-left: 64px;
+	box-sizing: border-box;
+	align-items: center;
+	background: rgba(249,248,244,1.00);
+}
+.Banners7_Banners7 .Container {
+	position: relative;
+	flex: none;
+	margin-bottom: NaNpx;
+	height: 69px;
+	align-self: stretch;
+	display: flex;
+	padding-top: 12px;
+	padding-right: 16px;
+	padding-bottom: 12px;
+	padding-left: 16px;
+	box-sizing: border-box;
+	align-items: center;
+}
+.Banners7_Banners7 .Container .Content {
+	position: relative;
+	flex: none;
+	margin-right: 16px;
+	width: 1232px;
+	height: 45px;
+	display: flex;
+	padding-left: 48px;
+	box-sizing: border-box;
+	justify-content: center;
+	align-items: center;
+}
+.Banners7_Banners7 .Container .Content .Content_1 {
+	position: relative;
+	flex: none;
+	margin-right: 24px;
+	width: 434px;
+	height: 45px;
+	display: flex;
+	box-sizing: border-box;
+	align-items: center;
+}
+.Banners7_Banners7 .Container .Content .Content_1 .IconRelume {
+	position: relative;
+	flex: none;
+	margin-right: 16px;
+	width: 32px;
+	height: 32px;
+}
+.Banners7_Banners7 .Container .Content .Content_1 .IconRelume .Vector {
+	position: absolute;
+	left: 4px;
+	top: 2.666748046875px;
+	width: 74.99997019767761%;
+	height: 83.33367109298706%;
+}
+.Banners7_Banners7 .Container .Content .Content_1 .Content_2 {
+	position: relative;
+	flex: none;
+	margin-right: 16px;
+	width: 386px;
+	height: 45px;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+}
+.Banners7_Banners7 .Container .Content .Content_1 .Content_2 .Mediumlengthbannerheadinggoeshere {
+	position: relative;
+	flex: none;
+	margin-bottom: NaNpx;
+	width: 343px;
+	height: 24px;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 600;
+	line-height: 24px;
+}
+.Banners7_Banners7 .Container .Content .Content_1 .Content_2 .Loremipsumdolorsitametconsecteturadipiscingelit {
+	position: relative;
+	flex: none;
+	margin-bottom: NaNpx;
+	width: 386px;
+	height: 21px;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 14px;
+	font-weight: 400;
+	line-height: 21px;
+}
+.Banners7_Banners7 .Container .Content .Button {
+	position: relative;
+	flex: none;
+	margin-right: 24px;
+	width: 93px;
+	height: 40px;
+	display: flex;
+	padding-top: 8px;
+	padding-right: 20px;
+	padding-bottom: 8px;
+	padding-left: 20px;
+	box-sizing: border-box;
+	justify-content: center;
+	align-items: center;
+	background: rgba(55,55,55,1.00);
+	border-radius: 100px;
+	border: 1px solid rgba(55.25000050663948,55.25000050663948,55.25000050663948,1);
+}
+.Banners7_Banners7 .Container .Content .Button .Button_1 {
+	position: relative;
+	flex: none;
+	margin-right: 8px;
+	width: 53px;
+	height: 24px;
+	color: rgba(249,248,244,1.00);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 400;
+	line-height: 24px;
+}
+.Banners7_Banners7 .Container .Actions {
+	position: relative;
+	flex: none;
+	margin-right: 16px;
+	width: 32px;
+	height: 32px;
+	display: flex;
+	box-sizing: border-box;
+	justify-content: flex-end;
+	align-items: center;
+}
+.Banners7_Banners7 .Container .Actions .Icon {
+	position: relative;
+	flex: none;
+	margin-right: 16px;
+	width: 32px;
+	height: 32px;
+}
+.Banners7_Banners7 .Container .Actions .Icon .Vector_1 {
+	position: absolute;
+	left: 8.96875px;
+	top: 8.96923828125px;
+	width: 43.94145905971527%;
+	height: 43.94145905971527%;
+}

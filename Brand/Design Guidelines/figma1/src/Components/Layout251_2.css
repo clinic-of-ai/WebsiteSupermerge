@@ -1,0 +1,86 @@
+
+.Layout251_2_Layout251 {
+	position: relative;
+	left: 0px;
+	top: 0px;
+	margin: auto;
+	width: 100%;
+	height: 100vh;
+	overflow: auto;
+	display: flex;
+	padding-top: 112px;
+	padding-right: 64px;
+	padding-bottom: 112px;
+	padding-left: 64px;
+	box-sizing: border-box;
+	align-items: center;
+	background: rgba(249,248,244,1.00);
+}
+.Layout251_2_Layout251 .PlaceholderImage {
+	position: relative;
+	flex: none;
+	margin-right: 80px;
+	width: 616px;
+	height: 640px;
+	object-fit: cover;
+	overflow: hidden;
+}
+.Layout251_2_Layout251 .Content {
+	position: relative;
+	flex: none;
+	margin-right: 80px;
+	width: 616px;
+	height: 527px;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+}
+.Layout251_2_Layout251 .Content .Featureone {
+	position: relative;
+	flex: none;
+	margin-bottom: 16px;
+	width: 97px;
+	height: 24px;
+	display: flex;
+	justify-content: center;
+	text-align: center;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 600;
+	line-height: 24px;
+}
+.Layout251_2_Layout251 .Content .Content_1 {
+	position: relative;
+	flex: none;
+	margin-bottom: 16px;
+	height: 487px;
+	align-self: stretch;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+}
+.Layout251_2_Layout251 .Content .Content_1 .Aboutcompanyname {
+	position: relative;
+	flex: none;
+	margin-bottom: 24px;
+	height: 58px;
+	align-self: stretch;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 48px;
+	font-weight: 700;
+	line-height: 57.60000228881836px;
+}
+.Layout251_2_Layout251 .Content .Content_1 .LoremipsumdolorsitametconsecteturadipiscingelitFuscevariusfaucibusmassasollicitudinametaugueNibhmetusasemperpurusmaurisduisLoremeunequetristiquequisduisNibhscelerisqueacadipiscingvelitnonnullainametpellentesqueSitturpispretiumegetmaecenasVestibulumdolormattisconsecteturegetcommodovitaeAmetpellentesquesitpulvinarloremmiaeuismodrisusrhoncusElementumullamcorpernechabitassevulputateEgetdictumquisestsedegestastellusalectusQuamullamcorperinfringillaarcualiquetfamesarcuLaciniaegetfaucibusurnanamrisusnecelementumcrasportaSedelementumseddolorpurusdolorduiUtdictumnullapulvinarvulputatesitsagittisineleifenddignissimNatoquemauriscrasmolestievelitMaecenasegetadipiscingquisqueviverralectusarcutinciduntultricespellentesque {
+	position: relative;
+	flex: none;
+	margin-bottom: 24px;
+	height: 405px;
+	align-self: stretch;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 18px;
+	font-weight: 400;
+	line-height: 27px;
+}

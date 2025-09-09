@@ -1,0 +1,120 @@
+
+.Testimonial1_Testimonial1 {
+	position: relative;
+	left: 0px;
+	top: 0px;
+	margin: auto;
+	width: 100%;
+	height: 100vh;
+	overflow: auto;
+	display: flex;
+	padding-top: 112px;
+	padding-right: 64px;
+	padding-bottom: 112px;
+	padding-left: 64px;
+	box-sizing: border-box;
+	justify-content: center;
+	background: rgba(249,248,244,1.00);
+}
+.Testimonial1_Testimonial1 .Content {
+	position: relative;
+	flex: none;
+	margin-right: 48px;
+	width: 768px;
+	height: 368px;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+	align-items: center;
+}
+.Testimonial1_Testimonial1 .Content .WebflowBlack {
+	position: relative;
+	flex: none;
+	margin-bottom: 32px;
+	width: 120px;
+	height: 48px;
+}
+.Testimonial1_Testimonial1 .Content .WebflowBlack .Vector {
+	position: absolute;
+	left: 3px;
+	top: 9.75px;
+	width: 95%;
+	height: 59.74609057108561%;
+}
+.Testimonial1_Testimonial1 .Content .LoremipsumdolorsitametconsecteturadipiscingelitSuspendissevariusenimineroselementumtristiqueDuiscursusmiquisviverraornareerosdolorinterdumnullautcommododiamliberovitaeerat {
+	position: relative;
+	flex: none;
+	margin-bottom: 32px;
+	height: 136px;
+	align-self: stretch;
+	display: flex;
+	justify-content: center;
+	text-align: center;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 24px;
+	font-weight: 700;
+	line-height: 33.599998474121094px;
+}
+.Testimonial1_Testimonial1 .Content .Avatar {
+	position: relative;
+	flex: none;
+	margin-bottom: 32px;
+	width: 300px;
+	height: 120px;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+	align-items: center;
+}
+.Testimonial1_Testimonial1 .Content .Avatar .AvatarImage {
+	position: relative;
+	flex: none;
+	margin-bottom: 16px;
+	width: 56px;
+	height: 56px;
+	object-fit: cover;
+	overflow: hidden;
+	border-radius: 50%;
+	background-size: cover;
+}
+.Testimonial1_Testimonial1 .Content .Avatar .AvatarContent {
+	position: relative;
+	flex: none;
+	margin-bottom: 16px;
+	height: 48px;
+	align-self: stretch;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+}
+.Testimonial1_Testimonial1 .Content .Avatar .AvatarContent .NameSurname {
+	position: relative;
+	flex: none;
+	margin-bottom: NaNpx;
+	height: 24px;
+	align-self: stretch;
+	display: flex;
+	justify-content: center;
+	text-align: center;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 600;
+	line-height: 24px;
+}
+.Testimonial1_Testimonial1 .Content .Avatar .AvatarContent .PositionCompanyname {
+	position: relative;
+	flex: none;
+	margin-bottom: NaNpx;
+	height: 24px;
+	align-self: stretch;
+	display: flex;
+	justify-content: center;
+	text-align: center;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 400;
+	line-height: 24px;
+}

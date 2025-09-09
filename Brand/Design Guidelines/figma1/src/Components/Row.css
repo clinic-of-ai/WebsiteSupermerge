@@ -1,0 +1,426 @@
+
+.Row_Row {
+	position: relative;
+	left: 0px;
+	top: 0px;
+	margin: auto;
+	width: 100%;
+	height: 100vh;
+	overflow: auto;
+	display: flex;
+	box-sizing: border-box;
+	justify-content: center;
+}
+.Row_Row .Column {
+	position: relative;
+	flex: none;
+	margin-right: 17.6px;
+	width: 715.0000000000001px;
+	height: 495.00000000000006px;
+	display: flex;
+	padding-top: 55.00000000000001px;
+	padding-right: 55.00000000000001px;
+	padding-bottom: 55.00000000000001px;
+	padding-left: 55.00000000000001px;
+	box-sizing: border-box;
+	justify-content: center;
+	background: rgba(237,203,80,0.10);
+	border-radius: 11px;
+}
+.Row_Row .Column .SectionTitle {
+	position: relative;
+	flex: none;
+	margin-right: 55.00000000000001px;
+	height: 385.00000000000006px;
+	align-self: stretch;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+	justify-content: center;
+}
+.Row_Row .Column .SectionTitle .searchdetailed {
+	position: relative;
+	flex: none;
+	margin-bottom: 26.400000000000002px;
+	width: 41.7710506439209px;
+	height: 40.7px;
+}
+.Row_Row .Column .SectionTitle .Marketdataandpricetransparency {
+	position: relative;
+	flex: none;
+	margin-bottom: 26.400000000000002px;
+	height: 74.80000000000001px;
+	align-self: stretch;
+	display: flex;
+	align-items: center;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 26.400000000000002px;
+	font-weight: 700;
+	line-height: 36.959998321533206px;
+}
+.Row_Row .Column .SectionTitle .TheplatformwillcollectrealtimedataoncroppricesmarkettrendsanddemandfromvarioussourceslikecommodityexchangescooperativesandagriculturalwebsitesThisdatawillenablefarmerstomakeinformeddecisionsaboutwhenandwheretoselltheircropsensuringtheyreceivefairprices {
+	position: relative;
+	flex: none;
+	margin-bottom: 26.400000000000002px;
+	height: 132px;
+	align-self: stretch;
+	display: flex;
+	align-items: center;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 17.6px;
+	font-weight: 400;
+	line-height: 26.400000000000002px;
+}
+.Row_Row .Column .SectionTitle .a {
+	position: relative;
+	flex: none;
+	margin-bottom: 26.400000000000002px;
+	width: 218.9px;
+	height: 57.2px;
+	display: flex;
+	padding-top: 8.8px;
+	padding-right: 11px;
+	padding-bottom: 8.8px;
+	padding-left: 33px;
+	box-sizing: border-box;
+	align-items: center;
+	background: rgba(237,203,80,1.00);
+	border-radius: 105.60000000000001px;
+}
+.Row_Row .Column .SectionTitle .a .Seemore {
+	position: relative;
+	flex: none;
+	margin-right: 47.300000000000004px;
+	width: 88px;
+	height: 22px;
+	display: flex;
+	justify-content: center;
+	text-align: center;
+	align-items: center;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 18.992380523681643px;
+	font-weight: 500;
+	line-height: 22px;
+}
+.Row_Row .Column .SectionTitle .a .div {
+	position: relative;
+	flex: none;
+	margin-right: 47.300000000000004px;
+	width: 39.6px;
+	height: 39.6px;
+	background: rgba(255,255,255,1.00);
+}
+.Row_Row .Column .SectionTitle .a .div ._640120add2569eeddbf10c4e_arrowblacksvg {
+	position: absolute;
+	left: 50.416666666666664%;
+	top: 55.00000000000001%;
+	transform: translate(-50%, -50%);
+	width: 19.8px;
+	height: 19.8px;
+	display: flex;
+	box-sizing: border-box;
+}
+.Row_Row .Column .SectionTitle .a .div ._640120add2569eeddbf10c4e_arrowblacksvg ._640120add2569eeddbf10c4e_arrowblacksvg_1 {
+	position: relative;
+	flex: none;
+	margin-right: NaNpx;
+	width: 19.8px;
+	height: 19.8px;
+}
+.Row_Row .Column .SectionTitle .a .div ._640120add2569eeddbf10c4e_arrowblacksvg ._640120add2569eeddbf10c4e_arrowblacksvg_1 .Vector {
+	position: absolute;
+	left: 1.375px;
+	top: 1.8197265625px;
+	width: 86.1109733581543%;
+	height: 81.61819246080186%;
+}
+.Row_Row .Column ._9 {
+	position: relative;
+	flex: none;
+	margin-right: 55.00000000000001px;
+	width: 256.07354125976565px;
+	height: 240.73272399902345px;
+}
+.Row_Row .Column ._9 .Rectangle19 {
+	position: absolute;
+	left: 0px;
+	top: 0px;
+	width: 256.07354125976565px;
+	height: 240.73272399902345px;
+	background: rgba(217,217,217,1.00);
+	border-radius: 22px;
+	border: 1px solid rgba(0,0,0,1);
+	box-sizing: border-box;
+}
+.Row_Row .Column ._9 .Group12 {
+	position: absolute;
+	left: 9.440234375000001px;
+	top: 25.371435546875002px;
+	width: 283.9534790039063px;
+	height: 231.4402786254883px;
+}
+.Row_Row .Column ._9 .Group12 .Ellipse1 {
+	position: absolute;
+	left: 82.014453125px;
+	top: 35.401953125000006px;
+	width: 131.57695083618165px;
+	height: 131.57695083618165px;
+	border-radius: 50%;
+}
+.Row_Row .Column ._9 .Group12 .Ellipse2 {
+	position: absolute;
+	left: 0px;
+	top: 110.92597656250001px;
+	width: 77.44243545532227px;
+	height: 77.44242706298829px;
+	border-radius: 50%;
+}
+.Row_Row .Column ._9 .Group12 .Ellipse5 {
+	position: absolute;
+	left: 186.45000000000002px;
+	top: 153.99785156250002px;
+	width: 77.44243545532227px;
+	height: 77.44242706298829px;
+}
+.Row_Row .Column ._9 .Group12 .Ellipse6 {
+	position: absolute;
+	left: 206.51210937500002px;
+	top: 0px;
+	width: 77.44243545532227px;
+	height: 77.44242706298829px;
+	border-radius: 50%;
+}
+.Row_Row .Column ._9 .Group12 .Ellipse7 {
+	position: absolute;
+	left: 109.15566406250001px;
+	top: 62.543164062500004px;
+	width: 77.44243545532227px;
+	height: 77.44242706298829px;
+	border-radius: 50%;
+}
+.Row_Row .Column_1 {
+	position: relative;
+	flex: none;
+	margin-right: 17.6px;
+	height: 495.00000000000006px;
+	align-self: stretch;
+	display: flex;
+	padding-top: 55.00000000000001px;
+	padding-right: 55.00000000000001px;
+	padding-bottom: 55.00000000000001px;
+	padding-left: 55.00000000000001px;
+	box-sizing: border-box;
+	justify-content: center;
+	background: rgba(247,232,225,1.00);
+	border-radius: 11px;
+}
+.Row_Row .Column_1 .SectionTitle_1 {
+	position: relative;
+	flex: none;
+	margin-right: 55.00000000000001px;
+	height: 385.00000000000006px;
+	align-self: stretch;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+	justify-content: center;
+}
+.Row_Row .Column_1 .SectionTitle_1 .people {
+	position: relative;
+	flex: none;
+	margin-bottom: 26.400000000000002px;
+	width: 41.800008392333986px;
+	height: 41.80013427734375px;
+}
+.Row_Row .Column_1 .SectionTitle_1 .people .Path1544 {
+	position: absolute;
+	left: 12.540429687500001px;
+	top: 10.438720703125px;
+	width: 39.9799367041464%;
+	height: 75.02703908967962%;
+}
+.Row_Row .Column_1 .SectionTitle_1 .people .Path1545 {
+	position: absolute;
+	left: 30.675390625000002px;
+	top: 16.01875px;
+	width: 26.613026847231648%;
+	height: 61.67769947188697%;
+}
+.Row_Row .Column_1 .SectionTitle_1 .people .Path1546 {
+	position: absolute;
+	left: 0px;
+	top: 16.024658203125px;
+	width: 26.576235103359203%;
+	height: 61.66312335968544%;
+}
+.Row_Row .Column_1 .SectionTitle_1 .people .Path1547 {
+	position: absolute;
+	left: 9.7130859375px;
+	top: 28.598925781250003px;
+	width: 10.040560387950618%;
+	height: 31.58230423839613%;
+}
+.Row_Row .Column_1 .SectionTitle_1 .people .Path1548 {
+	position: absolute;
+	left: 27.8802734375px;
+	top: 28.587109375px;
+	width: 10.043819820239456%;
+	height: 31.60999583998561%;
+}
+.Row_Row .Column_1 .SectionTitle_1 .people .Path1549 {
+	position: absolute;
+	left: 20.160937500000003px;
+	top: 28.58388671875px;
+	width: 3.5148707661135288%;
+	height: 31.617487178642907%;
+}
+.Row_Row .Column_1 .SectionTitle_1 .people .Rectangle171 {
+	position: absolute;
+	left: 6.286328125000001px;
+	top: 31.379541015625px;
+	width: 3.3198312318036467%;
+	height: 24.92923508337697%;
+}
+.Row_Row .Column_1 .SectionTitle_1 .people .Rectangle172 {
+	position: absolute;
+	left: 34.119335937500004px;
+	top: 31.380615234375004px;
+	width: 3.3198312318036467%;
+	height: 24.927608822924732%;
+}
+.Row_Row .Column_1 .SectionTitle_1 .people .Path1550 {
+	position: absolute;
+	left: 16.033789062500002px;
+	top: 0px;
+	width: 23.302595579730472%;
+	height: 23.31263180740579%;
+}
+.Row_Row .Column_1 .SectionTitle_1 .people .Path1551 {
+	position: absolute;
+	left: 30.6517578125px;
+	top: 6.963623046875001px;
+	width: 19.99186189714494%;
+	height: 20.01010966817862%;
+}
+.Row_Row .Column_1 .SectionTitle_1 .people .Path1552 {
+	position: absolute;
+	left: 2.7822265625000004px;
+	top: 6.963623046875001px;
+	width: 19.994849657791608%;
+	height: 20.01243235961156%;
+}
+.Row_Row .Column_1 .SectionTitle_1 .Agriculturalcooperativeconnections {
+	position: relative;
+	flex: none;
+	margin-bottom: 26.400000000000002px;
+	height: 37.400000000000006px;
+	align-self: stretch;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 26.400000000000002px;
+	font-weight: 700;
+	line-height: 36.959998321533206px;
+}
+.Row_Row .Column_1 .SectionTitle_1 .TheplatformwillconnectfarmerstoagriculturalcooperativesandhelpthembuildstrongrelationshipsItwillprovideinformationoneachcooperativesrequirementspoliciesandpricingallowingfarmerstochoosetheonethatbestsuitstheirneeds {
+	position: relative;
+	flex: none;
+	margin-bottom: 26.400000000000002px;
+	height: 132px;
+	align-self: stretch;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 17.6px;
+	font-weight: 400;
+	line-height: 26.400000000000002px;
+}
+.Row_Row .Column_1 .SectionTitle_1 .a_1 {
+	position: relative;
+	flex: none;
+	margin-bottom: 26.400000000000002px;
+	width: 218.9px;
+	height: 57.2px;
+	display: flex;
+	padding-top: 8.8px;
+	padding-right: 11px;
+	padding-bottom: 8.8px;
+	padding-left: 33px;
+	box-sizing: border-box;
+	align-items: center;
+	background: rgba(255,116,72,1.00);
+	border-radius: 105.60000000000001px;
+}
+.Row_Row .Column_1 .SectionTitle_1 .a_1 .Seemore_1 {
+	position: relative;
+	flex: none;
+	margin-right: 47.300000000000004px;
+	width: 88px;
+	height: 22px;
+	display: flex;
+	justify-content: center;
+	text-align: center;
+	align-items: center;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 18.992380523681643px;
+	font-weight: 500;
+	line-height: 22px;
+}
+.Row_Row .Column_1 .SectionTitle_1 .a_1 .div_1 {
+	position: relative;
+	flex: none;
+	margin-right: 47.300000000000004px;
+	width: 39.6px;
+	height: 39.6px;
+	background: rgba(255,255,255,1.00);
+}
+.Row_Row .Column_1 .SectionTitle_1 .a_1 .div_1 ._640120add2569eeddbf10c4e_arrowblacksvg_2 {
+	position: absolute;
+	left: 50.416666666666664%;
+	top: 55.00000000000001%;
+	transform: translate(-50%, -50%);
+	width: 19.8px;
+	height: 19.8px;
+	display: flex;
+	box-sizing: border-box;
+}
+.Row_Row .Column_1 .SectionTitle_1 .a_1 .div_1 ._640120add2569eeddbf10c4e_arrowblacksvg_2 ._640120add2569eeddbf10c4e_arrowblacksvg_3 {
+	position: relative;
+	flex: none;
+	margin-right: NaNpx;
+	width: 19.8px;
+	height: 19.8px;
+}
+.Row_Row .Column_1 .SectionTitle_1 .a_1 .div_1 ._640120add2569eeddbf10c4e_arrowblacksvg_2 ._640120add2569eeddbf10c4e_arrowblacksvg_3 .Vector_1 {
+	position: absolute;
+	left: 1.375px;
+	top: 1.8197265625px;
+	width: 86.1109733581543%;
+	height: 81.61819246080186%;
+}
+.Row_Row .Column_1 ._6 {
+	position: relative;
+	flex: none;
+	margin-right: 55.00000000000001px;
+	width: 308.9059020996094px;
+	height: 290.40000000000003px;
+}
+.Row_Row .Column_1 ._6 .Rectangle20 {
+	position: absolute;
+	left: 0px;
+	top: 0px;
+	width: 308.9059020996094px;
+	height: 290.40000000000003px;
+	background: rgba(217,217,217,1.00);
+	border: 1px solid rgba(0,0,0,1);
+	box-sizing: border-box;
+}
+.Row_Row .Column_1 ._6 .Vector_2 {
+	position: absolute;
+	left: 18.0833984375px;
+	top: 78.384130859375px;
+	width: 117.00781979968325%;
+	height: 76.7073428992069%;
+}

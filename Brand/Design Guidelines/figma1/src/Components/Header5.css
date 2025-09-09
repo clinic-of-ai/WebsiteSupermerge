@@ -1,0 +1,130 @@
+
+.Header5_Header5 {
+	position: relative;
+	left: 0px;
+	top: 0px;
+	margin: auto;
+	width: 100%;
+	height: 100vh;
+	overflow: auto;
+	display: flex;
+	padding-right: 64px;
+	padding-left: 64px;
+	box-sizing: border-box;
+	align-items: center;
+	background: linear-gradient(0deg, rgba(0,0,0,0.50), rgba(0,0,0,0.50));
+	background-size: cover;
+}
+.Header5_Header5 .Column {
+	position: relative;
+	flex: none;
+	margin-right: NaNpx;
+	width: 560px;
+	height: 421px;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+}
+.Header5_Header5 .Column .Content {
+	position: relative;
+	flex: none;
+	margin-bottom: 24px;
+	height: 333px;
+	align-self: stretch;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+}
+.Header5_Header5 .Column .Content .Mediumlengthheroheadlinegoeshere {
+	position: relative;
+	flex: none;
+	margin-bottom: 24px;
+	height: 201px;
+	align-self: stretch;
+	color: rgba(249,248,244,1.00);
+	font-family: Poppins;
+	font-size: 56px;
+	font-weight: 700;
+	line-height: 67.20000457763672px;
+}
+.Header5_Header5 .Column .Content .LoremipsumdolorsitametconsecteturadipiscingelitSuspendissevariusenimineroselementumtristiqueDuiscursusmiquisviverraornareerosdolorinterdumnullautcommododiamliberovitaeerat {
+	position: relative;
+	flex: none;
+	margin-bottom: 24px;
+	height: 108px;
+	align-self: stretch;
+	color: rgba(249,248,244,1.00);
+	font-family: Poppins;
+	font-size: 18px;
+	font-weight: 400;
+	line-height: 27px;
+}
+.Header5_Header5 .Column .Actions {
+	position: relative;
+	flex: none;
+	margin-bottom: 24px;
+	width: 218px;
+	height: 64px;
+	display: flex;
+	padding-top: 16px;
+	box-sizing: border-box;
+}
+.Header5_Header5 .Column .Actions .Button {
+	position: relative;
+	flex: none;
+	margin-right: 16px;
+	width: 101px;
+	height: 48px;
+	display: flex;
+	padding-top: 12px;
+	padding-right: 24px;
+	padding-bottom: 12px;
+	padding-left: 24px;
+	box-sizing: border-box;
+	justify-content: center;
+	align-items: center;
+	background: rgba(55,55,55,1.00);
+	border-radius: 100px;
+	border: 1px solid rgba(55.25000050663948,55.25000050663948,55.25000050663948,1);
+}
+.Header5_Header5 .Column .Actions .Button .Button_1 {
+	position: relative;
+	flex: none;
+	margin-right: 8px;
+	width: 53px;
+	height: 24px;
+	color: rgba(249,248,244,1.00);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 400;
+	line-height: 24px;
+}
+.Header5_Header5 .Column .Actions .Button_2 {
+	position: relative;
+	flex: none;
+	margin-right: 16px;
+	width: 101px;
+	height: 48px;
+	display: flex;
+	padding-top: 12px;
+	padding-right: 24px;
+	padding-bottom: 12px;
+	padding-left: 24px;
+	box-sizing: border-box;
+	justify-content: center;
+	align-items: center;
+	border-radius: 100px;
+	border: 1px solid rgba(249.00000035762787,248.0000004172325,244.0000006556511,1);
+}
+.Header5_Header5 .Column .Actions .Button_2 .Button_3 {
+	position: relative;
+	flex: none;
+	margin-right: 8px;
+	width: 53px;
+	height: 24px;
+	color: rgba(249,248,244,1.00);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 400;
+	line-height: 24px;
+}

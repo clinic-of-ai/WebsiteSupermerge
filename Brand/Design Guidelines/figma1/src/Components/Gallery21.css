@@ -1,0 +1,226 @@
+
+.Gallery21_Gallery21 {
+	position: relative;
+	left: 0px;
+	top: 0px;
+	margin: auto;
+	width: 100%;
+	height: 100vh;
+	overflow: auto;
+	display: flex;
+	flex-direction: column;
+	padding-top: 112px;
+	padding-right: 64px;
+	padding-bottom: 112px;
+	padding-left: 64px;
+	box-sizing: border-box;
+	background: rgba(249,248,244,1.00);
+}
+.Gallery21_Gallery21 .SectionTitle {
+	position: relative;
+	flex: none;
+	margin-bottom: 80px;
+	width: 768px;
+	height: 109px;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+	align-items: center;
+}
+.Gallery21_Gallery21 .SectionTitle .ImageGallery {
+	position: relative;
+	flex: none;
+	margin-bottom: 24px;
+	height: 58px;
+	align-self: stretch;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 48px;
+	font-weight: 700;
+	line-height: 57.60000228881836px;
+}
+.Gallery21_Gallery21 .SectionTitle .Loremipsumdolorsitametconsecteturadipiscingelit {
+	position: relative;
+	flex: none;
+	margin-bottom: 24px;
+	height: 27px;
+	align-self: stretch;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 18px;
+	font-weight: 400;
+	line-height: 27px;
+}
+.Gallery21_Gallery21 .Content {
+	position: relative;
+	flex: none;
+	margin-bottom: 80px;
+	width: 1984px;
+	height: 736px;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+}
+.Gallery21_Gallery21 .Content .Content_1 {
+	position: relative;
+	flex: none;
+	margin-bottom: 48px;
+	width: 1984px;
+	height: 640px;
+	display: flex;
+	box-sizing: border-box;
+}
+.Gallery21_Gallery21 .Content .Content_1 .PlaceholderImage {
+	position: relative;
+	flex: none;
+	margin-right: 32px;
+	width: 640px;
+	height: 640px;
+	object-fit: cover;
+	overflow: hidden;
+}
+.Gallery21_Gallery21 .Content .Content_1 .PlaceholderImage_1 {
+	position: relative;
+	flex: none;
+	margin-right: 32px;
+	width: 640px;
+	height: 640px;
+	object-fit: cover;
+	overflow: hidden;
+}
+.Gallery21_Gallery21 .Content .Content_1 .PlaceholderImage_2 {
+	position: relative;
+	flex: none;
+	margin-right: 32px;
+	width: 640px;
+	height: 640px;
+	object-fit: cover;
+	overflow: hidden;
+}
+.Gallery21_Gallery21 .Content .Content_2 {
+	position: relative;
+	flex: none;
+	margin-bottom: 48px;
+	width: 1312px;
+	height: 48px;
+	display: flex;
+	box-sizing: border-box;
+	justify-content: space-between;
+	align-items: center;
+}
+.Gallery21_Gallery21 .Content .Content_2 .SliderDots {
+	position: relative;
+	flex: none;
+	width: 56px;
+	height: 8px;
+	display: flex;
+	box-sizing: border-box;
+}
+.Gallery21_Gallery21 .Content .Content_2 .SliderDots .Dot {
+	position: relative;
+	flex: none;
+	margin-right: 8px;
+	width: 14.285714285714285%;
+	height: 100%;
+	background: rgba(55,55,55,1.00);
+	border-radius: 50%;
+}
+.Gallery21_Gallery21 .Content .Content_2 .SliderDots .Dot_1 {
+	position: relative;
+	flex: none;
+	margin-right: 8px;
+	width: 14.285714285714285%;
+	height: 100%;
+	background: rgba(141,141,141,1.00);
+	border-radius: 50%;
+}
+.Gallery21_Gallery21 .Content .Content_2 .SliderDots .Dot_2 {
+	position: relative;
+	flex: none;
+	margin-right: 8px;
+	width: 14.285714285714285%;
+	height: 100%;
+	background: rgba(141,141,141,1.00);
+	border-radius: 50%;
+}
+.Gallery21_Gallery21 .Content .Content_2 .SliderDots .Dot_3 {
+	position: relative;
+	flex: none;
+	margin-right: 8px;
+	width: 14.285714285714285%;
+	height: 100%;
+	background: rgba(141,141,141,1.00);
+	border-radius: 50%;
+}
+.Gallery21_Gallery21 .Content .Content_2 .SliderButtons {
+	position: relative;
+	flex: none;
+	width: 111px;
+	height: 48px;
+	display: flex;
+	box-sizing: border-box;
+}
+.Gallery21_Gallery21 .Content .Content_2 .SliderButtons .Button {
+	position: relative;
+	flex: none;
+	margin-right: 15px;
+	width: 48px;
+	height: 48px;
+	display: flex;
+	padding-top: 12px;
+	padding-right: 12px;
+	padding-bottom: 12px;
+	padding-left: 12px;
+	box-sizing: border-box;
+	justify-content: center;
+	align-items: center;
+	border-radius: 50px;
+	border: 1px solid rgba(55.25000050663948,55.25000050663948,55.25000050663948,1);
+	box-sizing: border-box;
+}
+.Gallery21_Gallery21 .Content .Content_2 .SliderButtons .Button .Icon {
+	position: relative;
+	flex: none;
+	margin-right: 8px;
+	width: 24px;
+	height: 24px;
+}
+.Gallery21_Gallery21 .Content .Content_2 .SliderButtons .Button .Icon .Vector {
+	position: absolute;
+	left: 4px;
+	top: 4px;
+	width: 66.66666666666666%;
+	height: 66.66666666666666%;
+}
+.Gallery21_Gallery21 .Content .Content_2 .SliderButtons .Button_1 {
+	position: relative;
+	flex: none;
+	margin-right: 15px;
+	width: 48px;
+	height: 48px;
+	display: flex;
+	padding-top: 12px;
+	padding-right: 12px;
+	padding-bottom: 12px;
+	padding-left: 12px;
+	box-sizing: border-box;
+	justify-content: center;
+	align-items: center;
+	border-radius: 50px;
+	border: 1px solid rgba(55.25000050663948,55.25000050663948,55.25000050663948,1);
+	box-sizing: border-box;
+}
+.Gallery21_Gallery21 .Content .Content_2 .SliderButtons .Button_1 .Icon_1 {
+	position: relative;
+	flex: none;
+	margin-right: 8px;
+	width: 24px;
+	height: 24px;
+}
+.Gallery21_Gallery21 .Content .Content_2 .SliderButtons .Button_1 .Icon_1 .Vector_1 {
+	position: absolute;
+	left: 4px;
+	top: 4px;
+	width: 66.66666666666666%;
+	height: 66.66666666666666%;
+}

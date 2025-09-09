@@ -1,0 +1,375 @@
+
+.Row_1_Row {
+	position: relative;
+	left: 0px;
+	top: 0px;
+	margin: auto;
+	width: 100%;
+	height: 100vh;
+	overflow: auto;
+	display: flex;
+	box-sizing: border-box;
+	justify-content: center;
+}
+.Row_1_Row .Column {
+	position: relative;
+	flex: none;
+	margin-right: 17.6px;
+	height: 495.00000000000006px;
+	align-self: stretch;
+	display: flex;
+	padding-top: 55.00000000000001px;
+	padding-right: 55.00000000000001px;
+	padding-bottom: 55.00000000000001px;
+	padding-left: 55.00000000000001px;
+	box-sizing: border-box;
+	justify-content: center;
+	background: rgba(231,248,255,1.00);
+	border-radius: 11px;
+}
+.Row_1_Row .Column .SectionTitle {
+	position: relative;
+	flex: none;
+	margin-right: 30.800000000000004px;
+	height: 385.00000000000006px;
+	align-self: stretch;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+	justify-content: center;
+}
+.Row_1_Row .Column .SectionTitle .world {
+	position: relative;
+	flex: none;
+	margin-bottom: 26.400000000000002px;
+	width: 39.6px;
+	height: 39.6px;
+}
+.Row_1_Row .Column .SectionTitle .Centralizedbiddingsystem {
+	position: relative;
+	flex: none;
+	margin-bottom: 26.400000000000002px;
+	height: 74.80000000000001px;
+	align-self: stretch;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 26.400000000000002px;
+	font-weight: 700;
+	line-height: 36.959998321533206px;
+}
+.Row_1_Row .Column .SectionTitle .TheplatformwillintroduceacentralizedbiddingsystemwherefarmerscanlisttheircropsforsaleandcooperativescanplacebidsThissystemwillensurethatfarmersreceivecompetitivepricesfortheircropsandreducetheirdependencyonmiddlemen {
+	position: relative;
+	flex: none;
+	margin-bottom: 26.400000000000002px;
+	height: 105.60000000000001px;
+	align-self: stretch;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 17.6px;
+	font-weight: 400;
+	line-height: 26.400000000000002px;
+}
+.Row_1_Row .Column .SectionTitle .a {
+	position: relative;
+	flex: none;
+	margin-bottom: 26.400000000000002px;
+	width: 218.9px;
+	height: 57.2px;
+	display: flex;
+	padding-top: 8.8px;
+	padding-right: 11px;
+	padding-bottom: 8.8px;
+	padding-left: 33px;
+	box-sizing: border-box;
+	align-items: center;
+	background: rgba(26,188,254,1.00);
+	border-radius: 105.60000000000001px;
+}
+.Row_1_Row .Column .SectionTitle .a .Seemore {
+	position: relative;
+	flex: none;
+	margin-right: 47.300000000000004px;
+	width: 88px;
+	height: 22px;
+	display: flex;
+	justify-content: center;
+	text-align: center;
+	align-items: center;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 18.992380523681643px;
+	font-weight: 500;
+	line-height: 22px;
+}
+.Row_1_Row .Column .SectionTitle .a .div {
+	position: relative;
+	flex: none;
+	margin-right: 47.300000000000004px;
+	width: 39.6px;
+	height: 39.6px;
+	background: rgba(255,255,255,1.00);
+}
+.Row_1_Row .Column .SectionTitle .a .div ._640120add2569eeddbf10c4e_arrowblacksvg {
+	position: absolute;
+	left: 50.416666666666664%;
+	top: 55.00000000000001%;
+	transform: translate(-50%, -50%);
+	width: 19.8px;
+	height: 19.8px;
+	display: flex;
+	box-sizing: border-box;
+}
+.Row_1_Row .Column .SectionTitle .a .div ._640120add2569eeddbf10c4e_arrowblacksvg ._640120add2569eeddbf10c4e_arrowblacksvg_1 {
+	position: relative;
+	flex: none;
+	margin-right: NaNpx;
+	width: 19.8px;
+	height: 19.8px;
+}
+.Row_1_Row .Column .SectionTitle .a .div ._640120add2569eeddbf10c4e_arrowblacksvg ._640120add2569eeddbf10c4e_arrowblacksvg_1 .Vector {
+	position: absolute;
+	left: 1.375px;
+	top: 1.8197265625px;
+	width: 86.1109733581543%;
+	height: 81.61819246080186%;
+}
+.Row_1_Row .Column ._8 {
+	position: relative;
+	flex: none;
+	margin-right: 30.800000000000004px;
+	width: 241.14263916015628px;
+	height: 226.6963104248047px;
+}
+.Row_1_Row .Column ._8 .Rectangle21 {
+	position: absolute;
+	left: 0px;
+	top: 0px;
+	width: 241.14263916015628px;
+	height: 226.6963104248047px;
+	background: rgba(217,217,217,1.00);
+	border: 1px solid rgba(0,0,0,1);
+	box-sizing: border-box;
+}
+.Row_1_Row .Column ._8 .Vector_1 {
+	position: absolute;
+	left: 13.335351562500001px;
+	top: 16.459716796875px;
+	width: 261.0712600708008px;
+	height: 254.84124450683595px;
+}
+.Row_1_Row .Column_1 {
+	position: relative;
+	flex: none;
+	margin-right: 17.6px;
+	height: 495.00000000000006px;
+	align-self: stretch;
+	display: flex;
+	padding-top: 55.00000000000001px;
+	padding-right: 55.00000000000001px;
+	padding-bottom: 55.00000000000001px;
+	padding-left: 55.00000000000001px;
+	box-sizing: border-box;
+	justify-content: center;
+	background: rgba(241,237,241,1.00);
+	border-radius: 11px;
+}
+.Row_1_Row .Column_1 .SectionTitle_1 {
+	position: relative;
+	flex: none;
+	margin-right: 55.00000000000001px;
+	height: 385.00000000000006px;
+	align-self: stretch;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+	justify-content: center;
+}
+.Row_1_Row .Column_1 .SectionTitle_1 .adapt {
+	position: relative;
+	flex: none;
+	margin-bottom: 26.400000000000002px;
+	width: 39.6px;
+	height: 41.800000000000004px;
+}
+.Row_1_Row .Column_1 .SectionTitle_1 .adapt .adapt_1 {
+	position: absolute;
+	left: 0px;
+	top: 0px;
+	width: 100.00150468614366%;
+	height: 100.00066255268298%;
+}
+.Row_1_Row .Column_1 .SectionTitle_1 .adapt .adapt_1 .Path1557 {
+	position: absolute;
+	left: 0px;
+	top: 22.243310546875px;
+	width: 31.703911680067005%;
+	height: 28.106227170944887%;
+}
+.Row_1_Row .Column_1 .SectionTitle_1 .adapt .adapt_1 .Path1558 {
+	position: absolute;
+	left: 13.829492187500001px;
+	top: 0px;
+	width: 28.60064386882471%;
+	height: 28.119387789315265%;
+}
+.Row_1_Row .Column_1 .SectionTitle_1 .adapt .adapt_1 .Path1559 {
+	position: absolute;
+	left: 28.292773437500003px;
+	top: 22.214306640625px;
+	width: 28.5558880767709%;
+	height: 28.165761150537193%;
+}
+.Row_1_Row .Column_1 .SectionTitle_1 .adapt .adapt_1 .Path1560 {
+	position: absolute;
+	left: 3.1560546875px;
+	top: 6.3072753906250005px;
+	width: 24.432810734735668%;
+	height: 39.76718002782301%;
+}
+.Row_1_Row .Column_1 .SectionTitle_1 .adapt .adapt_1 .Path1561 {
+	position: absolute;
+	left: 10.639062500000001px;
+	top: 34.6048828125px;
+	width: 45.37668826953737%;
+	height: 9.428340156911514%;
+}
+.Row_1_Row .Column_1 .SectionTitle_1 .adapt .adapt_1 .Path1562 {
+	position: absolute;
+	left: 26.135742187500004px;
+	top: 6.347021484375px;
+	width: 24.37255531916562%;
+	height: 34.77352593545294%;
+}
+.Row_1_Row .Column_1 .SectionTitle_1 .adapt .adapt_1 .Path1563 {
+	position: absolute;
+	left: 6.93515625px;
+	top: 0.9157714843750001px;
+	width: 15.838343668534922%;
+	height: 11.25773324360154%;
+}
+.Row_1_Row .Column_1 .SectionTitle_1 .adapt .adapt_1 .Path1564 {
+	position: absolute;
+	left: 34.766015625px;
+	top: 8.528759765625px;
+	width: 11.581718168896572%;
+	height: 15.578252073123647%;
+}
+.Row_1_Row .Column_1 .SectionTitle_1 .adapt .adapt_1 .Path1565 {
+	position: absolute;
+	left: 4.01328125px;
+	top: 35.2880859375px;
+	width: 11.502486244514602%;
+	height: 15.579141744979541%;
+}
+.Row_1_Row .Column_1 .SectionTitle_1 .Adaptingtochangesinagriculturalpracticesandpolicies {
+	position: relative;
+	flex: none;
+	margin-bottom: 26.400000000000002px;
+	height: 74.80000000000001px;
+	align-self: stretch;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 26.400000000000002px;
+	font-weight: 700;
+	line-height: 36.959998321533206px;
+}
+.Row_1_Row .Column_1 .SectionTitle_1 .GPT4willanalyzethecollecteddatatoidentifytrendsandchangesinagriculturalpracticesandpoliciesThisinformationwillbeprovidedtofarmersthroughtheplatformhelpingthemadapttonewtechniquesandregulations {
+	position: relative;
+	flex: none;
+	margin-bottom: 26.400000000000002px;
+	height: 105.60000000000001px;
+	align-self: stretch;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 17.6px;
+	font-weight: 400;
+	line-height: 26.400000000000002px;
+}
+.Row_1_Row .Column_1 .SectionTitle_1 .a_1 {
+	position: relative;
+	flex: none;
+	margin-bottom: 26.400000000000002px;
+	width: 218.9px;
+	height: 57.2px;
+	display: flex;
+	padding-top: 8.8px;
+	padding-right: 11px;
+	padding-bottom: 8.8px;
+	padding-left: 33px;
+	box-sizing: border-box;
+	align-items: center;
+	background: rgba(162,133,208,1.00);
+	border-radius: 105.60000000000001px;
+}
+.Row_1_Row .Column_1 .SectionTitle_1 .a_1 .Seemore_1 {
+	position: relative;
+	flex: none;
+	margin-right: 47.300000000000004px;
+	width: 88px;
+	height: 22px;
+	display: flex;
+	justify-content: center;
+	text-align: center;
+	align-items: center;
+	color: rgba(255,255,255,1.00);
+	font-family: Poppins;
+	font-size: 18.992380523681643px;
+	font-weight: 500;
+	line-height: 22px;
+}
+.Row_1_Row .Column_1 .SectionTitle_1 .a_1 .div_1 {
+	position: relative;
+	flex: none;
+	margin-right: 47.300000000000004px;
+	width: 39.6px;
+	height: 39.6px;
+	background: rgba(255,255,255,1.00);
+}
+.Row_1_Row .Column_1 .SectionTitle_1 .a_1 .div_1 ._640120add2569eeddbf10c4e_arrowblacksvg_2 {
+	position: absolute;
+	left: 50.416666666666664%;
+	top: 55.00000000000001%;
+	transform: translate(-50%, -50%);
+	width: 19.8px;
+	height: 19.8px;
+	display: flex;
+	box-sizing: border-box;
+}
+.Row_1_Row .Column_1 .SectionTitle_1 .a_1 .div_1 ._640120add2569eeddbf10c4e_arrowblacksvg_2 ._640120add2569eeddbf10c4e_arrowblacksvg_3 {
+	position: relative;
+	flex: none;
+	margin-right: NaNpx;
+	width: 19.8px;
+	height: 19.8px;
+}
+.Row_1_Row .Column_1 .SectionTitle_1 .a_1 .div_1 ._640120add2569eeddbf10c4e_arrowblacksvg_2 ._640120add2569eeddbf10c4e_arrowblacksvg_3 .Vector_2 {
+	position: absolute;
+	left: 1.375px;
+	top: 1.8197265625px;
+	width: 86.1109733581543%;
+	height: 81.61819246080186%;
+}
+.Row_1_Row .Column_1 ._10 {
+	position: relative;
+	flex: none;
+	margin-right: 55.00000000000001px;
+	width: 304.70000000000005px;
+	height: 286.4460693359375px;
+}
+.Row_1_Row .Column_1 ._10 .Rectangle18 {
+	position: absolute;
+	left: 0px;
+	top: 0px;
+	width: 304.70000000000005px;
+	height: 286.4460693359375px;
+	background: rgba(217,217,217,1.00);
+	border: 1px solid rgba(0,0,0,1);
+	box-sizing: border-box;
+}
+.Row_1_Row .Column_1 ._10 .Vector_3 {
+	position: absolute;
+	left: 0px;
+	top: 72.06181640625px;
+	width: 311.6677520751953px;
+	height: 354.00412292480473px;
+}

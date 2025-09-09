@@ -1,0 +1,448 @@
+
+.FAQ1_FAQ1 {
+	position: relative;
+	left: 0px;
+	top: 0px;
+	margin: auto;
+	width: 100%;
+	height: 100vh;
+	overflow: auto;
+	display: flex;
+	padding-top: 112px;
+	padding-right: 64px;
+	padding-bottom: 112px;
+	padding-left: 64px;
+	box-sizing: border-box;
+	justify-content: center;
+	background: rgba(249,248,244,1.00);
+}
+.FAQ1_FAQ1 .Container {
+	position: relative;
+	flex: none;
+	margin-right: 48px;
+	width: 768px;
+	height: 819px;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+	align-items: center;
+}
+.FAQ1_FAQ1 .Container .SectionTitle {
+	position: relative;
+	flex: none;
+	margin-bottom: 80px;
+	width: 768px;
+	height: 136px;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+}
+.FAQ1_FAQ1 .Container .SectionTitle .FAQs {
+	position: relative;
+	flex: none;
+	margin-bottom: 24px;
+	height: 58px;
+	align-self: stretch;
+	display: flex;
+	justify-content: center;
+	text-align: center;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 48px;
+	font-weight: 700;
+	line-height: 57.60000228881836px;
+}
+.FAQ1_FAQ1 .Container .SectionTitle .LoremipsumdolorsitametconsecteturadipiscingelitSuspendissevariusenimineroselementumtristique {
+	position: relative;
+	flex: none;
+	margin-bottom: 24px;
+	height: 54px;
+	align-self: stretch;
+	display: flex;
+	justify-content: center;
+	text-align: center;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 18px;
+	font-weight: 400;
+	line-height: 27px;
+}
+.FAQ1_FAQ1 .Container .Accordion {
+	position: relative;
+	flex: none;
+	margin-bottom: 80px;
+	height: 366px;
+	align-self: stretch;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+}
+.FAQ1_FAQ1 .Container .Accordion .AccordionItem {
+	position: relative;
+	flex: none;
+	margin-bottom: NaNpx;
+	height: 73px;
+	align-self: stretch;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+}
+.FAQ1_FAQ1 .Container .Accordion .AccordionItem .Divider {
+	position: relative;
+	flex: none;
+	margin-bottom: NaNpx;
+	width: 768px;
+	height: 1px;
+	background: rgba(55,55,55,1.00);
+}
+.FAQ1_FAQ1 .Container .Accordion .AccordionItem .Title {
+	position: relative;
+	flex: none;
+	margin-bottom: NaNpx;
+	width: 768px;
+	height: 72px;
+	display: flex;
+	padding-top: 20px;
+	padding-bottom: 20px;
+	box-sizing: border-box;
+	align-items: center;
+}
+.FAQ1_FAQ1 .Container .Accordion .AccordionItem .Title .Questiontextgoeshere {
+	position: relative;
+	flex: none;
+	margin-right: 12px;
+	width: 100%;
+	height: 27px;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 18px;
+	font-weight: 700;
+	line-height: 27px;
+}
+.FAQ1_FAQ1 .Container .Accordion .AccordionItem .Title .Icon {
+	position: relative;
+	flex: none;
+	margin-right: 12px;
+	width: 32px;
+	height: 32px;
+}
+.FAQ1_FAQ1 .Container .Accordion .AccordionItem .Title .Icon .Vector {
+	position: absolute;
+	left: 7.603515625px;
+	top: 11.603515625px;
+	width: 52.47788429260254%;
+	height: 29.687654972076416%;
+}
+.FAQ1_FAQ1 .Container .Accordion .AccordionItem_1 {
+	position: relative;
+	flex: none;
+	margin-bottom: NaNpx;
+	height: 73px;
+	align-self: stretch;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+}
+.FAQ1_FAQ1 .Container .Accordion .AccordionItem_1 .Divider_1 {
+	position: relative;
+	flex: none;
+	margin-bottom: NaNpx;
+	width: 768px;
+	height: 1px;
+	background: rgba(55,55,55,1.00);
+}
+.FAQ1_FAQ1 .Container .Accordion .AccordionItem_1 .Title_1 {
+	position: relative;
+	flex: none;
+	margin-bottom: NaNpx;
+	width: 768px;
+	height: 72px;
+	display: flex;
+	padding-top: 20px;
+	padding-bottom: 20px;
+	box-sizing: border-box;
+	align-items: center;
+}
+.FAQ1_FAQ1 .Container .Accordion .AccordionItem_1 .Title_1 .Questiontextgoeshere_1 {
+	position: relative;
+	flex: none;
+	margin-right: 12px;
+	width: 100%;
+	height: 27px;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 18px;
+	font-weight: 700;
+	line-height: 27px;
+}
+.FAQ1_FAQ1 .Container .Accordion .AccordionItem_1 .Title_1 .Icon_1 {
+	position: relative;
+	flex: none;
+	margin-right: 12px;
+	width: 32px;
+	height: 32px;
+}
+.FAQ1_FAQ1 .Container .Accordion .AccordionItem_1 .Title_1 .Icon_1 .Vector_1 {
+	position: absolute;
+	left: 7.603515625px;
+	top: 11.603515625px;
+	width: 52.47788429260254%;
+	height: 29.687654972076416%;
+}
+.FAQ1_FAQ1 .Container .Accordion .AccordionItem_2 {
+	position: relative;
+	flex: none;
+	margin-bottom: NaNpx;
+	height: 73px;
+	align-self: stretch;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+}
+.FAQ1_FAQ1 .Container .Accordion .AccordionItem_2 .Divider_2 {
+	position: relative;
+	flex: none;
+	margin-bottom: NaNpx;
+	width: 768px;
+	height: 1px;
+	background: rgba(55,55,55,1.00);
+}
+.FAQ1_FAQ1 .Container .Accordion .AccordionItem_2 .Title_2 {
+	position: relative;
+	flex: none;
+	margin-bottom: NaNpx;
+	width: 768px;
+	height: 72px;
+	display: flex;
+	padding-top: 20px;
+	padding-bottom: 20px;
+	box-sizing: border-box;
+	align-items: center;
+}
+.FAQ1_FAQ1 .Container .Accordion .AccordionItem_2 .Title_2 .Questiontextgoeshere_2 {
+	position: relative;
+	flex: none;
+	margin-right: 12px;
+	width: 100%;
+	height: 27px;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 18px;
+	font-weight: 700;
+	line-height: 27px;
+}
+.FAQ1_FAQ1 .Container .Accordion .AccordionItem_2 .Title_2 .Icon_2 {
+	position: relative;
+	flex: none;
+	margin-right: 12px;
+	width: 32px;
+	height: 32px;
+}
+.FAQ1_FAQ1 .Container .Accordion .AccordionItem_2 .Title_2 .Icon_2 .Vector_2 {
+	position: absolute;
+	left: 7.603515625px;
+	top: 11.603515625px;
+	width: 52.47788429260254%;
+	height: 29.687654972076416%;
+}
+.FAQ1_FAQ1 .Container .Accordion .AccordionItem_3 {
+	position: relative;
+	flex: none;
+	margin-bottom: NaNpx;
+	height: 73px;
+	align-self: stretch;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+}
+.FAQ1_FAQ1 .Container .Accordion .AccordionItem_3 .Divider_3 {
+	position: relative;
+	flex: none;
+	margin-bottom: NaNpx;
+	width: 768px;
+	height: 1px;
+	background: rgba(55,55,55,1.00);
+}
+.FAQ1_FAQ1 .Container .Accordion .AccordionItem_3 .Title_3 {
+	position: relative;
+	flex: none;
+	margin-bottom: NaNpx;
+	width: 768px;
+	height: 72px;
+	display: flex;
+	padding-top: 20px;
+	padding-bottom: 20px;
+	box-sizing: border-box;
+	align-items: center;
+}
+.FAQ1_FAQ1 .Container .Accordion .AccordionItem_3 .Title_3 .Questiontextgoeshere_3 {
+	position: relative;
+	flex: none;
+	margin-right: 12px;
+	width: 100%;
+	height: 27px;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 18px;
+	font-weight: 700;
+	line-height: 27px;
+}
+.FAQ1_FAQ1 .Container .Accordion .AccordionItem_3 .Title_3 .Icon_3 {
+	position: relative;
+	flex: none;
+	margin-right: 12px;
+	width: 32px;
+	height: 32px;
+}
+.FAQ1_FAQ1 .Container .Accordion .AccordionItem_3 .Title_3 .Icon_3 .Vector_3 {
+	position: absolute;
+	left: 7.603515625px;
+	top: 11.603515625px;
+	width: 52.47788429260254%;
+	height: 29.687654972076416%;
+}
+.FAQ1_FAQ1 .Container .Accordion .AccordionItem_4 {
+	position: relative;
+	flex: none;
+	margin-bottom: NaNpx;
+	height: 73px;
+	align-self: stretch;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+}
+.FAQ1_FAQ1 .Container .Accordion .AccordionItem_4 .Divider_4 {
+	position: relative;
+	flex: none;
+	margin-bottom: NaNpx;
+	width: 768px;
+	height: 1px;
+	background: rgba(55,55,55,1.00);
+}
+.FAQ1_FAQ1 .Container .Accordion .AccordionItem_4 .Title_4 {
+	position: relative;
+	flex: none;
+	margin-bottom: NaNpx;
+	width: 768px;
+	height: 72px;
+	display: flex;
+	padding-top: 20px;
+	padding-bottom: 20px;
+	box-sizing: border-box;
+	align-items: center;
+}
+.FAQ1_FAQ1 .Container .Accordion .AccordionItem_4 .Title_4 .Questiontextgoeshere_4 {
+	position: relative;
+	flex: none;
+	margin-right: 12px;
+	width: 100%;
+	height: 27px;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 18px;
+	font-weight: 700;
+	line-height: 27px;
+}
+.FAQ1_FAQ1 .Container .Accordion .AccordionItem_4 .Title_4 .Icon_4 {
+	position: relative;
+	flex: none;
+	margin-right: 12px;
+	width: 32px;
+	height: 32px;
+}
+.FAQ1_FAQ1 .Container .Accordion .AccordionItem_4 .Title_4 .Icon_4 .Vector_4 {
+	position: absolute;
+	left: 7.603515625px;
+	top: 11.603515625px;
+	width: 52.47788429260254%;
+	height: 29.687654972076416%;
+}
+.FAQ1_FAQ1 .Container .Accordion .Divider_5 {
+	position: relative;
+	flex: none;
+	margin-bottom: NaNpx;
+	width: 768px;
+	height: 1px;
+	background: rgba(55,55,55,1.00);
+}
+.FAQ1_FAQ1 .Container .Content {
+	position: relative;
+	flex: none;
+	margin-bottom: 80px;
+	width: 560px;
+	height: 157px;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+	align-items: center;
+}
+.FAQ1_FAQ1 .Container .Content .Content_1 {
+	position: relative;
+	flex: none;
+	margin-bottom: 24px;
+	height: 85px;
+	align-self: stretch;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+	align-items: center;
+}
+.FAQ1_FAQ1 .Container .Content .Content_1 .Stillhaveaquestion {
+	position: relative;
+	flex: none;
+	margin-bottom: 16px;
+	height: 42px;
+	align-self: stretch;
+	display: flex;
+	justify-content: center;
+	text-align: center;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 32px;
+	font-weight: 700;
+	line-height: 41.599998474121094px;
+}
+.FAQ1_FAQ1 .Container .Content .Content_1 .Loremipsumdolorsitametconsecteturadipiscingelit {
+	position: relative;
+	flex: none;
+	margin-bottom: 16px;
+	height: 27px;
+	align-self: stretch;
+	display: flex;
+	justify-content: center;
+	text-align: center;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 18px;
+	font-weight: 400;
+	line-height: 27px;
+}
+.FAQ1_FAQ1 .Container .Content .Button {
+	position: relative;
+	flex: none;
+	margin-bottom: 24px;
+	width: 114px;
+	height: 48px;
+	display: flex;
+	padding-top: 12px;
+	padding-right: 24px;
+	padding-bottom: 12px;
+	padding-left: 24px;
+	box-sizing: border-box;
+	justify-content: center;
+	align-items: center;
+	border-radius: 100px;
+	border: 1px solid rgba(55.25000050663948,55.25000050663948,55.25000050663948,1);
+}
+.FAQ1_FAQ1 .Container .Content .Button .Button_1 {
+	position: relative;
+	flex: none;
+	margin-right: 8px;
+	width: 66px;
+	height: 24px;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 400;
+	line-height: 24px;
+}

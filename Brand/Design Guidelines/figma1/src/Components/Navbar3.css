@@ -1,0 +1,207 @@
+
+.Navbar3_Navbar3 {
+	position: relative;
+	left: 0px;
+	top: 0px;
+	margin: auto;
+	width: 100%;
+	height: 100vh;
+	overflow: auto;
+	display: flex;
+	flex-direction: column;
+	padding-right: 64px;
+	padding-left: 64px;
+	box-sizing: border-box;
+	justify-content: center;
+	align-items: center;
+	background: rgba(249,248,244,1.00);
+}
+.Navbar3_Navbar3 .Container {
+	position: relative;
+	flex: none;
+	margin-bottom: NaNpx;
+	height: 40px;
+	align-self: stretch;
+	display: flex;
+	box-sizing: border-box;
+	justify-content: center;
+	align-items: center;
+}
+.Navbar3_Navbar3 .Container .Column {
+	position: relative;
+	flex: none;
+	margin-right: 32px;
+	width: 592.5px;
+	height: 24px;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+}
+.Navbar3_Navbar3 .Container .Column .Column_1 {
+	position: relative;
+	flex: none;
+	margin-bottom: NaNpx;
+	width: 405px;
+	height: 24px;
+	display: flex;
+	box-sizing: border-box;
+}
+.Navbar3_Navbar3 .Container .Column .Column_1 .LinkOne {
+	position: relative;
+	flex: none;
+	margin-right: 32px;
+	width: 67px;
+	height: 24px;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 400;
+	line-height: 24px;
+}
+.Navbar3_Navbar3 .Container .Column .Column_1 .LinkTwo {
+	position: relative;
+	flex: none;
+	margin-right: 32px;
+	width: 66px;
+	height: 24px;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 400;
+	line-height: 24px;
+}
+.Navbar3_Navbar3 .Container .Column .Column_1 .LinkThree {
+	position: relative;
+	flex: none;
+	margin-right: 32px;
+	width: 79px;
+	height: 24px;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 400;
+	line-height: 24px;
+}
+.Navbar3_Navbar3 .Container .Column .Column_1 .NavLinkDropdown {
+	position: relative;
+	flex: none;
+	margin-right: 32px;
+	width: 97px;
+	height: 24px;
+	display: flex;
+	box-sizing: border-box;
+	justify-content: center;
+	align-items: center;
+}
+.Navbar3_Navbar3 .Container .Column .Column_1 .NavLinkDropdown .LinkFour {
+	position: relative;
+	flex: none;
+	margin-right: 4px;
+	width: 69px;
+	height: 24px;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 400;
+	line-height: 24px;
+}
+.Navbar3_Navbar3 .Container .Column .Column_1 .NavLinkDropdown .ChevronDown {
+	position: relative;
+	flex: none;
+	margin-right: 4px;
+	width: 24px;
+	height: 24px;
+}
+.Navbar3_Navbar3 .Container .Column .Column_1 .NavLinkDropdown .ChevronDown .Vector {
+	position: absolute;
+	left: 5.703125px;
+	top: 8.70263671875px;
+	width: 52.47788429260254%;
+	height: 29.687654972076416%;
+}
+.Navbar3_Navbar3 .Container .Column_2 {
+	position: relative;
+	flex: none;
+	margin-right: 32px;
+	width: 63px;
+	height: 27px;
+	display: flex;
+	box-sizing: border-box;
+}
+.Navbar3_Navbar3 .Container .Column_2 .logo {
+	position: relative;
+	flex: none;
+	margin-right: NaNpx;
+	width: 63px;
+	height: 27px;
+}
+.Navbar3_Navbar3 .Container .Column_2 .logo .Vector_1 {
+	position: absolute;
+	left: 0.564453125px;
+	top: 0.97998046875px;
+	width: 20.133407532222687%;
+	height: 74.14810745804398%;
+}
+.Navbar3_Navbar3 .Container .Column_2 .logo .Vector_2 {
+	position: absolute;
+	left: 13.859375px;
+	top: 6.02001953125px;
+	width: 24.488889603387744%;
+	height: 56.62218729654948%;
+}
+.Navbar3_Navbar3 .Container .Column_2 .logo .Vector_3 {
+	position: absolute;
+	left: 30.2724609375px;
+	top: 6.02001953125px;
+	width: 23.99999830457899%;
+	height: 75.49625679298684%;
+}
+.Navbar3_Navbar3 .Container .Column_2 .logo .Vector_4 {
+	position: absolute;
+	left: 47.2333984375px;
+	top: 6.02001953125px;
+	width: 24.4888911171565%;
+	height: 56.62218729654948%;
+}
+.Navbar3_Navbar3 .Container .Column_3 {
+	position: relative;
+	flex: none;
+	margin-right: 32px;
+	width: 592.5px;
+	height: 40px;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+	justify-content: center;
+	align-items: flex-end;
+}
+.Navbar3_Navbar3 .Container .Column_3 .Button {
+	position: relative;
+	flex: none;
+	margin-bottom: NaNpx;
+	width: 93px;
+	height: 40px;
+	display: flex;
+	padding-top: 8px;
+	padding-right: 20px;
+	padding-bottom: 8px;
+	padding-left: 20px;
+	box-sizing: border-box;
+	justify-content: center;
+	align-items: center;
+	background: rgba(55,55,55,1.00);
+	border-radius: 100px;
+	border: 1px solid rgba(55.25000050663948,55.25000050663948,55.25000050663948,1);
+}
+.Navbar3_Navbar3 .Container .Column_3 .Button .Button_1 {
+	position: relative;
+	flex: none;
+	margin-right: 8px;
+	width: 53px;
+	height: 24px;
+	color: rgba(249,248,244,1.00);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 400;
+	line-height: 24px;
+}

@@ -1,0 +1,66 @@
+
+.Banners10_Banners10 {
+	position: relative;
+	left: 0px;
+	top: 0px;
+	margin: auto;
+	width: 100%;
+	height: 100vh;
+	overflow: auto;
+	display: flex;
+	flex-direction: column;
+	padding-right: 64px;
+	padding-left: 64px;
+	box-sizing: border-box;
+	align-items: center;
+	background: rgba(249,248,244,1.00);
+}
+.Banners10_Banners10 .Container {
+	position: relative;
+	flex: none;
+	margin-bottom: NaNpx;
+	height: 48px;
+	align-self: stretch;
+	display: flex;
+	padding-top: 8px;
+	padding-bottom: 8px;
+	box-sizing: border-box;
+	align-items: center;
+}
+.Banners10_Banners10 .Container .Content {
+	position: relative;
+	flex: none;
+	margin-right: 16px;
+	width: 1264px;
+	height: 24px;
+	display: flex;
+	padding-left: 48px;
+	box-sizing: border-box;
+	justify-content: center;
+}
+.Banners10_Banners10 .Container .Content .Mediumlengthbannerheadingwithlinkgoeshere {
+	position: relative;
+	flex: none;
+	margin-right: NaNpx;
+	width: 403px;
+	height: 24px;
+	color: rgba(55,55,55,1.00);
+	font-family: Roboto;
+	font-size: 16px;
+	font-weight: 400;
+	line-height: 24px;
+}
+.Banners10_Banners10 .Container .Icon {
+	position: relative;
+	flex: none;
+	margin-right: 16px;
+	width: 32px;
+	height: 32px;
+}
+.Banners10_Banners10 .Container .Icon .Vector {
+	position: absolute;
+	left: 8.96875px;
+	top: 8.96923828125px;
+	width: 43.94145905971527%;
+	height: 43.94145905971527%;
+}

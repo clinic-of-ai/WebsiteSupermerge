@@ -1,0 +1,330 @@
+
+.Contact1_Contact1 {
+	position: relative;
+	left: 0px;
+	top: 0px;
+	margin: auto;
+	width: 100%;
+	height: 100vh;
+	overflow: auto;
+	display: flex;
+	flex-direction: column;
+	padding-top: 112px;
+	padding-right: 64px;
+	padding-bottom: 112px;
+	padding-left: 64px;
+	box-sizing: border-box;
+	justify-content: center;
+	align-items: center;
+	background: rgba(249,248,244,1.00);
+}
+.Contact1_Contact1 .SectionTitle {
+	position: relative;
+	flex: none;
+	margin-bottom: 80px;
+	width: 768px;
+	height: 149px;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+	align-items: center;
+}
+.Contact1_Contact1 .SectionTitle .Tagline {
+	position: relative;
+	flex: none;
+	margin-bottom: 16px;
+	width: 61px;
+	height: 24px;
+	display: flex;
+	justify-content: center;
+	text-align: center;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 600;
+	line-height: 24px;
+}
+.Contact1_Contact1 .SectionTitle .Content {
+	position: relative;
+	flex: none;
+	margin-bottom: 16px;
+	height: 109px;
+	align-self: stretch;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+	align-items: center;
+}
+.Contact1_Contact1 .SectionTitle .Content .Contactus {
+	position: relative;
+	flex: none;
+	margin-bottom: 24px;
+	height: 58px;
+	align-self: stretch;
+	display: flex;
+	justify-content: center;
+	text-align: center;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 48px;
+	font-weight: 700;
+	line-height: 57.60000228881836px;
+}
+.Contact1_Contact1 .SectionTitle .Content .Loremipsumdolorsitametconsecteturadipiscingelit {
+	position: relative;
+	flex: none;
+	margin-bottom: 24px;
+	height: 27px;
+	align-self: stretch;
+	display: flex;
+	justify-content: center;
+	text-align: center;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 18px;
+	font-weight: 400;
+	line-height: 27px;
+}
+.Contact1_Contact1 .Form {
+	position: relative;
+	flex: none;
+	margin-bottom: 80px;
+	width: 560px;
+	height: 553px;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+	align-items: center;
+}
+.Contact1_Contact1 .Form .Input {
+	position: relative;
+	flex: none;
+	margin-bottom: 24px;
+	height: 80px;
+	align-self: stretch;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+}
+.Contact1_Contact1 .Form .Input .Name {
+	position: relative;
+	flex: none;
+	margin-bottom: 8px;
+	height: 24px;
+	align-self: stretch;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 400;
+	line-height: 24px;
+}
+.Contact1_Contact1 .Form .Input .TextInput {
+	position: relative;
+	flex: none;
+	margin-bottom: 8px;
+	height: 48px;
+	align-self: stretch;
+	display: flex;
+	padding-top: 12px;
+	padding-right: 12px;
+	padding-bottom: 12px;
+	padding-left: 12px;
+	box-sizing: border-box;
+	align-items: center;
+	background: rgba(249,248,244,1.00);
+	border: 1px solid rgba(55.25000050663948,55.25000050663948,55.25000050663948,1);
+}
+.Contact1_Contact1 .Form .Input .TextInput .Placeholder {
+	visibility: hidden;
+	position: relative;
+	flex: none;
+	margin-right: 8px;
+	width: 341px;
+	height: 24px;
+	color: rgba(80,80,80,1.00);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 400;
+	line-height: 24px;
+}
+.Contact1_Contact1 .Form .Input_1 {
+	position: relative;
+	flex: none;
+	margin-bottom: 24px;
+	height: 80px;
+	align-self: stretch;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+}
+.Contact1_Contact1 .Form .Input_1 .Email {
+	position: relative;
+	flex: none;
+	margin-bottom: 8px;
+	height: 24px;
+	align-self: stretch;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 400;
+	line-height: 24px;
+}
+.Contact1_Contact1 .Form .Input_1 .TextInput_1 {
+	position: relative;
+	flex: none;
+	margin-bottom: 8px;
+	height: 48px;
+	align-self: stretch;
+	display: flex;
+	padding-top: 12px;
+	padding-right: 12px;
+	padding-bottom: 12px;
+	padding-left: 12px;
+	box-sizing: border-box;
+	align-items: center;
+	background: rgba(249,248,244,1.00);
+	border: 1px solid rgba(55.25000050663948,55.25000050663948,55.25000050663948,1);
+}
+.Contact1_Contact1 .Form .Input_1 .TextInput_1 .Placeholder_1 {
+	visibility: hidden;
+	position: relative;
+	flex: none;
+	margin-right: 8px;
+	width: 341px;
+	height: 24px;
+	color: rgba(80,80,80,1.00);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 400;
+	line-height: 24px;
+}
+.Contact1_Contact1 .Form .Input_2 {
+	position: relative;
+	flex: none;
+	margin-bottom: 24px;
+	height: 212px;
+	align-self: stretch;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+}
+.Contact1_Contact1 .Form .Input_2 .Message {
+	position: relative;
+	flex: none;
+	margin-bottom: 8px;
+	height: 24px;
+	align-self: stretch;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 400;
+	line-height: 24px;
+}
+.Contact1_Contact1 .Form .Input_2 .TextArea {
+	position: relative;
+	flex: none;
+	margin-bottom: 8px;
+	height: 180px;
+	align-self: stretch;
+	display: flex;
+	padding-top: 12px;
+	padding-right: 12px;
+	padding-bottom: 12px;
+	padding-left: 12px;
+	box-sizing: border-box;
+	background: rgba(249,248,244,1.00);
+	border: 1px solid rgba(55.25000050663948,55.25000050663948,55.25000050663948,1);
+}
+.Contact1_Contact1 .Form .Input_2 .TextArea .Typeyourmessage {
+	position: relative;
+	flex: none;
+	margin-right: NaNpx;
+	width: 536px;
+	height: 24px;
+	color: rgba(80,80,80,1.00);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 400;
+	line-height: 24px;
+}
+.Contact1_Contact1 .Form .Input_2 .TextArea .Line1 {
+	position: relative;
+	flex: none;
+	margin-right: NaNpx;
+	width: 1.9999999315429022px;
+	height: 1.999999931543016px;
+	border: 1px solid rgba(55.25000050663948,55.25000050663948,55.25000050663948,1);
+}
+.Contact1_Contact1 .Form .Input_2 .TextArea .Line2 {
+	position: relative;
+	flex: none;
+	margin-right: NaNpx;
+	width: 6.000000300390923px;
+	height: 6.000000300390866px;
+	border: 1px solid rgba(55.25000050663948,55.25000050663948,55.25000050663948,1);
+}
+.Contact1_Contact1 .Form .Checkbox {
+	position: relative;
+	flex: none;
+	margin-bottom: 24px;
+	width: 161px;
+	height: 37px;
+	display: flex;
+	padding-bottom: 16px;
+	box-sizing: border-box;
+	align-items: center;
+}
+.Contact1_Contact1 .Form .Checkbox .Checkbox_1 {
+	position: relative;
+	flex: none;
+	margin-right: 12px;
+	width: 18px;
+	height: 18px;
+	background: rgba(249,248,244,1.00);
+	border-radius: 2px;
+	border: 1px solid rgba(55.25000050663948,55.25000050663948,55.25000050663948,1);
+}
+.Contact1_Contact1 .Form .Checkbox .Label {
+	position: relative;
+	flex: none;
+	margin-right: 12px;
+	width: 131px;
+	height: 21px;
+	display: flex;
+	align-items: center;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 14px;
+	font-weight: 400;
+	line-height: 21px;
+}
+.Contact1_Contact1 .Form .Button {
+	position: relative;
+	flex: none;
+	margin-bottom: 24px;
+	width: 105px;
+	height: 48px;
+	display: flex;
+	padding-top: 12px;
+	padding-right: 24px;
+	padding-bottom: 12px;
+	padding-left: 24px;
+	box-sizing: border-box;
+	justify-content: center;
+	align-items: center;
+	background: rgba(55,55,55,1.00);
+	border-radius: 100px;
+	border: 1px solid rgba(55.25000050663948,55.25000050663948,55.25000050663948,1);
+}
+.Contact1_Contact1 .Form .Button .Button_1 {
+	position: relative;
+	flex: none;
+	margin-right: 8px;
+	width: 57px;
+	height: 24px;
+	color: rgba(249,248,244,1.00);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 400;
+	line-height: 24px;
+}

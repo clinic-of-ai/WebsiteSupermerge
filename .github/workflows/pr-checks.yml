@@ -1,0 +1,84 @@
+name: PR Checks
+
+on:
+  pull_request:
+    branches: ["**"]
+  push:
+    branches: ["main"]
+
+jobs:
+  node-new-website:
+    name: New Website (Node)
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: new-website
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Use Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: 'npm'
+          cache-dependency-path: |
+            new-website/package-lock.json
+            new-website/frontend/package-lock.json
+            orignal-website/package-lock.json
+      - name: Install dependencies
+        run: npm ci
+      - name: Lint
+        run: npm run lint:check || npm run lint
+      - name: Type check
+        run: npm run type-check --if-present
+      - name: Build
+        run: npm run build --if-present
+
+  node-orignal-website:
+    name: Original Website (Node)
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: orignal-website
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Use Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: 'npm'
+          cache-dependency-path: orignal-website/package-lock.json
+      - name: Install dependencies
+        run: npm ci
+      - name: Lint
+        run: npm run lint --if-present
+      - name: Build
+        run: npm run build --if-present
+
+  python-web-eval-agent:
+    name: Web Eval Agent (Python)
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: new-website/web-eval-agent-main
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install dependencies (pip)
+        run: |
+          python -m pip install --upgrade pip
+          if [ -f requirements.txt ]; then pip install -r requirements.txt; fi
+      - name: Ruff (lint) if configured
+        run: |
+          if python -c "import tomllib,sys;print('ruff' in tomllib.load(open('pyproject.toml','rb')).get('project',{}).get('dependencies',[]))" 2>/dev/null | grep -q True; then \
+            pip install ruff && ruff check . ; \
+          else \
+            echo "Ruff not listed in dependencies, skipping" ; \
+          fi
+
+

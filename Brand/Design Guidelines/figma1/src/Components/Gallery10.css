@@ -1,0 +1,162 @@
+
+.Gallery10_Gallery10 {
+	position: relative;
+	left: 0px;
+	top: 0px;
+	margin: auto;
+	width: 100%;
+	height: 100vh;
+	overflow: auto;
+	display: flex;
+	flex-direction: column;
+	padding-top: 112px;
+	padding-right: 64px;
+	padding-bottom: 112px;
+	padding-left: 64px;
+	box-sizing: border-box;
+	align-items: center;
+	background: rgba(249,248,244,1.00);
+}
+.Gallery10_Gallery10 .SectionTitle {
+	position: relative;
+	flex: none;
+	margin-bottom: 80px;
+	width: 768px;
+	height: 109px;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+	align-items: center;
+}
+.Gallery10_Gallery10 .SectionTitle .ImageGallery {
+	position: relative;
+	flex: none;
+	margin-bottom: 24px;
+	height: 58px;
+	align-self: stretch;
+	display: flex;
+	justify-content: center;
+	text-align: center;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 48px;
+	font-weight: 700;
+	line-height: 57.60000228881836px;
+}
+.Gallery10_Gallery10 .SectionTitle .Loremipsumdolorsitametconsecteturadipiscingelit {
+	position: relative;
+	flex: none;
+	margin-bottom: 24px;
+	height: 27px;
+	align-self: stretch;
+	display: flex;
+	justify-content: center;
+	text-align: center;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 18px;
+	font-weight: 400;
+	line-height: 27px;
+}
+.Gallery10_Gallery10 .Content {
+	position: relative;
+	flex: none;
+	margin-bottom: 80px;
+	width: 1312px;
+	height: 948px;
+	display: flex;
+	box-sizing: border-box;
+}
+.Gallery10_Gallery10 .Content .Column {
+	position: relative;
+	flex: none;
+	margin-right: 32px;
+	width: 416px;
+	height: 864px;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+}
+.Gallery10_Gallery10 .Content .Column .PlaceholderImage {
+	position: relative;
+	flex: none;
+	margin-bottom: 32px;
+	width: 416px;
+	height: 416px;
+	object-fit: cover;
+	overflow: hidden;
+}
+.Gallery10_Gallery10 .Content .Column .PlaceholderImage_1 {
+	position: relative;
+	flex: none;
+	margin-bottom: 32px;
+	width: 416px;
+	height: 416px;
+	object-fit: cover;
+	overflow: hidden;
+}
+.Gallery10_Gallery10 .Content .Column_1 {
+	position: relative;
+	flex: none;
+	margin-right: 32px;
+	width: 416px;
+	height: 948px;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+}
+.Gallery10_Gallery10 .Content .Column_1 .PlaceholderImage_2 {
+	position: relative;
+	flex: none;
+	margin-bottom: 32px;
+	width: 416px;
+	height: 234px;
+	object-fit: cover;
+	overflow: hidden;
+}
+.Gallery10_Gallery10 .Content .Column_1 .PlaceholderImage_3 {
+	position: relative;
+	flex: none;
+	margin-bottom: 32px;
+	width: 416px;
+	height: 234px;
+	object-fit: cover;
+	overflow: hidden;
+}
+.Gallery10_Gallery10 .Content .Column_1 .PlaceholderImage_4 {
+	position: relative;
+	flex: none;
+	margin-bottom: 32px;
+	width: 416px;
+	height: 416px;
+	object-fit: cover;
+	overflow: hidden;
+}
+.Gallery10_Gallery10 .Content .Column_2 {
+	position: relative;
+	flex: none;
+	margin-right: 32px;
+	width: 416px;
+	height: 864px;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+}
+.Gallery10_Gallery10 .Content .Column_2 .PlaceholderImage_5 {
+	position: relative;
+	flex: none;
+	margin-bottom: 32px;
+	width: 416px;
+	height: 416px;
+	object-fit: cover;
+	overflow: hidden;
+}
+.Gallery10_Gallery10 .Content .Column_2 .PlaceholderImage_6 {
+	position: relative;
+	flex: none;
+	margin-bottom: 32px;
+	width: 416px;
+	height: 416px;
+	object-fit: cover;
+	overflow: hidden;
+}

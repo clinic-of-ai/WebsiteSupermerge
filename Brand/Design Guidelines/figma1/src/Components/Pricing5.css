@@ -1,0 +1,799 @@
+
+.Pricing5_Pricing5 {
+	position: relative;
+	left: 0px;
+	top: 0px;
+	margin: auto;
+	width: 100%;
+	height: 100vh;
+	overflow: auto;
+	display: flex;
+	flex-direction: column;
+	padding-top: 112px;
+	padding-right: 64px;
+	padding-bottom: 112px;
+	padding-left: 64px;
+	box-sizing: border-box;
+	justify-content: center;
+	background: rgba(249,248,244,1.00);
+}
+.Pricing5_Pricing5 .SectionTitle {
+	position: relative;
+	flex: none;
+	margin-bottom: 80px;
+	width: 768px;
+	height: 149px;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+}
+.Pricing5_Pricing5 .SectionTitle .Tagline {
+	position: relative;
+	flex: none;
+	margin-bottom: 16px;
+	width: 61px;
+	height: 24px;
+	display: flex;
+	justify-content: center;
+	text-align: center;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 600;
+	line-height: 24px;
+}
+.Pricing5_Pricing5 .SectionTitle .Content {
+	position: relative;
+	flex: none;
+	margin-bottom: 16px;
+	height: 109px;
+	align-self: stretch;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+}
+.Pricing5_Pricing5 .SectionTitle .Content .Pricingplan {
+	position: relative;
+	flex: none;
+	margin-bottom: 24px;
+	height: 58px;
+	align-self: stretch;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 48px;
+	font-weight: 700;
+	line-height: 57.60000228881836px;
+}
+.Pricing5_Pricing5 .SectionTitle .Content .Loremipsumdolorsitametconsecteturadipiscingelit {
+	position: relative;
+	flex: none;
+	margin-bottom: 24px;
+	height: 27px;
+	align-self: stretch;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 18px;
+	font-weight: 400;
+	line-height: 27px;
+}
+.Pricing5_Pricing5 .Content_1 {
+	position: relative;
+	flex: none;
+	margin-bottom: 80px;
+	height: 547px;
+	align-self: stretch;
+	display: flex;
+	box-sizing: border-box;
+	align-items: center;
+}
+.Pricing5_Pricing5 .Content_1 .List {
+	position: relative;
+	flex: none;
+	margin-right: 80px;
+	width: 616px;
+	height: 356px;
+	display: flex;
+	flex-direction: column;
+	padding-top: 8px;
+	padding-bottom: 8px;
+	box-sizing: border-box;
+}
+.Pricing5_Pricing5 .Content_1 .List .ListItem {
+	position: relative;
+	flex: none;
+	margin-bottom: 32px;
+	height: 92px;
+	align-self: stretch;
+	display: flex;
+	box-sizing: border-box;
+}
+.Pricing5_Pricing5 .Content_1 .List .ListItem .IconRelume {
+	position: relative;
+	flex: none;
+	margin-right: 24px;
+	width: 32px;
+	height: 32px;
+}
+.Pricing5_Pricing5 .Content_1 .List .ListItem .IconRelume .Vector {
+	position: absolute;
+	left: 4px;
+	top: 2.666748046875px;
+	width: 74.99997019767761%;
+	height: 83.33367109298706%;
+}
+.Pricing5_Pricing5 .Content_1 .List .ListItem .Content_2 {
+	position: relative;
+	flex: none;
+	margin-right: 24px;
+	width: 560px;
+	height: 92px;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+}
+.Pricing5_Pricing5 .Content_1 .List .ListItem .Content_2 .Keyfeatureheading {
+	position: relative;
+	flex: none;
+	margin-bottom: 16px;
+	height: 28px;
+	align-self: stretch;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 20px;
+	font-weight: 700;
+	line-height: 28px;
+}
+.Pricing5_Pricing5 .Content_1 .List .ListItem .Content_2 .LoremipsumdolorsitametconsecteturadipiscingelitSuspendissevariusenimineroselementumtristiqueDuiscursusmiquisviverraornareerosdolorinterdumnullautcommododiamliberovitaeerat {
+	position: relative;
+	flex: none;
+	margin-bottom: 16px;
+	height: 48px;
+	align-self: stretch;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 400;
+	line-height: 24px;
+}
+.Pricing5_Pricing5 .Content_1 .List .ListItem_1 {
+	position: relative;
+	flex: none;
+	margin-bottom: 32px;
+	height: 92px;
+	align-self: stretch;
+	display: flex;
+	box-sizing: border-box;
+}
+.Pricing5_Pricing5 .Content_1 .List .ListItem_1 .IconRelume_1 {
+	position: relative;
+	flex: none;
+	margin-right: 24px;
+	width: 32px;
+	height: 32px;
+}
+.Pricing5_Pricing5 .Content_1 .List .ListItem_1 .IconRelume_1 .Vector_1 {
+	position: absolute;
+	left: 4px;
+	top: 2.6666259765625px;
+	width: 74.99997019767761%;
+	height: 83.33367109298706%;
+}
+.Pricing5_Pricing5 .Content_1 .List .ListItem_1 .Content_3 {
+	position: relative;
+	flex: none;
+	margin-right: 24px;
+	width: 560px;
+	height: 92px;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+}
+.Pricing5_Pricing5 .Content_1 .List .ListItem_1 .Content_3 .Keyfeatureheading_1 {
+	position: relative;
+	flex: none;
+	margin-bottom: 16px;
+	height: 28px;
+	align-self: stretch;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 20px;
+	font-weight: 700;
+	line-height: 28px;
+}
+.Pricing5_Pricing5 .Content_1 .List .ListItem_1 .Content_3 .LoremipsumdolorsitametconsecteturadipiscingelitSuspendissevariusenimineroselementumtristiqueDuiscursusmiquisviverraornareerosdolorinterdumnullautcommododiamliberovitaeerat_1 {
+	position: relative;
+	flex: none;
+	margin-bottom: 16px;
+	height: 48px;
+	align-self: stretch;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 400;
+	line-height: 24px;
+}
+.Pricing5_Pricing5 .Content_1 .List .ListItem_2 {
+	position: relative;
+	flex: none;
+	margin-bottom: 32px;
+	height: 92px;
+	align-self: stretch;
+	display: flex;
+	box-sizing: border-box;
+}
+.Pricing5_Pricing5 .Content_1 .List .ListItem_2 .IconRelume_2 {
+	position: relative;
+	flex: none;
+	margin-right: 24px;
+	width: 32px;
+	height: 32px;
+}
+.Pricing5_Pricing5 .Content_1 .List .ListItem_2 .IconRelume_2 .Vector_2 {
+	position: absolute;
+	left: 4px;
+	top: 2.6666259765625px;
+	width: 74.99997019767761%;
+	height: 83.33367109298706%;
+}
+.Pricing5_Pricing5 .Content_1 .List .ListItem_2 .Content_4 {
+	position: relative;
+	flex: none;
+	margin-right: 24px;
+	width: 560px;
+	height: 92px;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+}
+.Pricing5_Pricing5 .Content_1 .List .ListItem_2 .Content_4 .Keyfeatureheading_2 {
+	position: relative;
+	flex: none;
+	margin-bottom: 16px;
+	height: 28px;
+	align-self: stretch;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 20px;
+	font-weight: 700;
+	line-height: 28px;
+}
+.Pricing5_Pricing5 .Content_1 .List .ListItem_2 .Content_4 .LoremipsumdolorsitametconsecteturadipiscingelitSuspendissevariusenimineroselementumtristiqueDuiscursusmiquisviverraornareerosdolorinterdumnullautcommododiamliberovitaeerat_2 {
+	position: relative;
+	flex: none;
+	margin-bottom: 16px;
+	height: 48px;
+	align-self: stretch;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 400;
+	line-height: 24px;
+}
+.Pricing5_Pricing5 .Content_1 .Content_5 {
+	position: relative;
+	flex: none;
+	margin-right: 80px;
+	width: 616px;
+	height: 547px;
+	display: flex;
+	flex-direction: column;
+	padding-top: 32px;
+	padding-right: 32px;
+	padding-bottom: 32px;
+	padding-left: 32px;
+	box-sizing: border-box;
+	border: 1px solid rgba(55.25000050663948,55.25000050663948,55.25000050663948,1);
+	box-sizing: border-box;
+}
+.Pricing5_Pricing5 .Content_1 .Content_5 .PriceTitle {
+	position: relative;
+	flex: none;
+	margin-bottom: 32px;
+	height: 67px;
+	align-self: stretch;
+	display: flex;
+	box-sizing: border-box;
+	justify-content: space-between;
+}
+.Pricing5_Pricing5 .Content_1 .Content_5 .PriceTitle .Title {
+	position: relative;
+	flex: none;
+	width: 219px;
+	height: 66px;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+}
+.Pricing5_Pricing5 .Content_1 .Content_5 .PriceTitle .Title .Basicplan {
+	position: relative;
+	flex: none;
+	margin-bottom: 8px;
+	width: 129px;
+	height: 34px;
+	display: flex;
+	justify-content: center;
+	text-align: center;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 24px;
+	font-weight: 700;
+	line-height: 33.599998474121094px;
+}
+.Pricing5_Pricing5 .Content_1 .Content_5 .PriceTitle .Title .Loremipsumdolorsitamet {
+	position: relative;
+	flex: none;
+	margin-bottom: 8px;
+	width: 219px;
+	height: 24px;
+	display: flex;
+	justify-content: center;
+	text-align: center;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 400;
+	line-height: 24px;
+}
+.Pricing5_Pricing5 .Content_1 .Content_5 .PriceTitle ._19mo {
+	position: relative;
+	flex: none;
+	width: 162px;
+	height: 67px;
+	display: flex;
+	justify-content: center;
+	text-align: center;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 20px;
+	font-weight: 700;
+	line-height: 28px;
+}
+.Pricing5_Pricing5 .Content_1 .Content_5 .Divider {
+	position: relative;
+	flex: none;
+	margin-bottom: 32px;
+	height: 0px;
+	align-self: stretch;
+	border: 1px solid rgba(55.25000050663948,55.25000050663948,55.25000050663948,1);
+}
+.Pricing5_Pricing5 .Content_1 .Content_5 .Content_6 {
+	position: relative;
+	flex: none;
+	margin-bottom: 32px;
+	height: 240px;
+	align-self: stretch;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+}
+.Pricing5_Pricing5 .Content_1 .Content_5 .Content_6 .Includes {
+	position: relative;
+	flex: none;
+	margin-bottom: 16px;
+	height: 24px;
+	align-self: stretch;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 400;
+	line-height: 24px;
+}
+.Pricing5_Pricing5 .Content_1 .Content_5 .Content_6 .Content_7 {
+	position: relative;
+	flex: none;
+	margin-bottom: 16px;
+	height: 200px;
+	align-self: stretch;
+	display: flex;
+	padding-top: 8px;
+	padding-bottom: 8px;
+	box-sizing: border-box;
+}
+.Pricing5_Pricing5 .Content_1 .Content_5 .Content_6 .Content_7 .List_1 {
+	position: relative;
+	flex: none;
+	margin-right: 24px;
+	width: 264px;
+	height: 184px;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+}
+.Pricing5_Pricing5 .Content_1 .Content_5 .Content_6 .Content_7 .List_1 .ListItem_3 {
+	position: relative;
+	flex: none;
+	margin-bottom: 16px;
+	height: 24px;
+	align-self: stretch;
+	display: flex;
+	box-sizing: border-box;
+}
+.Pricing5_Pricing5 .Content_1 .Content_5 .Content_6 .Content_7 .List_1 .ListItem_3 .Check {
+	position: relative;
+	flex: none;
+	margin-right: 16px;
+	width: 24px;
+	height: 24px;
+}
+.Pricing5_Pricing5 .Content_1 .Content_5 .Content_6 .Content_7 .List_1 .ListItem_3 .Check .Vector_3 {
+	position: absolute;
+	left: 3.5px;
+	top: 6px;
+	width: 70.81583340962729%;
+	height: 51.298769315083824%;
+}
+.Pricing5_Pricing5 .Content_1 .Content_5 .Content_6 .Content_7 .List_1 .ListItem_3 .Featuretextgoeshere {
+	position: relative;
+	flex: none;
+	margin-right: 16px;
+	width: 224px;
+	height: 24px;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 400;
+	line-height: 24px;
+}
+.Pricing5_Pricing5 .Content_1 .Content_5 .Content_6 .Content_7 .List_1 .ListItem_4 {
+	position: relative;
+	flex: none;
+	margin-bottom: 16px;
+	height: 24px;
+	align-self: stretch;
+	display: flex;
+	box-sizing: border-box;
+}
+.Pricing5_Pricing5 .Content_1 .Content_5 .Content_6 .Content_7 .List_1 .ListItem_4 .Check_1 {
+	position: relative;
+	flex: none;
+	margin-right: 16px;
+	width: 24px;
+	height: 24px;
+}
+.Pricing5_Pricing5 .Content_1 .Content_5 .Content_6 .Content_7 .List_1 .ListItem_4 .Check_1 .Vector_4 {
+	position: absolute;
+	left: 3.5px;
+	top: 6px;
+	width: 70.81583340962729%;
+	height: 51.298769315083824%;
+}
+.Pricing5_Pricing5 .Content_1 .Content_5 .Content_6 .Content_7 .List_1 .ListItem_4 .Featuretextgoeshere_1 {
+	position: relative;
+	flex: none;
+	margin-right: 16px;
+	width: 224px;
+	height: 24px;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 400;
+	line-height: 24px;
+}
+.Pricing5_Pricing5 .Content_1 .Content_5 .Content_6 .Content_7 .List_1 .ListItem_5 {
+	position: relative;
+	flex: none;
+	margin-bottom: 16px;
+	height: 24px;
+	align-self: stretch;
+	display: flex;
+	box-sizing: border-box;
+}
+.Pricing5_Pricing5 .Content_1 .Content_5 .Content_6 .Content_7 .List_1 .ListItem_5 .Check_2 {
+	position: relative;
+	flex: none;
+	margin-right: 16px;
+	width: 24px;
+	height: 24px;
+}
+.Pricing5_Pricing5 .Content_1 .Content_5 .Content_6 .Content_7 .List_1 .ListItem_5 .Check_2 .Vector_5 {
+	position: absolute;
+	left: 3.5px;
+	top: 6px;
+	width: 70.81583340962729%;
+	height: 51.298769315083824%;
+}
+.Pricing5_Pricing5 .Content_1 .Content_5 .Content_6 .Content_7 .List_1 .ListItem_5 .Featuretextgoeshere_2 {
+	position: relative;
+	flex: none;
+	margin-right: 16px;
+	width: 224px;
+	height: 24px;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 400;
+	line-height: 24px;
+}
+.Pricing5_Pricing5 .Content_1 .Content_5 .Content_6 .Content_7 .List_1 .ListItem_6 {
+	position: relative;
+	flex: none;
+	margin-bottom: 16px;
+	height: 24px;
+	align-self: stretch;
+	display: flex;
+	box-sizing: border-box;
+}
+.Pricing5_Pricing5 .Content_1 .Content_5 .Content_6 .Content_7 .List_1 .ListItem_6 .Check_3 {
+	position: relative;
+	flex: none;
+	margin-right: 16px;
+	width: 24px;
+	height: 24px;
+}
+.Pricing5_Pricing5 .Content_1 .Content_5 .Content_6 .Content_7 .List_1 .ListItem_6 .Check_3 .Vector_6 {
+	position: absolute;
+	left: 3.5px;
+	top: 6px;
+	width: 70.81583340962729%;
+	height: 51.298769315083824%;
+}
+.Pricing5_Pricing5 .Content_1 .Content_5 .Content_6 .Content_7 .List_1 .ListItem_6 .Featuretextgoeshere_3 {
+	position: relative;
+	flex: none;
+	margin-right: 16px;
+	width: 224px;
+	height: 24px;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 400;
+	line-height: 24px;
+}
+.Pricing5_Pricing5 .Content_1 .Content_5 .Content_6 .Content_7 .List_1 .ListItem_7 {
+	position: relative;
+	flex: none;
+	margin-bottom: 16px;
+	height: 24px;
+	align-self: stretch;
+	display: flex;
+	box-sizing: border-box;
+}
+.Pricing5_Pricing5 .Content_1 .Content_5 .Content_6 .Content_7 .List_1 .ListItem_7 .Check_4 {
+	position: relative;
+	flex: none;
+	margin-right: 16px;
+	width: 24px;
+	height: 24px;
+}
+.Pricing5_Pricing5 .Content_1 .Content_5 .Content_6 .Content_7 .List_1 .ListItem_7 .Check_4 .Vector_7 {
+	position: absolute;
+	left: 3.5px;
+	top: 6px;
+	width: 70.81583340962729%;
+	height: 51.298769315083824%;
+}
+.Pricing5_Pricing5 .Content_1 .Content_5 .Content_6 .Content_7 .List_1 .ListItem_7 .Featuretextgoeshere_4 {
+	position: relative;
+	flex: none;
+	margin-right: 16px;
+	width: 224px;
+	height: 24px;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 400;
+	line-height: 24px;
+}
+.Pricing5_Pricing5 .Content_1 .Content_5 .Content_6 .Content_7 .List_2 {
+	position: relative;
+	flex: none;
+	margin-right: 24px;
+	width: 264px;
+	height: 184px;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+}
+.Pricing5_Pricing5 .Content_1 .Content_5 .Content_6 .Content_7 .List_2 .ListItem_8 {
+	position: relative;
+	flex: none;
+	margin-bottom: 16px;
+	height: 24px;
+	align-self: stretch;
+	display: flex;
+	box-sizing: border-box;
+}
+.Pricing5_Pricing5 .Content_1 .Content_5 .Content_6 .Content_7 .List_2 .ListItem_8 .Check_5 {
+	position: relative;
+	flex: none;
+	margin-right: 16px;
+	width: 24px;
+	height: 24px;
+}
+.Pricing5_Pricing5 .Content_1 .Content_5 .Content_6 .Content_7 .List_2 .ListItem_8 .Check_5 .Vector_8 {
+	position: absolute;
+	left: 3.5px;
+	top: 6px;
+	width: 70.81583340962729%;
+	height: 51.298769315083824%;
+}
+.Pricing5_Pricing5 .Content_1 .Content_5 .Content_6 .Content_7 .List_2 .ListItem_8 .Featuretextgoeshere_5 {
+	position: relative;
+	flex: none;
+	margin-right: 16px;
+	width: 224px;
+	height: 24px;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 400;
+	line-height: 24px;
+}
+.Pricing5_Pricing5 .Content_1 .Content_5 .Content_6 .Content_7 .List_2 .ListItem_9 {
+	position: relative;
+	flex: none;
+	margin-bottom: 16px;
+	height: 24px;
+	align-self: stretch;
+	display: flex;
+	box-sizing: border-box;
+}
+.Pricing5_Pricing5 .Content_1 .Content_5 .Content_6 .Content_7 .List_2 .ListItem_9 .Check_6 {
+	position: relative;
+	flex: none;
+	margin-right: 16px;
+	width: 24px;
+	height: 24px;
+}
+.Pricing5_Pricing5 .Content_1 .Content_5 .Content_6 .Content_7 .List_2 .ListItem_9 .Check_6 .Vector_9 {
+	position: absolute;
+	left: 3.5px;
+	top: 6px;
+	width: 70.81583340962729%;
+	height: 51.298769315083824%;
+}
+.Pricing5_Pricing5 .Content_1 .Content_5 .Content_6 .Content_7 .List_2 .ListItem_9 .Featuretextgoeshere_6 {
+	position: relative;
+	flex: none;
+	margin-right: 16px;
+	width: 224px;
+	height: 24px;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 400;
+	line-height: 24px;
+}
+.Pricing5_Pricing5 .Content_1 .Content_5 .Content_6 .Content_7 .List_2 .ListItem_10 {
+	position: relative;
+	flex: none;
+	margin-bottom: 16px;
+	height: 24px;
+	align-self: stretch;
+	display: flex;
+	box-sizing: border-box;
+}
+.Pricing5_Pricing5 .Content_1 .Content_5 .Content_6 .Content_7 .List_2 .ListItem_10 .Check_7 {
+	position: relative;
+	flex: none;
+	margin-right: 16px;
+	width: 24px;
+	height: 24px;
+}
+.Pricing5_Pricing5 .Content_1 .Content_5 .Content_6 .Content_7 .List_2 .ListItem_10 .Check_7 .Vector_10 {
+	position: absolute;
+	left: 3.5px;
+	top: 6px;
+	width: 70.81583340962729%;
+	height: 51.298769315083824%;
+}
+.Pricing5_Pricing5 .Content_1 .Content_5 .Content_6 .Content_7 .List_2 .ListItem_10 .Featuretextgoeshere_7 {
+	position: relative;
+	flex: none;
+	margin-right: 16px;
+	width: 224px;
+	height: 24px;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 400;
+	line-height: 24px;
+}
+.Pricing5_Pricing5 .Content_1 .Content_5 .Content_6 .Content_7 .List_2 .ListItem_11 {
+	position: relative;
+	flex: none;
+	margin-bottom: 16px;
+	height: 24px;
+	align-self: stretch;
+	display: flex;
+	box-sizing: border-box;
+}
+.Pricing5_Pricing5 .Content_1 .Content_5 .Content_6 .Content_7 .List_2 .ListItem_11 .Check_8 {
+	position: relative;
+	flex: none;
+	margin-right: 16px;
+	width: 24px;
+	height: 24px;
+}
+.Pricing5_Pricing5 .Content_1 .Content_5 .Content_6 .Content_7 .List_2 .ListItem_11 .Check_8 .Vector_11 {
+	position: absolute;
+	left: 3.5px;
+	top: 6px;
+	width: 70.81583340962729%;
+	height: 51.298769315083824%;
+}
+.Pricing5_Pricing5 .Content_1 .Content_5 .Content_6 .Content_7 .List_2 .ListItem_11 .Featuretextgoeshere_8 {
+	position: relative;
+	flex: none;
+	margin-right: 16px;
+	width: 224px;
+	height: 24px;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 400;
+	line-height: 24px;
+}
+.Pricing5_Pricing5 .Content_1 .Content_5 .Content_6 .Content_7 .List_2 .ListItem_12 {
+	position: relative;
+	flex: none;
+	margin-bottom: 16px;
+	height: 24px;
+	align-self: stretch;
+	display: flex;
+	box-sizing: border-box;
+}
+.Pricing5_Pricing5 .Content_1 .Content_5 .Content_6 .Content_7 .List_2 .ListItem_12 .Check_9 {
+	position: relative;
+	flex: none;
+	margin-right: 16px;
+	width: 24px;
+	height: 24px;
+}
+.Pricing5_Pricing5 .Content_1 .Content_5 .Content_6 .Content_7 .List_2 .ListItem_12 .Check_9 .Vector_12 {
+	position: absolute;
+	left: 3.5px;
+	top: 6px;
+	width: 70.81583340962729%;
+	height: 51.298769315083824%;
+}
+.Pricing5_Pricing5 .Content_1 .Content_5 .Content_6 .Content_7 .List_2 .ListItem_12 .Featuretextgoeshere_9 {
+	position: relative;
+	flex: none;
+	margin-right: 16px;
+	width: 224px;
+	height: 24px;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 400;
+	line-height: 24px;
+}
+.Pricing5_Pricing5 .Content_1 .Content_5 .Divider_1 {
+	position: relative;
+	flex: none;
+	margin-bottom: 32px;
+	height: 0px;
+	align-self: stretch;
+	border: 1px solid rgba(55.25000050663948,55.25000050663948,55.25000050663948,1);
+}
+.Pricing5_Pricing5 .Content_1 .Content_5 .Button {
+	position: relative;
+	flex: none;
+	margin-bottom: 32px;
+	height: 48px;
+	align-self: stretch;
+	display: flex;
+	padding-top: 12px;
+	padding-right: 24px;
+	padding-bottom: 12px;
+	padding-left: 24px;
+	box-sizing: border-box;
+	justify-content: center;
+	align-items: center;
+	background: rgba(55,55,55,1.00);
+	border-radius: 100px;
+	border: 1px solid rgba(55.25000050663948,55.25000050663948,55.25000050663948,1);
+}
+.Pricing5_Pricing5 .Content_1 .Content_5 .Button .Button_1 {
+	position: relative;
+	flex: none;
+	margin-right: 8px;
+	width: 90px;
+	height: 24px;
+	color: rgba(249,248,244,1.00);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 400;
+	line-height: 24px;
+}

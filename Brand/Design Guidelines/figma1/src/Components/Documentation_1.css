@@ -1,0 +1,144 @@
+
+.Documentation_1_Documentation {
+	position: relative;
+	left: 0px;
+	top: 0px;
+	margin: auto;
+	width: 100%;
+	height: 100vh;
+	overflow: auto;
+	background: rgba(241,240,238,1.00);
+}
+.Documentation_1_Documentation .Heading {
+	position: absolute;
+	left: 99.2px;
+	top: 268.15000000000003px;
+	width: 844.75px;
+	height: 111.60000000000001px;
+	color: rgba(16,24,40,1.00);
+	font-family: Poppins;
+	font-size: 93px;
+	font-weight: 500;
+	line-height: 111.60000000000001px;
+}
+.Documentation_1_Documentation .Supportingtext {
+	position: absolute;
+	left: 99.2px;
+	top: 416.95px;
+	width: 1587.2px;
+	height: 46.5px;
+	color: rgba(22,22,22,1.00);
+	font-family: Poppins;
+	font-size: 31px;
+	font-weight: 400;
+	line-height: 46.5px;
+}
+.Documentation_1_Documentation .Supportingtext_1 {
+	position: absolute;
+	left: 872.65px;
+	top: 97.65px;
+	width: 468.1px;
+	height: 46.5px;
+	display: flex;
+	justify-content: flex-end;
+	text-align: right;
+	color: rgba(22,22,22,1.00);
+	font-family: Poppins;
+	font-size: 31px;
+	font-weight: 500;
+	line-height: 46.5px;
+}
+.Documentation_1_Documentation .image4 {
+	position: absolute;
+	left: 99.2px;
+	top: 88.35000000000001px;
+	width: 417.307699584961px;
+	height: 65.10000000000001px;
+	object-fit: cover;
+	overflow: hidden;
+}
+.Documentation_1_Documentation .Frame243 {
+	position: absolute;
+	left: 99.2px;
+	top: 561.1px;
+	width: 1325.25px;
+	height: 1102.05px;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+}
+.Documentation_1_Documentation .Frame243 .Frame235 {
+	position: relative;
+	flex: none;
+	margin-bottom: 74.4px;
+	width: 1325.25px;
+	height: 1102.05px;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+}
+.Documentation_1_Documentation .Frame243 .Frame235 .Vector29 {
+	position: relative;
+	flex: none;
+	margin-bottom: 74.4px;
+	width: 1240px;
+	height: 0px;
+}
+.Documentation_1_Documentation .Frame243 .Frame235 .Frame234 {
+	position: relative;
+	flex: none;
+	margin-bottom: 74.4px;
+	width: 1325.25px;
+	height: 1027.65px;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+}
+.Documentation_1_Documentation .Frame243 .Frame235 .Frame234 .Heading_1 {
+	position: relative;
+	flex: none;
+	margin-bottom: 37.2px;
+	width: 1241.55px;
+	height: 74.4px;
+	color: rgba(16,24,40,1.00);
+	font-family: Poppins;
+	font-size: 62px;
+	font-weight: 500;
+	line-height: 74.4px;
+}
+.Documentation_1_Documentation .Frame243 .Frame235 .Frame234 .Supportingtext_2 {
+	position: relative;
+	flex: none;
+	margin-bottom: 37.2px;
+	width: 1241.55px;
+	height: 167.4px;
+	color: rgba(22,22,22,0.60);
+	font-family: Poppins;
+	font-size: 27.900000000000002px;
+	font-weight: 400;
+	line-height: 41.85px;
+}
+.Documentation_1_Documentation .Frame243 .Frame235 .Frame234 .Supportingtext_3 {
+	position: relative;
+	flex: none;
+	margin-bottom: 37.2px;
+	width: 1325.25px;
+	height: 55.800000000000004px;
+	color: rgba(22,22,22,1.00);
+	font-family: Poppins;
+	font-size: 37.2px;
+	font-weight: 500;
+	line-height: 55.800000000000004px;
+}
+.Documentation_1_Documentation .Frame243 .Frame235 .Frame234 .Supportingtext_4 {
+	position: relative;
+	flex: none;
+	margin-bottom: 37.2px;
+	width: 1241.55px;
+	height: 618.45px;
+	color: rgba(22,22,22,0.60);
+	font-family: Poppins;
+	font-size: 27.900000000000002px;
+	font-weight: 400;
+	line-height: 41.85px;
+}

@@ -1,0 +1,4284 @@
+
+.StyleGuide_StyleGuide {
+	position: relative;
+	left: 0px;
+	top: 0px;
+	margin: auto;
+	width: 100%;
+	height: 100vh;
+	overflow: auto;
+	display: flex;
+	flex-direction: column;
+	padding-top: 64px;
+	padding-right: 64px;
+	padding-bottom: 64px;
+	padding-left: 64px;
+	box-sizing: border-box;
+	background: rgba(241,240,238,1.00);
+}
+.StyleGuide_StyleGuide .Header {
+	position: relative;
+	flex: none;
+	margin-bottom: 64px;
+	width: 1313px;
+	height: 41.757225036621094px;
+	display: flex;
+	box-sizing: border-box;
+	align-items: center;
+}
+.StyleGuide_StyleGuide .Header .Logo {
+	position: relative;
+	flex: none;
+	margin-right: 908px;
+	width: 258px;
+	height: 41.757225036621094px;
+}
+.StyleGuide_StyleGuide .Header .Logo .RelumeLibrary {
+	position: absolute;
+	left: 52.196533203125px;
+	top: 5.96533203125px;
+	width: 205.803466796875px;
+	height: 32.80924987792969px;
+	display: flex;
+	justify-content: center;
+	text-align: center;
+	color: rgba(0,0,0,1.00);
+	font-family: Montserrat;
+	font-size: 29.826589584350586px;
+	font-weight: 600;
+	line-height: 36.358612060546875px;
+}
+.StyleGuide_StyleGuide .Header .Logo .Icon {
+	position: absolute;
+	left: 0px;
+	top: 0px;
+	width: 41.757225036621094px;
+	height: 41.757225036621094px;
+}
+.StyleGuide_StyleGuide .Header .Logo .Icon .Iconcolor {
+	position: absolute;
+	left: 3.48016357421875px;
+	top: 3.4798583984375px;
+	width: 83.33333333333334%;
+	height: 83.33333333333334%;
+}
+.StyleGuide_StyleGuide .Header .Logo .Icon .IconcolorStroke {
+	position: absolute;
+	left: 0.497314453125px;
+	top: 0.4970703125px;
+	width: 97.61904500892804%;
+	height: 97.61905414434655%;
+}
+.StyleGuide_StyleGuide .Header .Logo .Icon .Path {
+	position: absolute;
+	left: 6.95916748046875px;
+	top: 6.9595947265625px;
+	width: 41.66668950521294%;
+	height: 41.66668950521294%;
+}
+.StyleGuide_StyleGuide .Header .Supportingtext {
+	position: relative;
+	flex: none;
+	margin-right: 908px;
+	width: 164px;
+	height: 30px;
+	display: flex;
+	justify-content: flex-end;
+	text-align: right;
+	color: rgba(22,22,22,1.00);
+	font-family: Poppins;
+	font-size: 20px;
+	font-weight: 500;
+	line-height: 30px;
+}
+.StyleGuide_StyleGuide .Heading {
+	position: relative;
+	flex: none;
+	margin-bottom: 64px;
+	width: 1024px;
+	height: 268px;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+}
+.StyleGuide_StyleGuide .Heading .Heading_1 {
+	position: relative;
+	flex: none;
+	margin-bottom: 24px;
+	width: 328px;
+	height: 72px;
+	color: rgba(22,22,22,1.00);
+	font-family: Poppins;
+	font-size: 60px;
+	font-weight: 500;
+	line-height: 72px;
+}
+.StyleGuide_StyleGuide .Heading .Supportingtext_1 {
+	position: relative;
+	flex: none;
+	margin-bottom: 24px;
+	width: 1024px;
+	height: 120px;
+	color: rgba(22,22,22,1.00);
+	font-family: Poppins;
+	font-size: 20px;
+	font-weight: 400;
+	line-height: 30px;
+}
+.StyleGuide_StyleGuide .Heading .Iconandlink {
+	position: relative;
+	flex: none;
+	margin-bottom: 24px;
+	width: 306px;
+	height: 28px;
+	display: flex;
+	box-sizing: border-box;
+}
+.StyleGuide_StyleGuide .Heading .Iconandlink .Iconwrap {
+	position: relative;
+	flex: none;
+	margin-right: 16px;
+	width: 24px;
+	height: 26px;
+	display: flex;
+	flex-direction: column;
+	padding-top: 2px;
+	box-sizing: border-box;
+}
+.StyleGuide_StyleGuide .Heading .Iconandlink .Iconwrap .Socialicon {
+	position: relative;
+	flex: none;
+	margin-bottom: NaNpx;
+	width: 24px;
+	height: 24px;
+}
+.StyleGuide_StyleGuide .Heading .Iconandlink .Iconwrap .Socialicon .image2 {
+	position: absolute;
+	left: 0px;
+	top: 0px;
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+	overflow: hidden;
+}
+.StyleGuide_StyleGuide .Heading .Iconandlink .Link {
+	position: relative;
+	flex: none;
+	margin-right: 16px;
+	width: 266px;
+	height: 28px;
+	color: rgba(22,22,22,1.00);
+	font-family: Poppins;
+	font-size: 18px;
+	font-weight: 500;
+	line-height: 28px;
+}
+.StyleGuide_StyleGuide .Container {
+	position: relative;
+	flex: none;
+	margin-bottom: 64px;
+	height: 5333px;
+	align-self: stretch;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+}
+.StyleGuide_StyleGuide .Container .Container_1 {
+	position: relative;
+	flex: none;
+	margin-bottom: 128px;
+	height: 2131px;
+	align-self: stretch;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+}
+.StyleGuide_StyleGuide .Container .Container_1 .Typography {
+	position: relative;
+	flex: none;
+	margin-bottom: 128px;
+	height: 2131px;
+	align-self: stretch;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+}
+.StyleGuide_StyleGuide .Container .Container_1 .Typography .Divider {
+	position: relative;
+	flex: none;
+	margin-bottom: 48px;
+	width: 1313px;
+	height: 0px;
+}
+.StyleGuide_StyleGuide .Container .Container_1 .Typography .Heading_2 {
+	position: relative;
+	flex: none;
+	margin-bottom: 48px;
+	width: 1313px;
+	height: 48px;
+	color: rgba(22,22,22,1.00);
+	font-family: Poppins;
+	font-size: 40px;
+	font-weight: 500;
+	line-height: 48px;
+}
+.StyleGuide_StyleGuide .Container .Container_1 .Typography .Content {
+	position: relative;
+	flex: none;
+	margin-bottom: 48px;
+	height: 1987px;
+	align-self: stretch;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+}
+.StyleGuide_StyleGuide .Container .Container_1 .Typography .Content .Typeface {
+	position: relative;
+	flex: none;
+	margin-bottom: 64px;
+	height: 261px;
+	align-self: stretch;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+}
+.StyleGuide_StyleGuide .Container .Container_1 .Typography .Content .Typeface .Row {
+	position: relative;
+	flex: none;
+	margin-bottom: 48px;
+	height: 261px;
+	align-self: stretch;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+}
+.StyleGuide_StyleGuide .Container .Container_1 .Typography .Content .Typeface .Row .Heading_3 {
+	position: relative;
+	flex: none;
+	margin-bottom: 24px;
+	height: 147px;
+	align-self: stretch;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+}
+.StyleGuide_StyleGuide .Container .Container_1 .Typography .Content .Typeface .Row .Heading_3 .Heading_4 {
+	position: relative;
+	flex: none;
+	margin-bottom: 8px;
+	width: 75px;
+	height: 24px;
+	color: rgba(22,22,22,0.60);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 400;
+	line-height: 24px;
+}
+.StyleGuide_StyleGuide .Container .Container_1 .Typography .Content .Typeface .Row .Heading_3 .Supportingtext_2 {
+	position: relative;
+	flex: none;
+	margin-bottom: 8px;
+	height: 115px;
+	align-self: stretch;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 96px;
+	font-weight: 700;
+	line-height: 115.20000457763672px;
+}
+.StyleGuide_StyleGuide .Container .Container_1 .Typography .Content .Typeface .Row .Samples {
+	position: relative;
+	flex: none;
+	margin-bottom: 24px;
+	height: 90px;
+	align-self: stretch;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+}
+.StyleGuide_StyleGuide .Container .Container_1 .Typography .Content .Typeface .Row .Samples .Supportingtext_3 {
+	position: relative;
+	flex: none;
+	margin-bottom: NaNpx;
+	width: 801px;
+	height: 30px;
+	color: rgba(22,22,22,0.60);
+	font-family: Poppins;
+	font-size: 20px;
+	font-weight: 400;
+	line-height: 30px;
+}
+.StyleGuide_StyleGuide .Container .Container_1 .Typography .Content .Typeface .Row .Samples .Supportingtext_4 {
+	position: relative;
+	flex: none;
+	margin-bottom: NaNpx;
+	width: 801px;
+	height: 30px;
+	color: rgba(22,22,22,0.60);
+	font-family: Poppins;
+	font-size: 20px;
+	font-weight: 400;
+	line-height: 30px;
+}
+.StyleGuide_StyleGuide .Container .Container_1 .Typography .Content .Typeface .Row .Samples .Supportingtext_5 {
+	position: relative;
+	flex: none;
+	margin-bottom: NaNpx;
+	width: 801px;
+	height: 30px;
+	color: rgba(22,22,22,0.60);
+	font-family: Poppins;
+	font-size: 20px;
+	font-weight: 400;
+	line-height: 30px;
+}
+.StyleGuide_StyleGuide .Container .Container_1 .Typography .Content .Headings {
+	position: relative;
+	flex: none;
+	margin-bottom: 64px;
+	height: 934px;
+	align-self: stretch;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+}
+.StyleGuide_StyleGuide .Container .Container_1 .Typography .Content .Headings .Frame275 {
+	position: relative;
+	flex: none;
+	margin-bottom: 64px;
+	width: 279px;
+	height: 24px;
+	display: flex;
+	box-sizing: border-box;
+	align-items: center;
+}
+.StyleGuide_StyleGuide .Container .Container_1 .Typography .Content .Headings .Frame276 {
+	position: relative;
+	flex: none;
+	margin-bottom: 64px;
+	width: 279px;
+	height: 24px;
+	display: flex;
+	box-sizing: border-box;
+	align-items: center;
+}
+.StyleGuide_StyleGuide .Container .Container_1 .Typography .Content .Headings .Frame277 {
+	position: relative;
+	flex: none;
+	margin-bottom: 64px;
+	width: 279px;
+	height: 24px;
+	display: flex;
+	box-sizing: border-box;
+	align-items: center;
+}
+.StyleGuide_StyleGuide .Container .Container_1 .Typography .Content .Headings .TypeStyle {
+	position: relative;
+	flex: none;
+	margin-bottom: 64px;
+	height: 124px;
+	align-self: stretch;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+}
+.StyleGuide_StyleGuide .Container .Container_1 .Typography .Content .Headings .TypeStyle .Heading_5 {
+	position: relative;
+	flex: none;
+	margin-bottom: 24px;
+	width: 1313px;
+	height: 32px;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+}
+.StyleGuide_StyleGuide .Container .Container_1 .Typography .Content .Headings .TypeStyle .Heading_5 .Content_1 {
+	position: relative;
+	flex: none;
+	margin-bottom: 8px;
+	height: 24px;
+	align-self: stretch;
+	display: flex;
+	box-sizing: border-box;
+	justify-content: space-between;
+	align-items: center;
+}
+.StyleGuide_StyleGuide .Container .Container_1 .Typography .Content .Headings .TypeStyle .Heading_5 .Content_1 .Heading_6 {
+	position: relative;
+	flex: none;
+	width: 330px;
+	height: 24px;
+	color: rgba(22,22,22,0.60);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 400;
+	line-height: 24px;
+}
+.StyleGuide_StyleGuide .Container .Container_1 .Typography .Content .Headings .TypeStyle .Heading_5 .Content_1 .Content_2 {
+	position: relative;
+	flex: none;
+	width: 345px;
+	height: 24px;
+	display: flex;
+	box-sizing: border-box;
+	align-items: center;
+}
+.StyleGuide_StyleGuide .Container .Container_1 .Typography .Content .Headings .TypeStyle .Heading_5 .Content_1 .Content_2 .Heading_7 {
+	position: relative;
+	flex: none;
+	margin-right: 8px;
+	width: 317px;
+	height: 24px;
+	display: flex;
+	align-items: center;
+	color: rgba(22,22,22,0.60);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 400;
+	line-height: 24px;
+}
+.StyleGuide_StyleGuide .Container .Container_1 .Typography .Content .Headings .TypeStyle .Heading_5 .Content_1 .Content_2 .WebflowLogo {
+	position: relative;
+	flex: none;
+	margin-right: 8px;
+	width: 20px;
+	height: 20px;
+	object-fit: cover;
+	overflow: hidden;
+	border-radius: 4px;
+}
+.StyleGuide_StyleGuide .Container .Container_1 .Typography .Content .Headings .TypeStyle .Heading_5 .Vector29 {
+	position: relative;
+	flex: none;
+	margin-bottom: 8px;
+	width: 1313px;
+	height: 0px;
+}
+.StyleGuide_StyleGuide .Container .Container_1 .Typography .Content .Headings .TypeStyle .Heading_8 {
+	position: relative;
+	flex: none;
+	margin-bottom: 24px;
+	width: 1313px;
+	height: 68px;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 56px;
+	font-weight: 700;
+	line-height: 67.20000457763672px;
+}
+.StyleGuide_StyleGuide .Container .Container_1 .Typography .Content .Headings .TypeStyle_1 {
+	position: relative;
+	flex: none;
+	margin-bottom: 64px;
+	height: 114px;
+	align-self: stretch;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+}
+.StyleGuide_StyleGuide .Container .Container_1 .Typography .Content .Headings .TypeStyle_1 .Heading_9 {
+	position: relative;
+	flex: none;
+	margin-bottom: 24px;
+	width: 1313px;
+	height: 32px;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+}
+.StyleGuide_StyleGuide .Container .Container_1 .Typography .Content .Headings .TypeStyle_1 .Heading_9 .Content_3 {
+	position: relative;
+	flex: none;
+	margin-bottom: 8px;
+	height: 24px;
+	align-self: stretch;
+	display: flex;
+	box-sizing: border-box;
+	justify-content: space-between;
+	align-items: center;
+}
+.StyleGuide_StyleGuide .Container .Container_1 .Typography .Content .Headings .TypeStyle_1 .Heading_9 .Content_3 .Heading_10 {
+	position: relative;
+	flex: none;
+	width: 316px;
+	height: 24px;
+	color: rgba(22,22,22,0.60);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 400;
+	line-height: 24px;
+}
+.StyleGuide_StyleGuide .Container .Container_1 .Typography .Content .Headings .TypeStyle_1 .Heading_9 .Content_3 .Content_4 {
+	position: relative;
+	flex: none;
+	width: 349px;
+	height: 24px;
+	display: flex;
+	box-sizing: border-box;
+	align-items: center;
+}
+.StyleGuide_StyleGuide .Container .Container_1 .Typography .Content .Headings .TypeStyle_1 .Heading_9 .Content_3 .Content_4 .Heading_11 {
+	position: relative;
+	flex: none;
+	margin-right: 8px;
+	width: 321px;
+	height: 24px;
+	display: flex;
+	align-items: center;
+	color: rgba(22,22,22,0.60);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 400;
+	line-height: 24px;
+}
+.StyleGuide_StyleGuide .Container .Container_1 .Typography .Content .Headings .TypeStyle_1 .Heading_9 .Content_3 .Content_4 .WebflowLogo_1 {
+	position: relative;
+	flex: none;
+	margin-right: 8px;
+	width: 20px;
+	height: 20px;
+	object-fit: cover;
+	overflow: hidden;
+	border-radius: 4px;
+}
+.StyleGuide_StyleGuide .Container .Container_1 .Typography .Content .Headings .TypeStyle_1 .Heading_9 .Vector29_1 {
+	position: relative;
+	flex: none;
+	margin-bottom: 8px;
+	width: 1313px;
+	height: 0px;
+}
+.StyleGuide_StyleGuide .Container .Container_1 .Typography .Content .Headings .TypeStyle_1 .Heading_12 {
+	position: relative;
+	flex: none;
+	margin-bottom: 24px;
+	width: 1313px;
+	height: 58px;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 48px;
+	font-weight: 700;
+	line-height: 57.60000228881836px;
+}
+.StyleGuide_StyleGuide .Container .Container_1 .Typography .Content .Headings .TypeStyle_2 {
+	position: relative;
+	flex: none;
+	margin-bottom: 64px;
+	height: 104px;
+	align-self: stretch;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+}
+.StyleGuide_StyleGuide .Container .Container_1 .Typography .Content .Headings .TypeStyle_2 .Heading_13 {
+	position: relative;
+	flex: none;
+	margin-bottom: 24px;
+	width: 1313px;
+	height: 32px;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+}
+.StyleGuide_StyleGuide .Container .Container_1 .Typography .Content .Headings .TypeStyle_2 .Heading_13 .Content_5 {
+	position: relative;
+	flex: none;
+	margin-bottom: 8px;
+	height: 24px;
+	align-self: stretch;
+	display: flex;
+	box-sizing: border-box;
+	justify-content: space-between;
+	align-items: center;
+}
+.StyleGuide_StyleGuide .Container .Container_1 .Typography .Content .Headings .TypeStyle_2 .Heading_13 .Content_5 .Heading_14 {
+	position: relative;
+	flex: none;
+	width: 330px;
+	height: 24px;
+	color: rgba(22,22,22,0.60);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 400;
+	line-height: 24px;
+}
+.StyleGuide_StyleGuide .Container .Container_1 .Typography .Content .Headings .TypeStyle_2 .Heading_13 .Content_5 .Content_6 {
+	position: relative;
+	flex: none;
+	width: 349px;
+	height: 24px;
+	display: flex;
+	box-sizing: border-box;
+	align-items: center;
+}
+.StyleGuide_StyleGuide .Container .Container_1 .Typography .Content .Headings .TypeStyle_2 .Heading_13 .Content_5 .Content_6 .Heading_15 {
+	position: relative;
+	flex: none;
+	margin-right: 8px;
+	width: 321px;
+	height: 24px;
+	display: flex;
+	align-items: center;
+	color: rgba(22,22,22,0.60);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 400;
+	line-height: 24px;
+}
+.StyleGuide_StyleGuide .Container .Container_1 .Typography .Content .Headings .TypeStyle_2 .Heading_13 .Content_5 .Content_6 .WebflowLogo_2 {
+	position: relative;
+	flex: none;
+	margin-right: 8px;
+	width: 20px;
+	height: 20px;
+	object-fit: cover;
+	overflow: hidden;
+	border-radius: 4px;
+}
+.StyleGuide_StyleGuide .Container .Container_1 .Typography .Content .Headings .TypeStyle_2 .Heading_13 .Vector29_2 {
+	position: relative;
+	flex: none;
+	margin-bottom: 8px;
+	width: 1313px;
+	height: 0px;
+}
+.StyleGuide_StyleGuide .Container .Container_1 .Typography .Content .Headings .TypeStyle_2 .Heading_16 {
+	position: relative;
+	flex: none;
+	margin-bottom: 24px;
+	width: 1313px;
+	height: 48px;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 40px;
+	font-weight: 700;
+	line-height: 48px;
+}
+.StyleGuide_StyleGuide .Container .Container_1 .Typography .Content .Headings .TypeStyle_3 {
+	position: relative;
+	flex: none;
+	margin-bottom: 64px;
+	height: 98px;
+	align-self: stretch;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+}
+.StyleGuide_StyleGuide .Container .Container_1 .Typography .Content .Headings .TypeStyle_3 .Heading_17 {
+	position: relative;
+	flex: none;
+	margin-bottom: 24px;
+	width: 1313px;
+	height: 32px;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+}
+.StyleGuide_StyleGuide .Container .Container_1 .Typography .Content .Headings .TypeStyle_3 .Heading_17 .Content_7 {
+	position: relative;
+	flex: none;
+	margin-bottom: 8px;
+	height: 24px;
+	align-self: stretch;
+	display: flex;
+	box-sizing: border-box;
+	justify-content: space-between;
+	align-items: center;
+}
+.StyleGuide_StyleGuide .Container .Container_1 .Typography .Content .Headings .TypeStyle_3 .Heading_17 .Content_7 .Heading_18 {
+	position: relative;
+	flex: none;
+	width: 315px;
+	height: 24px;
+	color: rgba(22,22,22,0.60);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 400;
+	line-height: 24px;
+}
+.StyleGuide_StyleGuide .Container .Container_1 .Typography .Content .Headings .TypeStyle_3 .Heading_17 .Content_7 .Content_8 {
+	position: relative;
+	flex: none;
+	width: 350px;
+	height: 24px;
+	display: flex;
+	box-sizing: border-box;
+	align-items: center;
+}
+.StyleGuide_StyleGuide .Container .Container_1 .Typography .Content .Headings .TypeStyle_3 .Heading_17 .Content_7 .Content_8 .Heading_19 {
+	position: relative;
+	flex: none;
+	margin-right: 8px;
+	width: 322px;
+	height: 24px;
+	display: flex;
+	align-items: center;
+	color: rgba(22,22,22,0.60);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 400;
+	line-height: 24px;
+}
+.StyleGuide_StyleGuide .Container .Container_1 .Typography .Content .Headings .TypeStyle_3 .Heading_17 .Content_7 .Content_8 .WebflowLogo_3 {
+	position: relative;
+	flex: none;
+	margin-right: 8px;
+	width: 20px;
+	height: 20px;
+	object-fit: cover;
+	overflow: hidden;
+	border-radius: 4px;
+}
+.StyleGuide_StyleGuide .Container .Container_1 .Typography .Content .Headings .TypeStyle_3 .Heading_17 .Vector29_3 {
+	position: relative;
+	flex: none;
+	margin-bottom: 8px;
+	width: 1313px;
+	height: 0px;
+}
+.StyleGuide_StyleGuide .Container .Container_1 .Typography .Content .Headings .TypeStyle_3 .Heading_20 {
+	position: relative;
+	flex: none;
+	margin-bottom: 24px;
+	width: 1313px;
+	height: 42px;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 32px;
+	font-weight: 700;
+	line-height: 41.599998474121094px;
+}
+.StyleGuide_StyleGuide .Container .Container_1 .Typography .Content .Headings .TypeStyle_4 {
+	position: relative;
+	flex: none;
+	margin-bottom: 64px;
+	height: 90px;
+	align-self: stretch;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+}
+.StyleGuide_StyleGuide .Container .Container_1 .Typography .Content .Headings .TypeStyle_4 .Heading_21 {
+	position: relative;
+	flex: none;
+	margin-bottom: 24px;
+	width: 1313px;
+	height: 32px;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+}
+.StyleGuide_StyleGuide .Container .Container_1 .Typography .Content .Headings .TypeStyle_4 .Heading_21 .Content_9 {
+	position: relative;
+	flex: none;
+	margin-bottom: 8px;
+	height: 24px;
+	align-self: stretch;
+	display: flex;
+	box-sizing: border-box;
+	justify-content: space-between;
+	align-items: center;
+}
+.StyleGuide_StyleGuide .Container .Container_1 .Typography .Content .Headings .TypeStyle_4 .Heading_21 .Content_9 .Heading_22 {
+	position: relative;
+	flex: none;
+	width: 326px;
+	height: 24px;
+	color: rgba(22,22,22,0.60);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 400;
+	line-height: 24px;
+}
+.StyleGuide_StyleGuide .Container .Container_1 .Typography .Content .Headings .TypeStyle_4 .Heading_21 .Content_9 .Content_10 {
+	position: relative;
+	flex: none;
+	width: 350px;
+	height: 24px;
+	display: flex;
+	box-sizing: border-box;
+	align-items: center;
+}
+.StyleGuide_StyleGuide .Container .Container_1 .Typography .Content .Headings .TypeStyle_4 .Heading_21 .Content_9 .Content_10 .Heading_23 {
+	position: relative;
+	flex: none;
+	margin-right: 8px;
+	width: 322px;
+	height: 24px;
+	display: flex;
+	align-items: center;
+	color: rgba(22,22,22,0.60);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 400;
+	line-height: 24px;
+}
+.StyleGuide_StyleGuide .Container .Container_1 .Typography .Content .Headings .TypeStyle_4 .Heading_21 .Content_9 .Content_10 .WebflowLogo_4 {
+	position: relative;
+	flex: none;
+	margin-right: 8px;
+	width: 20px;
+	height: 20px;
+	object-fit: cover;
+	overflow: hidden;
+	border-radius: 4px;
+}
+.StyleGuide_StyleGuide .Container .Container_1 .Typography .Content .Headings .TypeStyle_4 .Heading_21 .Divider_1 {
+	position: relative;
+	flex: none;
+	margin-bottom: 8px;
+	width: 1313px;
+	height: 0px;
+}
+.StyleGuide_StyleGuide .Container .Container_1 .Typography .Content .Headings .TypeStyle_4 .Heading_24 {
+	position: relative;
+	flex: none;
+	margin-bottom: 24px;
+	width: 1313px;
+	height: 34px;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 24px;
+	font-weight: 700;
+	line-height: 33.599998474121094px;
+}
+.StyleGuide_StyleGuide .Container .Container_1 .Typography .Content .Headings .TypeStyle_5 {
+	position: relative;
+	flex: none;
+	margin-bottom: 64px;
+	height: 84px;
+	align-self: stretch;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+}
+.StyleGuide_StyleGuide .Container .Container_1 .Typography .Content .Headings .TypeStyle_5 .Heading_25 {
+	position: relative;
+	flex: none;
+	margin-bottom: 24px;
+	width: 1313px;
+	height: 32px;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+}
+.StyleGuide_StyleGuide .Container .Container_1 .Typography .Content .Headings .TypeStyle_5 .Heading_25 .Content_11 {
+	position: relative;
+	flex: none;
+	margin-bottom: 8px;
+	height: 24px;
+	align-self: stretch;
+	display: flex;
+	box-sizing: border-box;
+	justify-content: space-between;
+	align-items: center;
+}
+.StyleGuide_StyleGuide .Container .Container_1 .Typography .Content .Headings .TypeStyle_5 .Heading_25 .Content_11 .Heading_26 {
+	position: relative;
+	flex: none;
+	width: 335px;
+	height: 24px;
+	color: rgba(22,22,22,0.60);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 400;
+	line-height: 24px;
+}
+.StyleGuide_StyleGuide .Container .Container_1 .Typography .Content .Headings .TypeStyle_5 .Heading_25 .Content_11 .Content_12 {
+	position: relative;
+	flex: none;
+	width: 350px;
+	height: 24px;
+	display: flex;
+	box-sizing: border-box;
+	align-items: center;
+}
+.StyleGuide_StyleGuide .Container .Container_1 .Typography .Content .Headings .TypeStyle_5 .Heading_25 .Content_11 .Content_12 .Heading_27 {
+	position: relative;
+	flex: none;
+	margin-right: 8px;
+	width: 322px;
+	height: 24px;
+	display: flex;
+	align-items: center;
+	color: rgba(22,22,22,0.60);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 400;
+	line-height: 24px;
+}
+.StyleGuide_StyleGuide .Container .Container_1 .Typography .Content .Headings .TypeStyle_5 .Heading_25 .Content_11 .Content_12 .WebflowLogo_5 {
+	position: relative;
+	flex: none;
+	margin-right: 8px;
+	width: 20px;
+	height: 20px;
+	object-fit: cover;
+	overflow: hidden;
+	border-radius: 4px;
+}
+.StyleGuide_StyleGuide .Container .Container_1 .Typography .Content .Headings .TypeStyle_5 .Heading_25 .Divider_2 {
+	position: relative;
+	flex: none;
+	margin-bottom: 8px;
+	width: 1313px;
+	height: 0px;
+}
+.StyleGuide_StyleGuide .Container .Container_1 .Typography .Content .Headings .TypeStyle_5 .Heading_28 {
+	position: relative;
+	flex: none;
+	margin-bottom: 24px;
+	width: 1313px;
+	height: 28px;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 20px;
+	font-weight: 700;
+	line-height: 28px;
+}
+.StyleGuide_StyleGuide .Container .Container_1 .Typography .Content .Text {
+	position: relative;
+	flex: none;
+	margin-bottom: 64px;
+	height: 664px;
+	align-self: stretch;
+	display: flex;
+	box-sizing: border-box;
+}
+.StyleGuide_StyleGuide .Container .Container_1 .Typography .Content .Text .TypeStyle_6 {
+	position: relative;
+	flex: none;
+	margin-right: 32px;
+	width: 237px;
+	height: 664px;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+}
+.StyleGuide_StyleGuide .Container .Container_1 .Typography .Content .Text .TypeStyle_6 .Heading_29 {
+	position: relative;
+	flex: none;
+	margin-bottom: 24px;
+	height: 56px;
+	align-self: stretch;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+}
+.StyleGuide_StyleGuide .Container .Container_1 .Typography .Content .Text .TypeStyle_6 .Heading_29 .Content_13 {
+	position: relative;
+	flex: none;
+	margin-bottom: 8px;
+	height: 48px;
+	align-self: stretch;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+}
+.StyleGuide_StyleGuide .Container .Container_1 .Typography .Content .Text .TypeStyle_6 .Heading_29 .Content_13 .Heading_30 {
+	position: relative;
+	flex: none;
+	margin-bottom: 8px;
+	width: 190px;
+	height: 48px;
+	color: rgba(22,22,22,0.60);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 400;
+	line-height: 24px;
+}
+.StyleGuide_StyleGuide .Container .Container_1 .Typography .Content .Text .TypeStyle_6 .Heading_29 .Divider_3 {
+	position: relative;
+	flex: none;
+	margin-bottom: 8px;
+	height: 0px;
+	align-self: stretch;
+}
+.StyleGuide_StyleGuide .Container .Container_1 .Typography .Content .Text .TypeStyle_6 .Content_14 {
+	position: relative;
+	flex: none;
+	margin-bottom: 24px;
+	height: 584px;
+	align-self: stretch;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+}
+.StyleGuide_StyleGuide .Container .Container_1 .Typography .Content .Text .TypeStyle_6 .Content_14 .Heading_31 {
+	position: relative;
+	flex: none;
+	margin-bottom: 40px;
+	height: 64px;
+	align-self: stretch;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 20px;
+	font-weight: 800;
+	line-height: 30px;
+}
+.StyleGuide_StyleGuide .Container .Container_1 .Typography .Content .Text .TypeStyle_6 .Content_14 .Heading_32 {
+	position: relative;
+	flex: none;
+	margin-bottom: 40px;
+	height: 64px;
+	align-self: stretch;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 20px;
+	font-weight: 700;
+	line-height: 30px;
+}
+.StyleGuide_StyleGuide .Container .Container_1 .Typography .Content .Text .TypeStyle_6 .Content_14 .Heading_33 {
+	position: relative;
+	flex: none;
+	margin-bottom: 40px;
+	height: 64px;
+	align-self: stretch;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 20px;
+	font-weight: 600;
+	line-height: 30px;
+}
+.StyleGuide_StyleGuide .Container .Container_1 .Typography .Content .Text .TypeStyle_6 .Content_14 .Heading_34 {
+	position: relative;
+	flex: none;
+	margin-bottom: 40px;
+	height: 64px;
+	align-self: stretch;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 20px;
+	font-weight: 500;
+	line-height: 30px;
+}
+.StyleGuide_StyleGuide .Container .Container_1 .Typography .Content .Text .TypeStyle_6 .Content_14 .Heading_35 {
+	position: relative;
+	flex: none;
+	margin-bottom: 40px;
+	height: 64px;
+	align-self: stretch;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 20px;
+	font-weight: 400;
+	line-height: 30px;
+}
+.StyleGuide_StyleGuide .Container .Container_1 .Typography .Content .Text .TypeStyle_6 .Content_14 .Heading_36 {
+	position: relative;
+	flex: none;
+	margin-bottom: 40px;
+	height: 64px;
+	align-self: stretch;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 20px;
+	font-weight: 300;
+	line-height: 30px;
+}
+.StyleGuide_StyleGuide .Container .Container_1 .Typography .Content .Text .TypeStyle_7 {
+	position: relative;
+	flex: none;
+	margin-right: 32px;
+	width: 237px;
+	height: 664px;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+}
+.StyleGuide_StyleGuide .Container .Container_1 .Typography .Content .Text .TypeStyle_7 .Heading_37 {
+	position: relative;
+	flex: none;
+	margin-bottom: 24px;
+	width: 191px;
+	height: 56px;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+}
+.StyleGuide_StyleGuide .Container .Container_1 .Typography .Content .Text .TypeStyle_7 .Heading_37 .Content_15 {
+	position: relative;
+	flex: none;
+	margin-bottom: 8px;
+	height: 48px;
+	align-self: stretch;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+}
+.StyleGuide_StyleGuide .Container .Container_1 .Typography .Content .Text .TypeStyle_7 .Heading_37 .Content_15 .Heading_38 {
+	position: relative;
+	flex: none;
+	margin-bottom: 8px;
+	width: 191px;
+	height: 48px;
+	color: rgba(22,22,22,0.60);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 400;
+	line-height: 24px;
+}
+.StyleGuide_StyleGuide .Container .Container_1 .Typography .Content .Text .TypeStyle_7 .Heading_37 .Divider_4 {
+	position: relative;
+	flex: none;
+	margin-bottom: 8px;
+	height: 0px;
+	align-self: stretch;
+}
+.StyleGuide_StyleGuide .Container .Container_1 .Typography .Content .Text .TypeStyle_7 .Content_16 {
+	position: relative;
+	flex: none;
+	margin-bottom: 24px;
+	height: 584px;
+	align-self: stretch;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+}
+.StyleGuide_StyleGuide .Container .Container_1 .Typography .Content .Text .TypeStyle_7 .Content_16 .Heading_39 {
+	position: relative;
+	flex: none;
+	margin-bottom: 40px;
+	height: 64px;
+	align-self: stretch;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 18px;
+	font-weight: 700;
+	line-height: 27px;
+}
+.StyleGuide_StyleGuide .Container .Container_1 .Typography .Content .Text .TypeStyle_7 .Content_16 .Heading_40 {
+	position: relative;
+	flex: none;
+	margin-bottom: 40px;
+	height: 64px;
+	align-self: stretch;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 18px;
+	font-weight: 700;
+	line-height: 27px;
+}
+.StyleGuide_StyleGuide .Container .Container_1 .Typography .Content .Text .TypeStyle_7 .Content_16 .Heading_41 {
+	position: relative;
+	flex: none;
+	margin-bottom: 40px;
+	height: 64px;
+	align-self: stretch;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 18px;
+	font-weight: 600;
+	line-height: 27px;
+}
+.StyleGuide_StyleGuide .Container .Container_1 .Typography .Content .Text .TypeStyle_7 .Content_16 .Heading_42 {
+	position: relative;
+	flex: none;
+	margin-bottom: 40px;
+	height: 64px;
+	align-self: stretch;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 18px;
+	font-weight: 500;
+	line-height: 27px;
+}
+.StyleGuide_StyleGuide .Container .Container_1 .Typography .Content .Text .TypeStyle_7 .Content_16 .Heading_43 {
+	position: relative;
+	flex: none;
+	margin-bottom: 40px;
+	height: 64px;
+	align-self: stretch;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 18px;
+	font-weight: 400;
+	line-height: 27px;
+}
+.StyleGuide_StyleGuide .Container .Container_1 .Typography .Content .Text .TypeStyle_7 .Content_16 .Heading_44 {
+	position: relative;
+	flex: none;
+	margin-bottom: 40px;
+	height: 64px;
+	align-self: stretch;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 18px;
+	font-weight: 300;
+	line-height: 27px;
+}
+.StyleGuide_StyleGuide .Container .Container_1 .Typography .Content .Text .TypeStyle_8 {
+	position: relative;
+	flex: none;
+	margin-right: 32px;
+	width: 237px;
+	height: 664px;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+}
+.StyleGuide_StyleGuide .Container .Container_1 .Typography .Content .Text .TypeStyle_8 .Heading_45 {
+	position: relative;
+	flex: none;
+	margin-bottom: 24px;
+	height: 56px;
+	align-self: stretch;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+}
+.StyleGuide_StyleGuide .Container .Container_1 .Typography .Content .Text .TypeStyle_8 .Heading_45 .Content_17 {
+	position: relative;
+	flex: none;
+	margin-bottom: 8px;
+	height: 48px;
+	align-self: stretch;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+}
+.StyleGuide_StyleGuide .Container .Container_1 .Typography .Content .Text .TypeStyle_8 .Heading_45 .Content_17 .Heading_46 {
+	position: relative;
+	flex: none;
+	margin-bottom: 8px;
+	width: 168px;
+	height: 48px;
+	color: rgba(22,22,22,0.60);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 400;
+	line-height: 24px;
+}
+.StyleGuide_StyleGuide .Container .Container_1 .Typography .Content .Text .TypeStyle_8 .Heading_45 .Divider_5 {
+	position: relative;
+	flex: none;
+	margin-bottom: 8px;
+	height: 0px;
+	align-self: stretch;
+}
+.StyleGuide_StyleGuide .Container .Container_1 .Typography .Content .Text .TypeStyle_8 .Content_18 {
+	position: relative;
+	flex: none;
+	margin-bottom: 24px;
+	height: 584px;
+	align-self: stretch;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+}
+.StyleGuide_StyleGuide .Container .Container_1 .Typography .Content .Text .TypeStyle_8 .Content_18 .Heading_47 {
+	position: relative;
+	flex: none;
+	margin-bottom: 40px;
+	height: 64px;
+	align-self: stretch;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 800;
+	line-height: 24px;
+}
+.StyleGuide_StyleGuide .Container .Container_1 .Typography .Content .Text .TypeStyle_8 .Content_18 .Heading_48 {
+	position: relative;
+	flex: none;
+	margin-bottom: 40px;
+	height: 64px;
+	align-self: stretch;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 700;
+	line-height: 24px;
+}
+.StyleGuide_StyleGuide .Container .Container_1 .Typography .Content .Text .TypeStyle_8 .Content_18 .Heading_49 {
+	position: relative;
+	flex: none;
+	margin-bottom: 40px;
+	height: 64px;
+	align-self: stretch;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 600;
+	line-height: 24px;
+}
+.StyleGuide_StyleGuide .Container .Container_1 .Typography .Content .Text .TypeStyle_8 .Content_18 .Heading_50 {
+	position: relative;
+	flex: none;
+	margin-bottom: 40px;
+	height: 64px;
+	align-self: stretch;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 500;
+	line-height: 24px;
+}
+.StyleGuide_StyleGuide .Container .Container_1 .Typography .Content .Text .TypeStyle_8 .Content_18 .Heading_51 {
+	position: relative;
+	flex: none;
+	margin-bottom: 40px;
+	height: 64px;
+	align-self: stretch;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 400;
+	line-height: 24px;
+}
+.StyleGuide_StyleGuide .Container .Container_1 .Typography .Content .Text .TypeStyle_8 .Content_18 .Heading_52 {
+	position: relative;
+	flex: none;
+	margin-bottom: 40px;
+	height: 64px;
+	align-self: stretch;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 300;
+	line-height: 24px;
+}
+.StyleGuide_StyleGuide .Container .Container_1 .Typography .Content .Text .TypeStyle_9 {
+	position: relative;
+	flex: none;
+	margin-right: 32px;
+	width: 237px;
+	height: 664px;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+}
+.StyleGuide_StyleGuide .Container .Container_1 .Typography .Content .Text .TypeStyle_9 .Heading_53 {
+	position: relative;
+	flex: none;
+	margin-bottom: 24px;
+	height: 56px;
+	align-self: stretch;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+}
+.StyleGuide_StyleGuide .Container .Container_1 .Typography .Content .Text .TypeStyle_9 .Heading_53 .Content_19 {
+	position: relative;
+	flex: none;
+	margin-bottom: 8px;
+	height: 48px;
+	align-self: stretch;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+}
+.StyleGuide_StyleGuide .Container .Container_1 .Typography .Content .Text .TypeStyle_9 .Heading_53 .Content_19 .Heading_54 {
+	position: relative;
+	flex: none;
+	margin-bottom: 8px;
+	width: 205px;
+	height: 48px;
+	color: rgba(22,22,22,0.60);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 400;
+	line-height: 24px;
+}
+.StyleGuide_StyleGuide .Container .Container_1 .Typography .Content .Text .TypeStyle_9 .Heading_53 .Divider_6 {
+	position: relative;
+	flex: none;
+	margin-bottom: 8px;
+	height: 0px;
+	align-self: stretch;
+}
+.StyleGuide_StyleGuide .Container .Container_1 .Typography .Content .Text .TypeStyle_9 .Content_20 {
+	position: relative;
+	flex: none;
+	margin-bottom: 24px;
+	height: 584px;
+	align-self: stretch;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+}
+.StyleGuide_StyleGuide .Container .Container_1 .Typography .Content .Text .TypeStyle_9 .Content_20 .Heading_55 {
+	position: relative;
+	flex: none;
+	margin-bottom: 40px;
+	height: 64px;
+	align-self: stretch;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 14px;
+	font-weight: 800;
+	line-height: 21px;
+}
+.StyleGuide_StyleGuide .Container .Container_1 .Typography .Content .Text .TypeStyle_9 .Content_20 .Heading_56 {
+	position: relative;
+	flex: none;
+	margin-bottom: 40px;
+	height: 64px;
+	align-self: stretch;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 14px;
+	font-weight: 700;
+	line-height: 21px;
+}
+.StyleGuide_StyleGuide .Container .Container_1 .Typography .Content .Text .TypeStyle_9 .Content_20 .Heading_57 {
+	position: relative;
+	flex: none;
+	margin-bottom: 40px;
+	height: 64px;
+	align-self: stretch;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 14px;
+	font-weight: 600;
+	line-height: 21px;
+}
+.StyleGuide_StyleGuide .Container .Container_1 .Typography .Content .Text .TypeStyle_9 .Content_20 .Heading_58 {
+	position: relative;
+	flex: none;
+	margin-bottom: 40px;
+	height: 64px;
+	align-self: stretch;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 14px;
+	font-weight: 500;
+	line-height: 21px;
+}
+.StyleGuide_StyleGuide .Container .Container_1 .Typography .Content .Text .TypeStyle_9 .Content_20 .Heading_59 {
+	position: relative;
+	flex: none;
+	margin-bottom: 40px;
+	height: 64px;
+	align-self: stretch;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 14px;
+	font-weight: 400;
+	line-height: 21px;
+}
+.StyleGuide_StyleGuide .Container .Container_1 .Typography .Content .Text .TypeStyle_9 .Content_20 .Heading_60 {
+	position: relative;
+	flex: none;
+	margin-bottom: 40px;
+	height: 64px;
+	align-self: stretch;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 14px;
+	font-weight: 300;
+	line-height: 21px;
+}
+.StyleGuide_StyleGuide .Container .Container_1 .Typography .Content .Text .TypeStyle_10 {
+	position: relative;
+	flex: none;
+	margin-right: 32px;
+	width: 237px;
+	height: 664px;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+}
+.StyleGuide_StyleGuide .Container .Container_1 .Typography .Content .Text .TypeStyle_10 .Heading_61 {
+	position: relative;
+	flex: none;
+	margin-bottom: 24px;
+	height: 56px;
+	align-self: stretch;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+}
+.StyleGuide_StyleGuide .Container .Container_1 .Typography .Content .Text .TypeStyle_10 .Heading_61 .Content_21 {
+	position: relative;
+	flex: none;
+	margin-bottom: 8px;
+	height: 48px;
+	align-self: stretch;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+}
+.StyleGuide_StyleGuide .Container .Container_1 .Typography .Content .Text .TypeStyle_10 .Heading_61 .Content_21 .Heading_62 {
+	position: relative;
+	flex: none;
+	margin-bottom: 8px;
+	width: 194px;
+	height: 48px;
+	color: rgba(22,22,22,0.60);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 400;
+	line-height: 24px;
+}
+.StyleGuide_StyleGuide .Container .Container_1 .Typography .Content .Text .TypeStyle_10 .Heading_61 .Divider_7 {
+	position: relative;
+	flex: none;
+	margin-bottom: 8px;
+	height: 0px;
+	align-self: stretch;
+}
+.StyleGuide_StyleGuide .Container .Container_1 .Typography .Content .Text .TypeStyle_10 .Content_22 {
+	position: relative;
+	flex: none;
+	margin-bottom: 24px;
+	height: 584px;
+	align-self: stretch;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+}
+.StyleGuide_StyleGuide .Container .Container_1 .Typography .Content .Text .TypeStyle_10 .Content_22 .Heading_63 {
+	position: relative;
+	flex: none;
+	margin-bottom: 40px;
+	height: 64px;
+	align-self: stretch;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 12px;
+	font-weight: 800;
+	line-height: 18px;
+}
+.StyleGuide_StyleGuide .Container .Container_1 .Typography .Content .Text .TypeStyle_10 .Content_22 .Heading_64 {
+	position: relative;
+	flex: none;
+	margin-bottom: 40px;
+	height: 64px;
+	align-self: stretch;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 12px;
+	font-weight: 700;
+	line-height: 18px;
+}
+.StyleGuide_StyleGuide .Container .Container_1 .Typography .Content .Text .TypeStyle_10 .Content_22 .Heading_65 {
+	position: relative;
+	flex: none;
+	margin-bottom: 40px;
+	height: 64px;
+	align-self: stretch;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 12px;
+	font-weight: 600;
+	line-height: 18px;
+}
+.StyleGuide_StyleGuide .Container .Container_1 .Typography .Content .Text .TypeStyle_10 .Content_22 .Heading_66 {
+	position: relative;
+	flex: none;
+	margin-bottom: 40px;
+	height: 64px;
+	align-self: stretch;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 12px;
+	font-weight: 500;
+	line-height: 18px;
+}
+.StyleGuide_StyleGuide .Container .Container_1 .Typography .Content .Text .TypeStyle_10 .Content_22 .Heading_67 {
+	position: relative;
+	flex: none;
+	margin-bottom: 40px;
+	height: 64px;
+	align-self: stretch;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 12px;
+	font-weight: 400;
+	line-height: 18px;
+}
+.StyleGuide_StyleGuide .Container .Container_1 .Typography .Content .Text .TypeStyle_10 .Content_22 .Heading_68 {
+	position: relative;
+	flex: none;
+	margin-bottom: 40px;
+	height: 64px;
+	align-self: stretch;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 12px;
+	font-weight: 300;
+	line-height: 18px;
+}
+.StyleGuide_StyleGuide .Container .Container_1 .Typography .Tip {
+	position: relative;
+	flex: none;
+	margin-bottom: 48px;
+	width: 447px;
+	height: 211px;
+	display: flex;
+	padding-top: 24px;
+	padding-right: 24px;
+	padding-bottom: 24px;
+	padding-left: 24px;
+	box-sizing: border-box;
+	background: rgba(228,226,223,1.00);
+	border-radius: 12px;
+}
+.StyleGuide_StyleGuide .Container .Container_1 .Typography .Tip .Content_23 {
+	position: relative;
+	flex: none;
+	margin-right: 10px;
+	width: 399px;
+	height: 163px;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+}
+.StyleGuide_StyleGuide .Container .Container_1 .Typography .Tip .Content_23 .Heading_69 {
+	position: relative;
+	flex: none;
+	margin-bottom: 20px;
+	width: 399px;
+	height: 29px;
+	color: rgba(22,22,22,1.00);
+	font-family: Poppins;
+	font-size: 24px;
+	font-weight: 500;
+	line-height: 28.80000114440918px;
+}
+.StyleGuide_StyleGuide .Container .Container_1 .Typography .Tip .Content_23 .Frame256 {
+	position: relative;
+	flex: none;
+	margin-bottom: 20px;
+	width: 399px;
+	height: 114px;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+}
+.StyleGuide_StyleGuide .Container .Container_1 .Typography .Tip .Content_23 .Frame256 .Supportingtext_6 {
+	position: relative;
+	flex: none;
+	margin-bottom: 32px;
+	height: 54px;
+	align-self: stretch;
+	color: rgba(22,22,22,1.00);
+	font-family: Poppins;
+	font-size: 18px;
+	font-weight: 400;
+	line-height: 27px;
+}
+.StyleGuide_StyleGuide .Container .Container_1 .Typography .Tip .Content_23 .Frame256 .Iconandlink_1 {
+	position: relative;
+	flex: none;
+	margin-bottom: 32px;
+	width: 235px;
+	height: 28px;
+	display: flex;
+	box-sizing: border-box;
+}
+.StyleGuide_StyleGuide .Container .Container_1 .Typography .Tip .Content_23 .Frame256 .Iconandlink_1 .Iconwrap_1 {
+	position: relative;
+	flex: none;
+	margin-right: 16px;
+	width: 24px;
+	height: 26px;
+	display: flex;
+	flex-direction: column;
+	padding-top: 2px;
+	box-sizing: border-box;
+}
+.StyleGuide_StyleGuide .Container .Container_1 .Typography .Tip .Content_23 .Frame256 .Iconandlink_1 .Iconwrap_1 .Socialicon_1 {
+	position: relative;
+	flex: none;
+	margin-bottom: NaNpx;
+	width: 24px;
+	height: 24px;
+}
+.StyleGuide_StyleGuide .Container .Container_1 .Typography .Tip .Content_23 .Frame256 .Iconandlink_1 .Iconwrap_1 .Socialicon_1 .image2_1 {
+	position: absolute;
+	left: 0px;
+	top: 0px;
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+	overflow: hidden;
+}
+.StyleGuide_StyleGuide .Container .Container_1 .Typography .Tip .Content_23 .Frame256 .Iconandlink_1 .Link_1 {
+	position: relative;
+	flex: none;
+	margin-right: 16px;
+	width: 195px;
+	height: 28px;
+	color: rgba(22,22,22,1.00);
+	font-family: Poppins;
+	font-size: 18px;
+	font-weight: 500;
+	line-height: 28px;
+}
+.StyleGuide_StyleGuide .Container .Color {
+	position: relative;
+	flex: none;
+	margin-bottom: 128px;
+	height: 744px;
+	align-self: stretch;
+	display: flex;
+	flex-direction: column;
+	padding-bottom: 343px;
+	box-sizing: border-box;
+}
+.StyleGuide_StyleGuide .Container .Color .Divider_8 {
+	position: relative;
+	flex: none;
+	margin-bottom: 48px;
+	height: 0px;
+	align-self: stretch;
+}
+.StyleGuide_StyleGuide .Container .Color .Heading_70 {
+	position: relative;
+	flex: none;
+	margin-bottom: 48px;
+	height: 48px;
+	align-self: stretch;
+	color: rgba(22,22,22,1.00);
+	font-family: Poppins;
+	font-size: 40px;
+	font-weight: 500;
+	line-height: 48px;
+}
+.StyleGuide_StyleGuide .Container .Color .Content_24 {
+	position: relative;
+	flex: none;
+	margin-bottom: 48px;
+	height: 276px;
+	align-self: stretch;
+	display: flex;
+	padding-bottom: 169px;
+	box-sizing: border-box;
+}
+.StyleGuide_StyleGuide .Container .Color .Content_24 .ColourSwatch {
+	position: relative;
+	flex: none;
+	margin-right: 32px;
+	width: 416.3333435058594px;
+	height: 276px;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+	background: rgba(255,255,255,1.00);
+	border-radius: 8px;
+}
+.StyleGuide_StyleGuide .Container .Color .Content_24 .ColourSwatch .Colour {
+	position: relative;
+	flex: none;
+	margin-bottom: NaNpx;
+	height: 180px;
+	align-self: stretch;
+	display: flex;
+	box-sizing: border-box;
+	justify-content: center;
+	align-items: center;
+	background: rgba(55,55,55,1.00);
+}
+.StyleGuide_StyleGuide .Container .Color .Content_24 .ColourSwatch .Colour .Aa {
+	position: relative;
+	flex: none;
+	margin-right: NaNpx;
+	width: 28px;
+	height: 30px;
+	color: rgba(249,248,244,1.00);
+	font-family: Poppins;
+	font-size: 20px;
+	font-weight: 600;
+	line-height: 30px;
+}
+.StyleGuide_StyleGuide .Container .Color .Content_24 .ColourSwatch .Label {
+	position: relative;
+	flex: none;
+	margin-bottom: NaNpx;
+	height: 96px;
+	align-self: stretch;
+	display: flex;
+	flex-direction: column;
+	padding-top: 24px;
+	padding-right: 24px;
+	padding-bottom: 24px;
+	padding-left: 24px;
+	box-sizing: border-box;
+}
+.StyleGuide_StyleGuide .Container .Color .Content_24 .ColourSwatch .Label .Heading_71 {
+	position: relative;
+	flex: none;
+	margin-bottom: NaNpx;
+	width: 45px;
+	height: 24px;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 600;
+	line-height: 24px;
+}
+.StyleGuide_StyleGuide .Container .Color .Content_24 .ColourSwatch .Label .Heading_72 {
+	position: relative;
+	flex: none;
+	margin-bottom: NaNpx;
+	width: 68px;
+	height: 24px;
+	color: rgba(22,22,22,0.60);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 400;
+	line-height: 24px;
+}
+.StyleGuide_StyleGuide .Container .Color .Content_24 .ColourSwatch_1 {
+	position: relative;
+	flex: none;
+	margin-right: 32px;
+	width: 416.3333435058594px;
+	height: 276px;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+	background: rgba(255,255,255,1.00);
+	border-radius: 8px;
+}
+.StyleGuide_StyleGuide .Container .Color .Content_24 .ColourSwatch_1 .Colour_1 {
+	position: relative;
+	flex: none;
+	margin-bottom: NaNpx;
+	height: 180px;
+	align-self: stretch;
+	display: flex;
+	box-sizing: border-box;
+	justify-content: center;
+	align-items: center;
+	background: rgba(249,248,244,1.00);
+}
+.StyleGuide_StyleGuide .Container .Color .Content_24 .ColourSwatch_1 .Colour_1 .Aa_1 {
+	position: relative;
+	flex: none;
+	margin-right: NaNpx;
+	width: 28px;
+	height: 30px;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 20px;
+	font-weight: 600;
+	line-height: 30px;
+}
+.StyleGuide_StyleGuide .Container .Color .Content_24 .ColourSwatch_1 .Label_1 {
+	position: relative;
+	flex: none;
+	margin-bottom: NaNpx;
+	height: 96px;
+	align-self: stretch;
+	display: flex;
+	flex-direction: column;
+	padding-top: 24px;
+	padding-right: 24px;
+	padding-bottom: 24px;
+	padding-left: 24px;
+	box-sizing: border-box;
+}
+.StyleGuide_StyleGuide .Container .Color .Content_24 .ColourSwatch_1 .Label_1 .Heading_73 {
+	position: relative;
+	flex: none;
+	margin-bottom: NaNpx;
+	width: 40px;
+	height: 24px;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 600;
+	line-height: 24px;
+}
+.StyleGuide_StyleGuide .Container .Color .Content_24 .ColourSwatch_1 .Label_1 .Heading_74 {
+	position: relative;
+	flex: none;
+	margin-bottom: NaNpx;
+	width: 60px;
+	height: 24px;
+	color: rgba(22,22,22,0.60);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 400;
+	line-height: 24px;
+}
+.StyleGuide_StyleGuide .Container .Color .Content_24 .ColourSwatch_2 {
+	position: relative;
+	flex: none;
+	margin-right: 32px;
+	width: 416.3333435058594px;
+	height: 276px;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+	background: rgba(255,255,255,1.00);
+	border-radius: 8px;
+}
+.StyleGuide_StyleGuide .Container .Color .Content_24 .ColourSwatch_2 .Colour_2 {
+	position: relative;
+	flex: none;
+	margin-bottom: NaNpx;
+	height: 180px;
+	align-self: stretch;
+	display: flex;
+	box-sizing: border-box;
+	justify-content: center;
+	align-items: center;
+	background: rgba(244,244,244,1.00);
+}
+.StyleGuide_StyleGuide .Container .Color .Content_24 .ColourSwatch_2 .Colour_2 .Aa_2 {
+	position: relative;
+	flex: none;
+	margin-right: NaNpx;
+	width: 28px;
+	height: 30px;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 20px;
+	font-weight: 600;
+	line-height: 30px;
+}
+.StyleGuide_StyleGuide .Container .Color .Content_24 .ColourSwatch_2 .Label_2 {
+	position: relative;
+	flex: none;
+	margin-bottom: NaNpx;
+	height: 96px;
+	align-self: stretch;
+	display: flex;
+	flex-direction: column;
+	padding-top: 24px;
+	padding-right: 24px;
+	padding-bottom: 24px;
+	padding-left: 24px;
+	box-sizing: border-box;
+}
+.StyleGuide_StyleGuide .Container .Color .Content_24 .ColourSwatch_2 .Label_2 .Heading_75 {
+	position: relative;
+	flex: none;
+	margin-bottom: NaNpx;
+	width: 82px;
+	height: 24px;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 600;
+	line-height: 24px;
+}
+.StyleGuide_StyleGuide .Container .Color .Content_24 .ColourSwatch_2 .Label_2 .Heading_76 {
+	position: relative;
+	flex: none;
+	margin-bottom: NaNpx;
+	width: 68px;
+	height: 24px;
+	color: rgba(22,22,22,0.60);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 400;
+	line-height: 24px;
+}
+.StyleGuide_StyleGuide .Container .Color .Content_25 {
+	position: relative;
+	flex: none;
+	margin-bottom: 48px;
+	height: 276px;
+	align-self: stretch;
+	display: flex;
+	padding-bottom: 169px;
+	box-sizing: border-box;
+}
+.StyleGuide_StyleGuide .Container .Color .Content_25 .ColourSwatch_3 {
+	position: relative;
+	flex: none;
+	margin-right: 38px;
+	width: 299px;
+	height: 276px;
+	display: flex;
+	flex-direction: column;
+	padding-right: 160px;
+	box-sizing: border-box;
+	background: rgba(255,255,255,1.00);
+	border-radius: 8px;
+}
+.StyleGuide_StyleGuide .Container .Color .Content_25 .ColourSwatch_3 .Colour_3 {
+	position: relative;
+	flex: none;
+	margin-bottom: NaNpx;
+	width: 299px;
+	height: 180px;
+	display: flex;
+	box-sizing: border-box;
+	justify-content: center;
+	align-items: center;
+	background: rgba(153,221,204,1.00);
+}
+.StyleGuide_StyleGuide .Container .Color .Content_25 .ColourSwatch_3 .Colour_3 .Aa_3 {
+	position: relative;
+	flex: none;
+	margin-right: NaNpx;
+	width: 28px;
+	height: 30px;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 20px;
+	font-weight: 600;
+	line-height: 30px;
+}
+.StyleGuide_StyleGuide .Container .Color .Content_25 .ColourSwatch_3 .Label_3 {
+	position: relative;
+	flex: none;
+	margin-bottom: NaNpx;
+	height: 96px;
+	align-self: stretch;
+	display: flex;
+	flex-direction: column;
+	padding-top: 24px;
+	padding-right: 24px;
+	padding-bottom: 24px;
+	padding-left: 24px;
+	box-sizing: border-box;
+}
+.StyleGuide_StyleGuide .Container .Color .Content_25 .ColourSwatch_3 .Label_3 .Heading_77 {
+	position: relative;
+	flex: none;
+	margin-bottom: NaNpx;
+	width: 50px;
+	height: 24px;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 600;
+	line-height: 24px;
+}
+.StyleGuide_StyleGuide .Container .Color .Content_25 .ColourSwatch_3 .Label_3 .Heading_78 {
+	position: relative;
+	flex: none;
+	margin-bottom: NaNpx;
+	width: 81px;
+	height: 24px;
+	color: rgba(22,22,22,0.60);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 400;
+	line-height: 24px;
+}
+.StyleGuide_StyleGuide .Container .Color .Content_25 .ColourSwatch_4 {
+	position: relative;
+	flex: none;
+	margin-right: 38px;
+	width: 299px;
+	height: 276px;
+	display: flex;
+	flex-direction: column;
+	padding-right: 160px;
+	box-sizing: border-box;
+	background: rgba(255,255,255,1.00);
+	border-radius: 8px;
+}
+.StyleGuide_StyleGuide .Container .Color .Content_25 .ColourSwatch_4 .Colour_4 {
+	position: relative;
+	flex: none;
+	margin-bottom: NaNpx;
+	width: 299px;
+	height: 180px;
+	display: flex;
+	box-sizing: border-box;
+	justify-content: center;
+	align-items: center;
+	background: rgba(169,142,211,1.00);
+}
+.StyleGuide_StyleGuide .Container .Color .Content_25 .ColourSwatch_4 .Colour_4 .Aa_4 {
+	position: relative;
+	flex: none;
+	margin-right: NaNpx;
+	width: 28px;
+	height: 30px;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 20px;
+	font-weight: 600;
+	line-height: 30px;
+}
+.StyleGuide_StyleGuide .Container .Color .Content_25 .ColourSwatch_4 .Label_4 {
+	position: relative;
+	flex: none;
+	margin-bottom: NaNpx;
+	height: 96px;
+	align-self: stretch;
+	display: flex;
+	flex-direction: column;
+	padding-top: 24px;
+	padding-right: 24px;
+	padding-bottom: 24px;
+	padding-left: 24px;
+	box-sizing: border-box;
+}
+.StyleGuide_StyleGuide .Container .Color .Content_25 .ColourSwatch_4 .Label_4 .Heading_79 {
+	position: relative;
+	flex: none;
+	margin-bottom: NaNpx;
+	width: 52px;
+	height: 24px;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 600;
+	line-height: 24px;
+}
+.StyleGuide_StyleGuide .Container .Color .Content_25 .ColourSwatch_4 .Label_4 .Heading_80 {
+	position: relative;
+	flex: none;
+	margin-bottom: NaNpx;
+	width: 74px;
+	height: 24px;
+	color: rgba(22,22,22,0.60);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 400;
+	line-height: 24px;
+}
+.StyleGuide_StyleGuide .Container .Color .Content_25 .ColourSwatch_5 {
+	position: relative;
+	flex: none;
+	margin-right: 38px;
+	width: 299px;
+	height: 276px;
+	display: flex;
+	flex-direction: column;
+	padding-right: 160px;
+	box-sizing: border-box;
+	background: rgba(255,255,255,1.00);
+	border-radius: 8px;
+}
+.StyleGuide_StyleGuide .Container .Color .Content_25 .ColourSwatch_5 .Colour_5 {
+	position: relative;
+	flex: none;
+	margin-bottom: NaNpx;
+	width: 299px;
+	height: 180px;
+	display: flex;
+	box-sizing: border-box;
+	justify-content: center;
+	align-items: center;
+	background: rgba(229,89,52,1.00);
+}
+.StyleGuide_StyleGuide .Container .Color .Content_25 .ColourSwatch_5 .Colour_5 .Aa_5 {
+	position: relative;
+	flex: none;
+	margin-right: NaNpx;
+	width: 28px;
+	height: 30px;
+	color: rgba(249,248,244,1.00);
+	font-family: Poppins;
+	font-size: 20px;
+	font-weight: 600;
+	line-height: 30px;
+}
+.StyleGuide_StyleGuide .Container .Color .Content_25 .ColourSwatch_5 .Label_5 {
+	position: relative;
+	flex: none;
+	margin-bottom: NaNpx;
+	height: 96px;
+	align-self: stretch;
+	display: flex;
+	flex-direction: column;
+	padding-top: 24px;
+	padding-right: 24px;
+	padding-bottom: 24px;
+	padding-left: 24px;
+	box-sizing: border-box;
+}
+.StyleGuide_StyleGuide .Container .Color .Content_25 .ColourSwatch_5 .Label_5 .Heading_81 {
+	position: relative;
+	flex: none;
+	margin-bottom: NaNpx;
+	width: 31px;
+	height: 24px;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 600;
+	line-height: 24px;
+}
+.StyleGuide_StyleGuide .Container .Color .Content_25 .ColourSwatch_5 .Label_5 .Heading_82 {
+	position: relative;
+	flex: none;
+	margin-bottom: NaNpx;
+	width: 72px;
+	height: 24px;
+	color: rgba(22,22,22,0.60);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 400;
+	line-height: 24px;
+}
+.StyleGuide_StyleGuide .Container .Color .Content_25 .ColourSwatch_6 {
+	position: relative;
+	flex: none;
+	margin-right: 38px;
+	width: 299px;
+	height: 276px;
+	display: flex;
+	flex-direction: column;
+	padding-right: 160px;
+	box-sizing: border-box;
+	background: rgba(255,255,255,1.00);
+	border-radius: 8px;
+}
+.StyleGuide_StyleGuide .Container .Color .Content_25 .ColourSwatch_6 .Colour_6 {
+	position: relative;
+	flex: none;
+	margin-bottom: NaNpx;
+	width: 299px;
+	height: 180px;
+	display: flex;
+	box-sizing: border-box;
+	justify-content: center;
+	align-items: center;
+	background: rgba(237,203,80,1.00);
+}
+.StyleGuide_StyleGuide .Container .Color .Content_25 .ColourSwatch_6 .Colour_6 .Aa_6 {
+	position: relative;
+	flex: none;
+	margin-right: NaNpx;
+	width: 28px;
+	height: 30px;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 20px;
+	font-weight: 600;
+	line-height: 30px;
+}
+.StyleGuide_StyleGuide .Container .Color .Content_25 .ColourSwatch_6 .Label_6 {
+	position: relative;
+	flex: none;
+	margin-bottom: NaNpx;
+	height: 96px;
+	align-self: stretch;
+	display: flex;
+	flex-direction: column;
+	padding-top: 24px;
+	padding-right: 24px;
+	padding-bottom: 24px;
+	padding-left: 24px;
+	box-sizing: border-box;
+}
+.StyleGuide_StyleGuide .Container .Color .Content_25 .ColourSwatch_6 .Label_6 .Heading_83 {
+	position: relative;
+	flex: none;
+	margin-bottom: NaNpx;
+	width: 53px;
+	height: 24px;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 600;
+	line-height: 24px;
+}
+.StyleGuide_StyleGuide .Container .Color .Content_25 .ColourSwatch_6 .Label_6 .Heading_84 {
+	position: relative;
+	flex: none;
+	margin-bottom: NaNpx;
+	width: 76px;
+	height: 24px;
+	color: rgba(22,22,22,0.60);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 400;
+	line-height: 24px;
+}
+.StyleGuide_StyleGuide .Container .Elevation {
+	position: relative;
+	flex: none;
+	margin-bottom: 128px;
+	height: 304px;
+	align-self: stretch;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+}
+.StyleGuide_StyleGuide .Container .Elevation .Divider_9 {
+	position: relative;
+	flex: none;
+	margin-bottom: 48px;
+	height: 0px;
+	align-self: stretch;
+}
+.StyleGuide_StyleGuide .Container .Elevation .Heading_85 {
+	position: relative;
+	flex: none;
+	margin-bottom: 48px;
+	height: 48px;
+	align-self: stretch;
+	color: rgba(22,22,22,1.00);
+	font-family: Poppins;
+	font-size: 40px;
+	font-weight: 500;
+	line-height: 48px;
+}
+.StyleGuide_StyleGuide .Container .Elevation .Content_26 {
+	position: relative;
+	flex: none;
+	margin-bottom: 48px;
+	height: 160px;
+	align-self: stretch;
+	display: flex;
+	box-sizing: border-box;
+}
+.StyleGuide_StyleGuide .Container .Elevation .Content_26 .ColourSwatch_7 {
+	position: relative;
+	flex: none;
+	margin-right: 32px;
+	width: 160.14285278320312px;
+	height: 160px;
+	display: flex;
+	flex-direction: column;
+	padding-top: 24px;
+	padding-right: 24px;
+	padding-bottom: 24px;
+	padding-left: 24px;
+	box-sizing: border-box;
+	justify-content: flex-end;
+	background: rgba(255,255,255,1.00);
+	border-radius: 8px;
+}
+.StyleGuide_StyleGuide .Container .Elevation .Content_26 .ColourSwatch_7 .Heading_86 {
+	position: relative;
+	flex: none;
+	margin-bottom: NaNpx;
+	width: 63px;
+	height: 24px;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 600;
+	line-height: 24px;
+}
+.StyleGuide_StyleGuide .Container .Elevation .Content_26 .ColourSwatch_8 {
+	position: relative;
+	flex: none;
+	margin-right: 32px;
+	width: 160.14285278320312px;
+	height: 160px;
+	display: flex;
+	flex-direction: column;
+	padding-top: 24px;
+	padding-right: 24px;
+	padding-bottom: 24px;
+	padding-left: 24px;
+	box-sizing: border-box;
+	justify-content: flex-end;
+	background: rgba(255,255,255,1.00);
+	border-radius: 8px;
+}
+.StyleGuide_StyleGuide .Container .Elevation .Content_26 .ColourSwatch_8 .Heading_87 {
+	position: relative;
+	flex: none;
+	margin-bottom: NaNpx;
+	width: 54px;
+	height: 24px;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 600;
+	line-height: 24px;
+}
+.StyleGuide_StyleGuide .Container .Elevation .Content_26 .ColourSwatch_9 {
+	position: relative;
+	flex: none;
+	margin-right: 32px;
+	width: 160.14285278320312px;
+	height: 160px;
+	display: flex;
+	flex-direction: column;
+	padding-top: 24px;
+	padding-right: 24px;
+	padding-bottom: 24px;
+	padding-left: 24px;
+	box-sizing: border-box;
+	justify-content: flex-end;
+	background: rgba(255,255,255,1.00);
+	border-radius: 8px;
+}
+.StyleGuide_StyleGuide .Container .Elevation .Content_26 .ColourSwatch_9 .Heading_88 {
+	position: relative;
+	flex: none;
+	margin-bottom: NaNpx;
+	width: 46px;
+	height: 24px;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 600;
+	line-height: 24px;
+}
+.StyleGuide_StyleGuide .Container .Elevation .Content_26 .ColourSwatch_10 {
+	position: relative;
+	flex: none;
+	margin-right: 32px;
+	width: 160.14285278320312px;
+	height: 160px;
+	display: flex;
+	flex-direction: column;
+	padding-top: 24px;
+	padding-right: 24px;
+	padding-bottom: 24px;
+	padding-left: 24px;
+	box-sizing: border-box;
+	justify-content: flex-end;
+	background: rgba(255,255,255,1.00);
+	border-radius: 8px;
+}
+.StyleGuide_StyleGuide .Container .Elevation .Content_26 .ColourSwatch_10 .Heading_89 {
+	position: relative;
+	flex: none;
+	margin-bottom: NaNpx;
+	width: 70px;
+	height: 24px;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 600;
+	line-height: 24px;
+}
+.StyleGuide_StyleGuide .Container .Elevation .Content_26 .ColourSwatch_11 {
+	position: relative;
+	flex: none;
+	margin-right: 32px;
+	width: 160.14285278320312px;
+	height: 160px;
+	display: flex;
+	flex-direction: column;
+	padding-top: 24px;
+	padding-right: 24px;
+	padding-bottom: 24px;
+	padding-left: 24px;
+	box-sizing: border-box;
+	justify-content: flex-end;
+	background: rgba(255,255,255,1.00);
+	border-radius: 8px;
+}
+.StyleGuide_StyleGuide .Container .Elevation .Content_26 .ColourSwatch_11 .Heading_90 {
+	position: relative;
+	flex: none;
+	margin-bottom: NaNpx;
+	width: 43px;
+	height: 24px;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 600;
+	line-height: 24px;
+}
+.StyleGuide_StyleGuide .Container .Elevation .Content_26 .ColourSwatch_12 {
+	position: relative;
+	flex: none;
+	margin-right: 32px;
+	width: 160.14285278320312px;
+	height: 160px;
+	display: flex;
+	flex-direction: column;
+	padding-top: 24px;
+	padding-right: 24px;
+	padding-bottom: 24px;
+	padding-left: 24px;
+	box-sizing: border-box;
+	justify-content: flex-end;
+	background: rgba(255,255,255,1.00);
+	border-radius: 8px;
+}
+.StyleGuide_StyleGuide .Container .Elevation .Content_26 .ColourSwatch_12 .Heading_91 {
+	position: relative;
+	flex: none;
+	margin-bottom: NaNpx;
+	width: 52px;
+	height: 24px;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 600;
+	line-height: 24px;
+}
+.StyleGuide_StyleGuide .Container .Elevation .Content_26 .ColourSwatch_13 {
+	position: relative;
+	flex: none;
+	margin-right: 32px;
+	width: 160.14285278320312px;
+	height: 160px;
+	display: flex;
+	flex-direction: column;
+	padding-top: 24px;
+	padding-right: 24px;
+	padding-bottom: 24px;
+	padding-left: 24px;
+	box-sizing: border-box;
+	justify-content: flex-end;
+	background: rgba(255,255,255,1.00);
+	border-radius: 8px;
+}
+.StyleGuide_StyleGuide .Container .Elevation .Content_26 .ColourSwatch_13 .Heading_92 {
+	position: relative;
+	flex: none;
+	margin-bottom: NaNpx;
+	width: 60px;
+	height: 24px;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 600;
+	line-height: 24px;
+}
+.StyleGuide_StyleGuide .Container .UIElements {
+	position: relative;
+	flex: none;
+	margin-bottom: 128px;
+	height: 1770px;
+	align-self: stretch;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+}
+.StyleGuide_StyleGuide .Container .UIElements .Divider_10 {
+	position: relative;
+	flex: none;
+	margin-bottom: 48px;
+	height: 0px;
+	align-self: stretch;
+}
+.StyleGuide_StyleGuide .Container .UIElements .Heading_93 {
+	position: relative;
+	flex: none;
+	margin-bottom: 48px;
+	height: 48px;
+	align-self: stretch;
+	color: rgba(22,22,22,1.00);
+	font-family: Poppins;
+	font-size: 40px;
+	font-weight: 500;
+	line-height: 48px;
+}
+.StyleGuide_StyleGuide .Container .UIElements .Buttons {
+	position: relative;
+	flex: none;
+	margin-bottom: 48px;
+	height: 566px;
+	align-self: stretch;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+}
+.StyleGuide_StyleGuide .Container .UIElements .Buttons .Subheading {
+	position: relative;
+	flex: none;
+	margin-bottom: 24px;
+	width: 93px;
+	height: 36px;
+	color: rgba(22,22,22,1.00);
+	font-family: Poppins;
+	font-size: 24px;
+	font-weight: 500;
+	line-height: 36px;
+}
+.StyleGuide_StyleGuide .Container .UIElements .Buttons .BG {
+	position: relative;
+	flex: none;
+	margin-bottom: 24px;
+	width: 1313px;
+	height: 506px;
+}
+.StyleGuide_StyleGuide .Container .UIElements .Buttons .BG .Rectangle1 {
+	position: absolute;
+	right: 0px;
+	top: 0px;
+	width: 657px;
+	height: 506px;
+	background: rgba(0,0,0,1.00);
+}
+.StyleGuide_StyleGuide .Container .UIElements .Buttons .BG .Rectangle2 {
+	position: absolute;
+	right: 657px;
+	top: 0px;
+	width: 656px;
+	height: 506px;
+	background: rgba(255,255,255,1.00);
+}
+.StyleGuide_StyleGuide .Container .UIElements .Buttons .Button {
+	position: relative;
+	flex: none;
+	margin-bottom: 24px;
+	height: 506px;
+	align-self: stretch;
+	border-radius: 5px;
+	border: 1px solid rgba(151.00000619888306,71.00000336766243,255,1);
+	box-sizing: border-box;
+}
+.StyleGuide_StyleGuide .Container .UIElements .Buttons .Button .StylePrimarySmallFalseDarkmodeFalseIconpositionNoicon {
+	width: 101px;
+	height: 48px;
+	display: flex;
+	padding-top: 12px;
+	padding-right: 24px;
+	padding-bottom: 12px;
+	padding-left: 24px;
+	box-sizing: border-box;
+	justify-content: center;
+	align-items: center;
+	background: rgba(55,55,55,1.00);
+	border-radius: 100px;
+	border: 1px solid rgba(55.25000050663948,55.25000050663948,55.25000050663948,1);
+}
+.StyleGuide_StyleGuide .Container .UIElements .Buttons .Button .StylePrimarySmallFalseDarkmodeFalseIconpositionNoicon .Button_1 {
+	position: relative;
+	flex: none;
+	margin-right: 8px;
+	width: 53px;
+	height: 24px;
+	color: rgba(249,248,244,1.00);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 400;
+	line-height: 24px;
+}
+.StyleGuide_StyleGuide .Container .UIElements .Buttons .Button .StylePrimarySmallFalseDarkmodeFalseIconpositionLeading {
+	width: 137px;
+	height: 48px;
+	display: flex;
+	padding-top: 12px;
+	padding-right: 24px;
+	padding-bottom: 12px;
+	padding-left: 24px;
+	box-sizing: border-box;
+	justify-content: center;
+	align-items: center;
+	background: rgba(55,55,55,1.00);
+	border-radius: 100px;
+	border: 1px solid rgba(55.25000050663948,55.25000050663948,55.25000050663948,1);
+}
+.StyleGuide_StyleGuide .Container .UIElements .Buttons .Button .StylePrimarySmallFalseDarkmodeFalseIconpositionLeading .IconRelume {
+	position: relative;
+	flex: none;
+	margin-right: 12px;
+	width: 24px;
+	height: 24px;
+}
+.StyleGuide_StyleGuide .Container .UIElements .Buttons .Button .StylePrimarySmallFalseDarkmodeFalseIconpositionLeading .IconRelume .Vector {
+	position: absolute;
+	left: 3px;
+	top: 2px;
+	width: 74.99996821085611%;
+	height: 83.33366711934408%;
+}
+.StyleGuide_StyleGuide .Container .UIElements .Buttons .Button .StylePrimarySmallFalseDarkmodeFalseIconpositionLeading .Button_2 {
+	position: relative;
+	flex: none;
+	margin-right: 12px;
+	width: 53px;
+	height: 24px;
+	color: rgba(249,248,244,1.00);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 400;
+	line-height: 24px;
+}
+.StyleGuide_StyleGuide .Container .UIElements .Buttons .Button .StylePrimarySmallFalseDarkmodeFalseIconpositionTrailing {
+	width: 137px;
+	height: 48px;
+	display: flex;
+	padding-top: 12px;
+	padding-right: 24px;
+	padding-bottom: 12px;
+	padding-left: 24px;
+	box-sizing: border-box;
+	justify-content: center;
+	align-items: center;
+	background: rgba(55,55,55,1.00);
+	border-radius: 100px;
+	border: 1px solid rgba(55.25000050663948,55.25000050663948,55.25000050663948,1);
+}
+.StyleGuide_StyleGuide .Container .UIElements .Buttons .Button .StylePrimarySmallFalseDarkmodeFalseIconpositionTrailing .Button_3 {
+	position: relative;
+	flex: none;
+	margin-right: 12px;
+	width: 53px;
+	height: 24px;
+	color: rgba(249,248,244,1.00);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 400;
+	line-height: 24px;
+}
+.StyleGuide_StyleGuide .Container .UIElements .Buttons .Button .StylePrimarySmallFalseDarkmodeFalseIconpositionTrailing .IconRelume_1 {
+	position: relative;
+	flex: none;
+	margin-right: 12px;
+	width: 24px;
+	height: 24px;
+}
+.StyleGuide_StyleGuide .Container .UIElements .Buttons .Button .StylePrimarySmallFalseDarkmodeFalseIconpositionTrailing .IconRelume_1 .Vector_1 {
+	position: absolute;
+	left: 3px;
+	top: 2px;
+	width: 74.99996821085611%;
+	height: 83.33366711934408%;
+}
+.StyleGuide_StyleGuide .Container .UIElements .Buttons .Button .StylePrimarySmallTrueDarkmodeFalseIconpositionNoicon {
+	width: 93px;
+	height: 40px;
+	display: flex;
+	padding-top: 8px;
+	padding-right: 20px;
+	padding-bottom: 8px;
+	padding-left: 20px;
+	box-sizing: border-box;
+	justify-content: center;
+	align-items: center;
+	background: rgba(55,55,55,1.00);
+	border-radius: 100px;
+	border: 1px solid rgba(55.25000050663948,55.25000050663948,55.25000050663948,1);
+}
+.StyleGuide_StyleGuide .Container .UIElements .Buttons .Button .StylePrimarySmallTrueDarkmodeFalseIconpositionNoicon .Button_4 {
+	position: relative;
+	flex: none;
+	margin-right: 8px;
+	width: 53px;
+	height: 24px;
+	color: rgba(249,248,244,1.00);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 400;
+	line-height: 24px;
+}
+.StyleGuide_StyleGuide .Container .UIElements .Buttons .Button .StylePrimarySmallTrueDarkmodeFalseIconpositionLeading {
+	width: 129px;
+	height: 40px;
+	display: flex;
+	padding-top: 8px;
+	padding-right: 20px;
+	padding-bottom: 8px;
+	padding-left: 20px;
+	box-sizing: border-box;
+	justify-content: center;
+	align-items: center;
+	background: rgba(55,55,55,1.00);
+	border-radius: 100px;
+	border: 1px solid rgba(55.25000050663948,55.25000050663948,55.25000050663948,1);
+}
+.StyleGuide_StyleGuide .Container .UIElements .Buttons .Button .StylePrimarySmallTrueDarkmodeFalseIconpositionLeading .IconRelume_2 {
+	position: relative;
+	flex: none;
+	margin-right: 12px;
+	width: 24px;
+	height: 24px;
+}
+.StyleGuide_StyleGuide .Container .UIElements .Buttons .Button .StylePrimarySmallTrueDarkmodeFalseIconpositionLeading .IconRelume_2 .Vector_2 {
+	position: absolute;
+	left: 3px;
+	top: 2px;
+	width: 74.99996821085611%;
+	height: 83.33366711934408%;
+}
+.StyleGuide_StyleGuide .Container .UIElements .Buttons .Button .StylePrimarySmallTrueDarkmodeFalseIconpositionLeading .Button_5 {
+	position: relative;
+	flex: none;
+	margin-right: 12px;
+	width: 53px;
+	height: 24px;
+	color: rgba(249,248,244,1.00);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 400;
+	line-height: 24px;
+}
+.StyleGuide_StyleGuide .Container .UIElements .Buttons .Button .StylePrimarySmallTrueDarkmodeFalseIconpositionTrailing {
+	width: 129px;
+	height: 40px;
+	display: flex;
+	padding-top: 8px;
+	padding-right: 20px;
+	padding-bottom: 8px;
+	padding-left: 20px;
+	box-sizing: border-box;
+	justify-content: center;
+	align-items: center;
+	background: rgba(55,55,55,1.00);
+	border-radius: 100px;
+	border: 1px solid rgba(55.25000050663948,55.25000050663948,55.25000050663948,1);
+}
+.StyleGuide_StyleGuide .Container .UIElements .Buttons .Button .StylePrimarySmallTrueDarkmodeFalseIconpositionTrailing .Button_6 {
+	position: relative;
+	flex: none;
+	margin-right: 12px;
+	width: 53px;
+	height: 24px;
+	color: rgba(249,248,244,1.00);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 400;
+	line-height: 24px;
+}
+.StyleGuide_StyleGuide .Container .UIElements .Buttons .Button .StylePrimarySmallTrueDarkmodeFalseIconpositionTrailing .IconRelume_3 {
+	position: relative;
+	flex: none;
+	margin-right: 12px;
+	width: 24px;
+	height: 24px;
+}
+.StyleGuide_StyleGuide .Container .UIElements .Buttons .Button .StylePrimarySmallTrueDarkmodeFalseIconpositionTrailing .IconRelume_3 .Vector_3 {
+	position: absolute;
+	left: 3px;
+	top: 2px;
+	width: 74.99996821085611%;
+	height: 83.33366711934408%;
+}
+.StyleGuide_StyleGuide .Container .UIElements .Buttons .Button .StylePrimarySmallFalseDarkmodeTrueIconpositionNoicon {
+	width: 101px;
+	height: 48px;
+	display: flex;
+	padding-top: 12px;
+	padding-right: 24px;
+	padding-bottom: 12px;
+	padding-left: 24px;
+	box-sizing: border-box;
+	justify-content: center;
+	align-items: center;
+	background: rgba(249,248,244,1.00);
+	border-radius: 100px;
+	border: 1px solid rgba(249.00000035762787,248.0000004172325,244.0000006556511,1);
+}
+.StyleGuide_StyleGuide .Container .UIElements .Buttons .Button .StylePrimarySmallFalseDarkmodeTrueIconpositionNoicon .Button_7 {
+	position: relative;
+	flex: none;
+	margin-right: 8px;
+	width: 53px;
+	height: 24px;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 400;
+	line-height: 24px;
+}
+.StyleGuide_StyleGuide .Container .UIElements .Buttons .Button .StylePrimarySmallFalseDarkmodeTrueIconpositionLeading {
+	width: 137px;
+	height: 48px;
+	display: flex;
+	padding-top: 12px;
+	padding-right: 24px;
+	padding-bottom: 12px;
+	padding-left: 24px;
+	box-sizing: border-box;
+	justify-content: center;
+	align-items: center;
+	background: rgba(249,248,244,1.00);
+	border-radius: 100px;
+	border: 1px solid rgba(249.00000035762787,248.0000004172325,244.0000006556511,1);
+}
+.StyleGuide_StyleGuide .Container .UIElements .Buttons .Button .StylePrimarySmallFalseDarkmodeTrueIconpositionLeading .IconRelume_4 {
+	position: relative;
+	flex: none;
+	margin-right: 12px;
+	width: 24px;
+	height: 24px;
+}
+.StyleGuide_StyleGuide .Container .UIElements .Buttons .Button .StylePrimarySmallFalseDarkmodeTrueIconpositionLeading .IconRelume_4 .Vector_4 {
+	position: absolute;
+	left: 3px;
+	top: 2px;
+	width: 74.99996821085611%;
+	height: 83.33366711934408%;
+}
+.StyleGuide_StyleGuide .Container .UIElements .Buttons .Button .StylePrimarySmallFalseDarkmodeTrueIconpositionLeading .Button_8 {
+	position: relative;
+	flex: none;
+	margin-right: 12px;
+	width: 53px;
+	height: 24px;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 400;
+	line-height: 24px;
+}
+.StyleGuide_StyleGuide .Container .UIElements .Buttons .Button .StylePrimarySmallFalseDarkmodeTrueIconpositionTrailing {
+	width: 137px;
+	height: 48px;
+	display: flex;
+	padding-top: 12px;
+	padding-right: 24px;
+	padding-bottom: 12px;
+	padding-left: 24px;
+	box-sizing: border-box;
+	justify-content: center;
+	align-items: center;
+	background: rgba(249,248,244,1.00);
+	border-radius: 100px;
+	border: 1px solid rgba(249.00000035762787,248.0000004172325,244.0000006556511,1);
+}
+.StyleGuide_StyleGuide .Container .UIElements .Buttons .Button .StylePrimarySmallFalseDarkmodeTrueIconpositionTrailing .Button_9 {
+	position: relative;
+	flex: none;
+	margin-right: 12px;
+	width: 53px;
+	height: 24px;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 400;
+	line-height: 24px;
+}
+.StyleGuide_StyleGuide .Container .UIElements .Buttons .Button .StylePrimarySmallFalseDarkmodeTrueIconpositionTrailing .IconRelume_5 {
+	position: relative;
+	flex: none;
+	margin-right: 12px;
+	width: 24px;
+	height: 24px;
+}
+.StyleGuide_StyleGuide .Container .UIElements .Buttons .Button .StylePrimarySmallFalseDarkmodeTrueIconpositionTrailing .IconRelume_5 .Vector_5 {
+	position: absolute;
+	left: 3px;
+	top: 2px;
+	width: 74.99996821085611%;
+	height: 83.33366711934408%;
+}
+.StyleGuide_StyleGuide .Container .UIElements .Buttons .Button .StylePrimarySmallTrueDarkmodeTrueIconpositionNoicon {
+	width: 93px;
+	height: 40px;
+	display: flex;
+	padding-top: 8px;
+	padding-right: 20px;
+	padding-bottom: 8px;
+	padding-left: 20px;
+	box-sizing: border-box;
+	justify-content: center;
+	align-items: center;
+	background: rgba(249,248,244,1.00);
+	border-radius: 100px;
+	border: 1px solid rgba(249.00000035762787,248.0000004172325,244.0000006556511,1);
+}
+.StyleGuide_StyleGuide .Container .UIElements .Buttons .Button .StylePrimarySmallTrueDarkmodeTrueIconpositionNoicon .Button_10 {
+	position: relative;
+	flex: none;
+	margin-right: 8px;
+	width: 53px;
+	height: 24px;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 400;
+	line-height: 24px;
+}
+.StyleGuide_StyleGuide .Container .UIElements .Buttons .Button .StylePrimarySmallTrueDarkmodeTrueIconpositionLeading {
+	width: 129px;
+	height: 40px;
+	display: flex;
+	padding-top: 8px;
+	padding-right: 20px;
+	padding-bottom: 8px;
+	padding-left: 20px;
+	box-sizing: border-box;
+	justify-content: center;
+	align-items: center;
+	background: rgba(249,248,244,1.00);
+	border-radius: 100px;
+	border: 1px solid rgba(249.00000035762787,248.0000004172325,244.0000006556511,1);
+}
+.StyleGuide_StyleGuide .Container .UIElements .Buttons .Button .StylePrimarySmallTrueDarkmodeTrueIconpositionLeading .IconRelume_6 {
+	position: relative;
+	flex: none;
+	margin-right: 12px;
+	width: 24px;
+	height: 24px;
+}
+.StyleGuide_StyleGuide .Container .UIElements .Buttons .Button .StylePrimarySmallTrueDarkmodeTrueIconpositionLeading .IconRelume_6 .Vector_6 {
+	position: absolute;
+	left: 3px;
+	top: 2px;
+	width: 74.99996821085611%;
+	height: 83.33366711934408%;
+}
+.StyleGuide_StyleGuide .Container .UIElements .Buttons .Button .StylePrimarySmallTrueDarkmodeTrueIconpositionLeading .Button_11 {
+	position: relative;
+	flex: none;
+	margin-right: 12px;
+	width: 53px;
+	height: 24px;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 400;
+	line-height: 24px;
+}
+.StyleGuide_StyleGuide .Container .UIElements .Buttons .Button .StylePrimarySmallTrueDarkmodeTrueIconpositionTrailing {
+	width: 129px;
+	height: 40px;
+	display: flex;
+	padding-top: 8px;
+	padding-right: 20px;
+	padding-bottom: 8px;
+	padding-left: 20px;
+	box-sizing: border-box;
+	justify-content: center;
+	align-items: center;
+	background: rgba(249,248,244,1.00);
+	border-radius: 100px;
+	border: 1px solid rgba(249.00000035762787,248.0000004172325,244.0000006556511,1);
+}
+.StyleGuide_StyleGuide .Container .UIElements .Buttons .Button .StylePrimarySmallTrueDarkmodeTrueIconpositionTrailing .Button_12 {
+	position: relative;
+	flex: none;
+	margin-right: 12px;
+	width: 53px;
+	height: 24px;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 400;
+	line-height: 24px;
+}
+.StyleGuide_StyleGuide .Container .UIElements .Buttons .Button .StylePrimarySmallTrueDarkmodeTrueIconpositionTrailing .IconRelume_7 {
+	position: relative;
+	flex: none;
+	margin-right: 12px;
+	width: 24px;
+	height: 24px;
+}
+.StyleGuide_StyleGuide .Container .UIElements .Buttons .Button .StylePrimarySmallTrueDarkmodeTrueIconpositionTrailing .IconRelume_7 .Vector_7 {
+	position: absolute;
+	left: 3px;
+	top: 2px;
+	width: 74.99996821085611%;
+	height: 83.33366711934408%;
+}
+.StyleGuide_StyleGuide .Container .UIElements .Buttons .Button .StyleSecondarySmallFalseDarkmodeFalseIconpositionNoicon {
+	width: 101px;
+	height: 48px;
+	display: flex;
+	padding-top: 12px;
+	padding-right: 24px;
+	padding-bottom: 12px;
+	padding-left: 24px;
+	box-sizing: border-box;
+	justify-content: center;
+	align-items: center;
+	border-radius: 100px;
+	border: 1px solid rgba(55.25000050663948,55.25000050663948,55.25000050663948,1);
+}
+.StyleGuide_StyleGuide .Container .UIElements .Buttons .Button .StyleSecondarySmallFalseDarkmodeFalseIconpositionNoicon .Button_13 {
+	position: relative;
+	flex: none;
+	margin-right: 8px;
+	width: 53px;
+	height: 24px;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 400;
+	line-height: 24px;
+}
+.StyleGuide_StyleGuide .Container .UIElements .Buttons .Button .StyleSecondarySmallFalseDarkmodeFalseIconpositionLeading {
+	width: 137px;
+	height: 48px;
+	display: flex;
+	padding-top: 12px;
+	padding-right: 24px;
+	padding-bottom: 12px;
+	padding-left: 24px;
+	box-sizing: border-box;
+	justify-content: center;
+	align-items: center;
+	border-radius: 100px;
+	border: 1px solid rgba(55.25000050663948,55.25000050663948,55.25000050663948,1);
+}
+.StyleGuide_StyleGuide .Container .UIElements .Buttons .Button .StyleSecondarySmallFalseDarkmodeFalseIconpositionLeading .IconRelume_8 {
+	position: relative;
+	flex: none;
+	margin-right: 12px;
+	width: 24px;
+	height: 24px;
+}
+.StyleGuide_StyleGuide .Container .UIElements .Buttons .Button .StyleSecondarySmallFalseDarkmodeFalseIconpositionLeading .IconRelume_8 .Vector_8 {
+	position: absolute;
+	left: 3px;
+	top: 2px;
+	width: 74.99996821085611%;
+	height: 83.33366711934408%;
+}
+.StyleGuide_StyleGuide .Container .UIElements .Buttons .Button .StyleSecondarySmallFalseDarkmodeFalseIconpositionLeading .Button_14 {
+	position: relative;
+	flex: none;
+	margin-right: 12px;
+	width: 53px;
+	height: 24px;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 400;
+	line-height: 24px;
+}
+.StyleGuide_StyleGuide .Container .UIElements .Buttons .Button .StyleSecondarySmallFalseDarkmodeFalseIconpositionTrailing {
+	width: 137px;
+	height: 48px;
+	display: flex;
+	padding-top: 12px;
+	padding-right: 24px;
+	padding-bottom: 12px;
+	padding-left: 24px;
+	box-sizing: border-box;
+	justify-content: center;
+	align-items: center;
+	border-radius: 100px;
+	border: 1px solid rgba(55.25000050663948,55.25000050663948,55.25000050663948,1);
+}
+.StyleGuide_StyleGuide .Container .UIElements .Buttons .Button .StyleSecondarySmallFalseDarkmodeFalseIconpositionTrailing .Button_15 {
+	position: relative;
+	flex: none;
+	margin-right: 12px;
+	width: 53px;
+	height: 24px;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 400;
+	line-height: 24px;
+}
+.StyleGuide_StyleGuide .Container .UIElements .Buttons .Button .StyleSecondarySmallFalseDarkmodeFalseIconpositionTrailing .IconRelume_9 {
+	position: relative;
+	flex: none;
+	margin-right: 12px;
+	width: 24px;
+	height: 24px;
+}
+.StyleGuide_StyleGuide .Container .UIElements .Buttons .Button .StyleSecondarySmallFalseDarkmodeFalseIconpositionTrailing .IconRelume_9 .Vector_9 {
+	position: absolute;
+	left: 3px;
+	top: 2px;
+	width: 74.99996821085611%;
+	height: 83.33366711934408%;
+}
+.StyleGuide_StyleGuide .Container .UIElements .Buttons .Button .StyleSecondarySmallTrueDarkmodeFalseIconpositionNoicon {
+	width: 93px;
+	height: 40px;
+	display: flex;
+	padding-top: 8px;
+	padding-right: 20px;
+	padding-bottom: 8px;
+	padding-left: 20px;
+	box-sizing: border-box;
+	justify-content: center;
+	align-items: center;
+	border-radius: 100px;
+	border: 1px solid rgba(55.25000050663948,55.25000050663948,55.25000050663948,1);
+}
+.StyleGuide_StyleGuide .Container .UIElements .Buttons .Button .StyleSecondarySmallTrueDarkmodeFalseIconpositionNoicon .Button_16 {
+	position: relative;
+	flex: none;
+	margin-right: 8px;
+	width: 53px;
+	height: 24px;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 400;
+	line-height: 24px;
+}
+.StyleGuide_StyleGuide .Container .UIElements .Buttons .Button .StyleSecondarySmallTrueDarkmodeFalseIconpositionLeading {
+	width: 129px;
+	height: 40px;
+	display: flex;
+	padding-top: 8px;
+	padding-right: 20px;
+	padding-bottom: 8px;
+	padding-left: 20px;
+	box-sizing: border-box;
+	justify-content: center;
+	align-items: center;
+	border-radius: 100px;
+	border: 1px solid rgba(55.25000050663948,55.25000050663948,55.25000050663948,1);
+}
+.StyleGuide_StyleGuide .Container .UIElements .Buttons .Button .StyleSecondarySmallTrueDarkmodeFalseIconpositionLeading .IconRelume_10 {
+	position: relative;
+	flex: none;
+	margin-right: 12px;
+	width: 24px;
+	height: 24px;
+}
+.StyleGuide_StyleGuide .Container .UIElements .Buttons .Button .StyleSecondarySmallTrueDarkmodeFalseIconpositionLeading .IconRelume_10 .Vector_10 {
+	position: absolute;
+	left: 3px;
+	top: 2px;
+	width: 74.99996821085611%;
+	height: 83.33366711934408%;
+}
+.StyleGuide_StyleGuide .Container .UIElements .Buttons .Button .StyleSecondarySmallTrueDarkmodeFalseIconpositionLeading .Button_17 {
+	position: relative;
+	flex: none;
+	margin-right: 12px;
+	width: 53px;
+	height: 24px;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 400;
+	line-height: 24px;
+}
+.StyleGuide_StyleGuide .Container .UIElements .Buttons .Button .StyleSecondarySmallTrueDarkmodeFalseIconpositionTrailing {
+	width: 129px;
+	height: 40px;
+	display: flex;
+	padding-top: 8px;
+	padding-right: 20px;
+	padding-bottom: 8px;
+	padding-left: 20px;
+	box-sizing: border-box;
+	justify-content: center;
+	align-items: center;
+	border-radius: 100px;
+	border: 1px solid rgba(55.25000050663948,55.25000050663948,55.25000050663948,1);
+}
+.StyleGuide_StyleGuide .Container .UIElements .Buttons .Button .StyleSecondarySmallTrueDarkmodeFalseIconpositionTrailing .Button_18 {
+	position: relative;
+	flex: none;
+	margin-right: 12px;
+	width: 53px;
+	height: 24px;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 400;
+	line-height: 24px;
+}
+.StyleGuide_StyleGuide .Container .UIElements .Buttons .Button .StyleSecondarySmallTrueDarkmodeFalseIconpositionTrailing .IconRelume_11 {
+	position: relative;
+	flex: none;
+	margin-right: 12px;
+	width: 24px;
+	height: 24px;
+}
+.StyleGuide_StyleGuide .Container .UIElements .Buttons .Button .StyleSecondarySmallTrueDarkmodeFalseIconpositionTrailing .IconRelume_11 .Vector_11 {
+	position: absolute;
+	left: 3px;
+	top: 2px;
+	width: 74.99996821085611%;
+	height: 83.33366711934408%;
+}
+.StyleGuide_StyleGuide .Container .UIElements .Buttons .Button .StyleSecondarySmallFalseDarkmodeTrueIconpositionNoicon {
+	width: 101px;
+	height: 48px;
+	display: flex;
+	padding-top: 12px;
+	padding-right: 24px;
+	padding-bottom: 12px;
+	padding-left: 24px;
+	box-sizing: border-box;
+	justify-content: center;
+	align-items: center;
+	border-radius: 100px;
+	border: 1px solid rgba(249.00000035762787,248.0000004172325,244.0000006556511,1);
+}
+.StyleGuide_StyleGuide .Container .UIElements .Buttons .Button .StyleSecondarySmallFalseDarkmodeTrueIconpositionNoicon .Button_19 {
+	position: relative;
+	flex: none;
+	margin-right: 8px;
+	width: 53px;
+	height: 24px;
+	color: rgba(249,248,244,1.00);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 400;
+	line-height: 24px;
+}
+.StyleGuide_StyleGuide .Container .UIElements .Buttons .Button .StyleSecondarySmallFalseDarkmodeTrueIconpositionLeading {
+	width: 137px;
+	height: 48px;
+	display: flex;
+	padding-top: 12px;
+	padding-right: 24px;
+	padding-bottom: 12px;
+	padding-left: 24px;
+	box-sizing: border-box;
+	justify-content: center;
+	align-items: center;
+	border-radius: 100px;
+	border: 1px solid rgba(249.00000035762787,248.0000004172325,244.0000006556511,1);
+}
+.StyleGuide_StyleGuide .Container .UIElements .Buttons .Button .StyleSecondarySmallFalseDarkmodeTrueIconpositionLeading .IconRelume_12 {
+	position: relative;
+	flex: none;
+	margin-right: 12px;
+	width: 24px;
+	height: 24px;
+}
+.StyleGuide_StyleGuide .Container .UIElements .Buttons .Button .StyleSecondarySmallFalseDarkmodeTrueIconpositionLeading .IconRelume_12 .Vector_12 {
+	position: absolute;
+	left: 3px;
+	top: 2px;
+	width: 74.99996821085611%;
+	height: 83.33366711934408%;
+}
+.StyleGuide_StyleGuide .Container .UIElements .Buttons .Button .StyleSecondarySmallFalseDarkmodeTrueIconpositionLeading .Button_20 {
+	position: relative;
+	flex: none;
+	margin-right: 12px;
+	width: 53px;
+	height: 24px;
+	color: rgba(249,248,244,1.00);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 400;
+	line-height: 24px;
+}
+.StyleGuide_StyleGuide .Container .UIElements .Buttons .Button .StyleSecondarySmallFalseDarkmodeTrueIconpositionTrailing {
+	width: 137px;
+	height: 48px;
+	display: flex;
+	padding-top: 12px;
+	padding-right: 24px;
+	padding-bottom: 12px;
+	padding-left: 24px;
+	box-sizing: border-box;
+	justify-content: center;
+	align-items: center;
+	border-radius: 100px;
+	border: 1px solid rgba(249.00000035762787,248.0000004172325,244.0000006556511,1);
+}
+.StyleGuide_StyleGuide .Container .UIElements .Buttons .Button .StyleSecondarySmallFalseDarkmodeTrueIconpositionTrailing .Button_21 {
+	position: relative;
+	flex: none;
+	margin-right: 12px;
+	width: 53px;
+	height: 24px;
+	color: rgba(249,248,244,1.00);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 400;
+	line-height: 24px;
+}
+.StyleGuide_StyleGuide .Container .UIElements .Buttons .Button .StyleSecondarySmallFalseDarkmodeTrueIconpositionTrailing .IconRelume_13 {
+	position: relative;
+	flex: none;
+	margin-right: 12px;
+	width: 24px;
+	height: 24px;
+}
+.StyleGuide_StyleGuide .Container .UIElements .Buttons .Button .StyleSecondarySmallFalseDarkmodeTrueIconpositionTrailing .IconRelume_13 .Vector_13 {
+	position: absolute;
+	left: 3px;
+	top: 2px;
+	width: 74.99996821085611%;
+	height: 83.33366711934408%;
+}
+.StyleGuide_StyleGuide .Container .UIElements .Buttons .Button .StyleSecondarySmallTrueDarkmodeTrueIconpositionNoicon {
+	width: 93px;
+	height: 40px;
+	display: flex;
+	padding-top: 8px;
+	padding-right: 20px;
+	padding-bottom: 8px;
+	padding-left: 20px;
+	box-sizing: border-box;
+	justify-content: center;
+	align-items: center;
+	border-radius: 100px;
+	border: 1px solid rgba(249.00000035762787,248.0000004172325,244.0000006556511,1);
+}
+.StyleGuide_StyleGuide .Container .UIElements .Buttons .Button .StyleSecondarySmallTrueDarkmodeTrueIconpositionNoicon .Button_22 {
+	position: relative;
+	flex: none;
+	margin-right: 8px;
+	width: 53px;
+	height: 24px;
+	color: rgba(249,248,244,1.00);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 400;
+	line-height: 24px;
+}
+.StyleGuide_StyleGuide .Container .UIElements .Buttons .Button .StyleSecondarySmallTrueDarkmodeTrueIconpositionLeading {
+	width: 129px;
+	height: 40px;
+	display: flex;
+	padding-top: 8px;
+	padding-right: 20px;
+	padding-bottom: 8px;
+	padding-left: 20px;
+	box-sizing: border-box;
+	justify-content: center;
+	align-items: center;
+	border-radius: 100px;
+	border: 1px solid rgba(249.00000035762787,248.0000004172325,244.0000006556511,1);
+}
+.StyleGuide_StyleGuide .Container .UIElements .Buttons .Button .StyleSecondarySmallTrueDarkmodeTrueIconpositionLeading .IconRelume_14 {
+	position: relative;
+	flex: none;
+	margin-right: 12px;
+	width: 24px;
+	height: 24px;
+}
+.StyleGuide_StyleGuide .Container .UIElements .Buttons .Button .StyleSecondarySmallTrueDarkmodeTrueIconpositionLeading .IconRelume_14 .Vector_14 {
+	position: absolute;
+	left: 3px;
+	top: 2px;
+	width: 74.99996821085611%;
+	height: 83.33366711934408%;
+}
+.StyleGuide_StyleGuide .Container .UIElements .Buttons .Button .StyleSecondarySmallTrueDarkmodeTrueIconpositionLeading .Button_23 {
+	position: relative;
+	flex: none;
+	margin-right: 12px;
+	width: 53px;
+	height: 24px;
+	color: rgba(249,248,244,1.00);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 400;
+	line-height: 24px;
+}
+.StyleGuide_StyleGuide .Container .UIElements .Buttons .Button .StyleSecondarySmallTrueDarkmodeTrueIconpositionTrailing {
+	width: 129px;
+	height: 40px;
+	display: flex;
+	padding-top: 8px;
+	padding-right: 20px;
+	padding-bottom: 8px;
+	padding-left: 20px;
+	box-sizing: border-box;
+	justify-content: center;
+	align-items: center;
+	border-radius: 100px;
+	border: 1px solid rgba(249.00000035762787,248.0000004172325,244.0000006556511,1);
+}
+.StyleGuide_StyleGuide .Container .UIElements .Buttons .Button .StyleSecondarySmallTrueDarkmodeTrueIconpositionTrailing .Button_24 {
+	position: relative;
+	flex: none;
+	margin-right: 12px;
+	width: 53px;
+	height: 24px;
+	color: rgba(249,248,244,1.00);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 400;
+	line-height: 24px;
+}
+.StyleGuide_StyleGuide .Container .UIElements .Buttons .Button .StyleSecondarySmallTrueDarkmodeTrueIconpositionTrailing .IconRelume_15 {
+	position: relative;
+	flex: none;
+	margin-right: 12px;
+	width: 24px;
+	height: 24px;
+}
+.StyleGuide_StyleGuide .Container .UIElements .Buttons .Button .StyleSecondarySmallTrueDarkmodeTrueIconpositionTrailing .IconRelume_15 .Vector_15 {
+	position: absolute;
+	left: 3px;
+	top: 2px;
+	width: 74.99996821085611%;
+	height: 83.33366711934408%;
+}
+.StyleGuide_StyleGuide .Container .UIElements .Buttons .Button .StyleLinkSmallFalseDarkmodeFalseIconpositionNoicon {
+	width: 53px;
+	height: 24px;
+	display: flex;
+	box-sizing: border-box;
+	justify-content: center;
+	align-items: center;
+}
+.StyleGuide_StyleGuide .Container .UIElements .Buttons .Button .StyleLinkSmallFalseDarkmodeFalseIconpositionNoicon .Button_25 {
+	position: relative;
+	flex: none;
+	margin-right: 8px;
+	width: 53px;
+	height: 24px;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 400;
+	line-height: 24px;
+}
+.StyleGuide_StyleGuide .Container .UIElements .Buttons .Button .StyleLinkSmallFalseDarkmodeFalseIconpositionLeading {
+	width: 85px;
+	height: 24px;
+	display: flex;
+	box-sizing: border-box;
+	justify-content: center;
+	align-items: center;
+}
+.StyleGuide_StyleGuide .Container .UIElements .Buttons .Button .StyleLinkSmallFalseDarkmodeFalseIconpositionLeading .IconRelume_16 {
+	position: relative;
+	flex: none;
+	margin-right: 8px;
+	width: 24px;
+	height: 24px;
+}
+.StyleGuide_StyleGuide .Container .UIElements .Buttons .Button .StyleLinkSmallFalseDarkmodeFalseIconpositionLeading .IconRelume_16 .Vector_16 {
+	position: absolute;
+	left: 3px;
+	top: 2px;
+	width: 74.99996821085611%;
+	height: 83.33366711934408%;
+}
+.StyleGuide_StyleGuide .Container .UIElements .Buttons .Button .StyleLinkSmallFalseDarkmodeFalseIconpositionLeading .Button_26 {
+	position: relative;
+	flex: none;
+	margin-right: 8px;
+	width: 53px;
+	height: 24px;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 400;
+	line-height: 24px;
+}
+.StyleGuide_StyleGuide .Container .UIElements .Buttons .Button .StyleLinkSmallFalseDarkmodeFalseIconpositionTrailing {
+	width: 85px;
+	height: 24px;
+	display: flex;
+	box-sizing: border-box;
+	justify-content: center;
+	align-items: center;
+}
+.StyleGuide_StyleGuide .Container .UIElements .Buttons .Button .StyleLinkSmallFalseDarkmodeFalseIconpositionTrailing .Button_27 {
+	position: relative;
+	flex: none;
+	margin-right: 8px;
+	width: 53px;
+	height: 24px;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 400;
+	line-height: 24px;
+}
+.StyleGuide_StyleGuide .Container .UIElements .Buttons .Button .StyleLinkSmallFalseDarkmodeFalseIconpositionTrailing .IconRelume_17 {
+	position: relative;
+	flex: none;
+	margin-right: 8px;
+	width: 24px;
+	height: 24px;
+}
+.StyleGuide_StyleGuide .Container .UIElements .Buttons .Button .StyleLinkSmallFalseDarkmodeFalseIconpositionTrailing .IconRelume_17 .Vector_17 {
+	position: absolute;
+	left: 3px;
+	top: 2px;
+	width: 74.99996821085611%;
+	height: 83.33366711934408%;
+}
+.StyleGuide_StyleGuide .Container .UIElements .Buttons .Button .StyleLinkSmallFalseDarkmodeTrueIconpositionNoicon {
+	width: 53px;
+	height: 24px;
+	display: flex;
+	box-sizing: border-box;
+	justify-content: center;
+	align-items: center;
+}
+.StyleGuide_StyleGuide .Container .UIElements .Buttons .Button .StyleLinkSmallFalseDarkmodeTrueIconpositionNoicon .Button_28 {
+	position: relative;
+	flex: none;
+	margin-right: 8px;
+	width: 53px;
+	height: 24px;
+	color: rgba(249,248,244,1.00);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 400;
+	line-height: 24px;
+}
+.StyleGuide_StyleGuide .Container .UIElements .Buttons .Button .StyleLinkSmallFalseDarkmodeTrueIconpositionLeading {
+	width: 85px;
+	height: 24px;
+	display: flex;
+	box-sizing: border-box;
+	justify-content: center;
+	align-items: center;
+}
+.StyleGuide_StyleGuide .Container .UIElements .Buttons .Button .StyleLinkSmallFalseDarkmodeTrueIconpositionLeading .IconRelume_18 {
+	position: relative;
+	flex: none;
+	margin-right: 8px;
+	width: 24px;
+	height: 24px;
+}
+.StyleGuide_StyleGuide .Container .UIElements .Buttons .Button .StyleLinkSmallFalseDarkmodeTrueIconpositionLeading .IconRelume_18 .Vector_18 {
+	position: absolute;
+	left: 3px;
+	top: 2px;
+	width: 74.99996821085611%;
+	height: 83.33366711934408%;
+}
+.StyleGuide_StyleGuide .Container .UIElements .Buttons .Button .StyleLinkSmallFalseDarkmodeTrueIconpositionLeading .Button_29 {
+	position: relative;
+	flex: none;
+	margin-right: 8px;
+	width: 53px;
+	height: 24px;
+	color: rgba(249,248,244,1.00);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 400;
+	line-height: 24px;
+}
+.StyleGuide_StyleGuide .Container .UIElements .Buttons .Button .StyleLinkSmallFalseDarkmodeTrueIconpositionTrailing {
+	width: 85px;
+	height: 24px;
+	display: flex;
+	box-sizing: border-box;
+	justify-content: center;
+	align-items: center;
+}
+.StyleGuide_StyleGuide .Container .UIElements .Buttons .Button .StyleLinkSmallFalseDarkmodeTrueIconpositionTrailing .Button_30 {
+	position: relative;
+	flex: none;
+	margin-right: 8px;
+	width: 53px;
+	height: 24px;
+	color: rgba(249,248,244,1.00);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 400;
+	line-height: 24px;
+}
+.StyleGuide_StyleGuide .Container .UIElements .Buttons .Button .StyleLinkSmallFalseDarkmodeTrueIconpositionTrailing .IconRelume_19 {
+	position: relative;
+	flex: none;
+	margin-right: 8px;
+	width: 24px;
+	height: 24px;
+}
+.StyleGuide_StyleGuide .Container .UIElements .Buttons .Button .StyleLinkSmallFalseDarkmodeTrueIconpositionTrailing .IconRelume_19 .Vector_19 {
+	position: absolute;
+	left: 3px;
+	top: 2px;
+	width: 74.99996821085611%;
+	height: 83.33366711934408%;
+}
+.StyleGuide_StyleGuide .Container .UIElements .TextInput {
+	position: relative;
+	flex: none;
+	margin-bottom: 48px;
+	height: 108px;
+	align-self: stretch;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+}
+.StyleGuide_StyleGuide .Container .UIElements .TextInput .Subheading_1 {
+	position: relative;
+	flex: none;
+	margin-bottom: 24px;
+	width: 119px;
+	height: 36px;
+	color: rgba(22,22,22,1.00);
+	font-family: Poppins;
+	font-size: 24px;
+	font-weight: 500;
+	line-height: 36px;
+}
+.StyleGuide_StyleGuide .Container .UIElements .TextInput .TextInput_1 {
+	width: 365px;
+	height: 48px;
+	display: flex;
+	padding-top: 12px;
+	padding-right: 12px;
+	padding-bottom: 12px;
+	padding-left: 12px;
+	box-sizing: border-box;
+	align-items: center;
+	background: rgba(249,248,244,1.00);
+	border: 1px solid rgba(55.25000050663948,55.25000050663948,55.25000050663948,1);
+}
+.StyleGuide_StyleGuide .Container .UIElements .TextInput .TextInput_1 .Placeholder {
+	position: relative;
+	flex: none;
+	margin-right: 8px;
+	width: 341px;
+	height: 24px;
+	color: rgba(80,80,80,1.00);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 400;
+	line-height: 24px;
+}
+.StyleGuide_StyleGuide .Container .UIElements .Icons {
+	position: relative;
+	flex: none;
+	margin-bottom: 48px;
+	height: 240px;
+	align-self: stretch;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+}
+.StyleGuide_StyleGuide .Container .UIElements .Icons .Subheading_2 {
+	position: relative;
+	flex: none;
+	margin-bottom: 24px;
+	width: 113px;
+	height: 36px;
+	color: rgba(22,22,22,1.00);
+	font-family: Poppins;
+	font-size: 24px;
+	font-weight: 500;
+	line-height: 36px;
+}
+.StyleGuide_StyleGuide .Container .UIElements .Icons .TextArea {
+	width: 600px;
+	height: 180px;
+	display: flex;
+	padding-top: 12px;
+	padding-right: 12px;
+	padding-bottom: 12px;
+	padding-left: 12px;
+	box-sizing: border-box;
+	background: rgba(249,248,244,1.00);
+	border: 1px solid rgba(55.25000050663948,55.25000050663948,55.25000050663948,1);
+}
+.StyleGuide_StyleGuide .Container .UIElements .Icons .TextArea .Typeyourmessage {
+	position: relative;
+	flex: none;
+	margin-right: NaNpx;
+	width: 576px;
+	height: 24px;
+	color: rgba(80,80,80,1.00);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 400;
+	line-height: 24px;
+}
+.StyleGuide_StyleGuide .Container .UIElements .Icons .TextArea .Line1 {
+	position: relative;
+	flex: none;
+	margin-right: NaNpx;
+	width: 1.9999999315429164px;
+	height: 1.9999999315427885px;
+	border: 1px solid rgba(55.25000050663948,55.25000050663948,55.25000050663948,1);
+}
+.StyleGuide_StyleGuide .Container .UIElements .Icons .TextArea .Line2 {
+	position: relative;
+	flex: none;
+	margin-right: NaNpx;
+	width: 6.000000300390923px;
+	height: 6.000000300391093px;
+	border: 1px solid rgba(55.25000050663948,55.25000050663948,55.25000050663948,1);
+}
+.StyleGuide_StyleGuide .Container .UIElements .Icons_1 {
+	position: relative;
+	flex: none;
+	margin-bottom: 48px;
+	height: 108px;
+	align-self: stretch;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+}
+.StyleGuide_StyleGuide .Container .UIElements .Icons_1 .Subheading_3 {
+	position: relative;
+	flex: none;
+	margin-bottom: 24px;
+	width: 74px;
+	height: 36px;
+	color: rgba(22,22,22,1.00);
+	font-family: Poppins;
+	font-size: 24px;
+	font-weight: 500;
+	line-height: 36px;
+}
+.StyleGuide_StyleGuide .Container .UIElements .Icons_1 .Select {
+	width: 365px;
+	height: 48px;
+	display: flex;
+	padding-top: 12px;
+	padding-right: 12px;
+	padding-bottom: 12px;
+	padding-left: 12px;
+	box-sizing: border-box;
+	align-items: center;
+	background: rgba(249,248,244,1.00);
+	border: 1px solid rgba(55.25000050663948,55.25000050663948,55.25000050663948,1);
+}
+.StyleGuide_StyleGuide .Container .UIElements .Icons_1 .Select .Selectone {
+	position: relative;
+	flex: none;
+	margin-right: 16px;
+	width: 301px;
+	height: 24px;
+	color: rgba(80,80,80,1.00);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 400;
+	line-height: 24px;
+}
+.StyleGuide_StyleGuide .Container .UIElements .Icons_1 .Select .IconChevronDown {
+	position: relative;
+	flex: none;
+	margin-right: 16px;
+	width: 24px;
+	height: 24px;
+}
+.StyleGuide_StyleGuide .Container .UIElements .Icons_1 .Select .IconChevronDown .Vector_20 {
+	position: absolute;
+	left: 5.70263671875px;
+	top: 8.24267578125px;
+	width: 52.47788429260254%;
+	height: 29.687654972076416%;
+}
+.StyleGuide_StyleGuide .Container .UIElements .Icons_2 {
+	position: relative;
+	flex: none;
+	margin-bottom: 48px;
+	height: 116px;
+	align-self: stretch;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+}
+.StyleGuide_StyleGuide .Container .UIElements .Icons_2 .Subheading_4 {
+	position: relative;
+	flex: none;
+	margin-bottom: 24px;
+	width: 121px;
+	height: 36px;
+	color: rgba(22,22,22,1.00);
+	font-family: Poppins;
+	font-size: 24px;
+	font-weight: 500;
+	line-height: 36px;
+}
+.StyleGuide_StyleGuide .Container .UIElements .Icons_2 .Checkbox {
+	position: relative;
+	flex: none;
+	margin-bottom: 24px;
+	width: 276px;
+	height: 56px;
+	display: flex;
+	padding-top: 16px;
+	padding-right: 16px;
+	padding-bottom: 16px;
+	padding-left: 16px;
+	box-sizing: border-box;
+	border-radius: 5px;
+	border: 1px solid rgba(151.00000619888306,71.00000336766243,255,1);
+	box-sizing: border-box;
+}
+.StyleGuide_StyleGuide .Container .UIElements .Icons_2 .Checkbox .SelectedFalse {
+	width: 110px;
+	height: 24px;
+	display: flex;
+	box-sizing: border-box;
+	align-items: center;
+}
+.StyleGuide_StyleGuide .Container .UIElements .Icons_2 .Checkbox .SelectedFalse .Checkbox_1 {
+	position: relative;
+	flex: none;
+	margin-right: 12px;
+	width: 18px;
+	height: 18px;
+	background: rgba(249,248,244,1.00);
+	border-radius: 2px;
+	border: 1px solid rgba(55.25000050663948,55.25000050663948,55.25000050663948,1);
+}
+.StyleGuide_StyleGuide .Container .UIElements .Icons_2 .Checkbox .SelectedFalse .Label_7 {
+	position: relative;
+	flex: none;
+	margin-right: 12px;
+	width: 80px;
+	height: 24px;
+	display: flex;
+	align-items: center;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 400;
+	line-height: 24px;
+}
+.StyleGuide_StyleGuide .Container .UIElements .Icons_2 .Checkbox .SelectedTrue {
+	width: 110px;
+	height: 24px;
+	display: flex;
+	box-sizing: border-box;
+	align-items: center;
+}
+.StyleGuide_StyleGuide .Container .UIElements .Icons_2 .Checkbox .SelectedTrue .Checkbox_2 {
+	position: relative;
+	flex: none;
+	margin-right: 12px;
+	width: 18px;
+	height: 18px;
+	background: rgba(55,55,55,1.00);
+	border-radius: 2px;
+	border: 1px solid rgba(55.25000050663948,55.25000050663948,55.25000050663948,1);
+}
+.StyleGuide_StyleGuide .Container .UIElements .Icons_2 .Checkbox .SelectedTrue .Checkbox_2 .Vector_21 {
+	position: absolute;
+	left: 2px;
+	top: 4.24267578125px;
+	width: 77.77777777777779%;
+	height: 50%;
+}
+.StyleGuide_StyleGuide .Container .UIElements .Icons_2 .Checkbox .SelectedTrue .Label_8 {
+	position: relative;
+	flex: none;
+	margin-right: 12px;
+	width: 80px;
+	height: 24px;
+	display: flex;
+	align-items: center;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 400;
+	line-height: 24px;
+}
+.StyleGuide_StyleGuide .Container .UIElements .Icons_3 {
+	position: relative;
+	flex: none;
+	margin-bottom: 48px;
+	height: 116px;
+	align-self: stretch;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+}
+.StyleGuide_StyleGuide .Container .UIElements .Icons_3 .Subheading_5 {
+	position: relative;
+	flex: none;
+	margin-bottom: 24px;
+	width: 70px;
+	height: 36px;
+	color: rgba(22,22,22,1.00);
+	font-family: Poppins;
+	font-size: 24px;
+	font-weight: 500;
+	line-height: 36px;
+}
+.StyleGuide_StyleGuide .Container .UIElements .Icons_3 .Radio {
+	position: relative;
+	flex: none;
+	margin-bottom: 24px;
+	width: 208px;
+	height: 56px;
+	display: flex;
+	padding-top: 16px;
+	padding-right: 16px;
+	padding-bottom: 16px;
+	padding-left: 16px;
+	box-sizing: border-box;
+	border-radius: 5px;
+	border: 1px solid rgba(151.00000619888306,71.00000336766243,255,1);
+	box-sizing: border-box;
+}
+.StyleGuide_StyleGuide .Container .UIElements .Icons_3 .Radio .SelectedFalse_1 {
+	width: 76px;
+	height: 24px;
+	display: flex;
+	box-sizing: border-box;
+	align-items: center;
+}
+.StyleGuide_StyleGuide .Container .UIElements .Icons_3 .Radio .SelectedFalse_1 .Radio_1 {
+	position: relative;
+	flex: none;
+	margin-right: 12px;
+	width: 18px;
+	height: 18px;
+	background: rgba(249,248,244,1.00);
+	border-radius: 100px;
+	border: 1px solid rgba(55.25000050663948,55.25000050663948,55.25000050663948,1);
+}
+.StyleGuide_StyleGuide .Container .UIElements .Icons_3 .Radio .SelectedFalse_1 .Label_9 {
+	position: relative;
+	flex: none;
+	margin-right: 12px;
+	width: 46px;
+	height: 24px;
+	display: flex;
+	align-items: center;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 400;
+	line-height: 24px;
+}
+.StyleGuide_StyleGuide .Container .UIElements .Icons_3 .Radio .SelectedTrue_1 {
+	width: 76px;
+	height: 24px;
+	display: flex;
+	box-sizing: border-box;
+	align-items: center;
+}
+.StyleGuide_StyleGuide .Container .UIElements .Icons_3 .Radio .SelectedTrue_1 .Radio_2 {
+	position: relative;
+	flex: none;
+	margin-right: 12px;
+	width: 18px;
+	height: 18px;
+	background: rgba(55,55,55,1.00);
+	border-radius: 100px;
+	border: 1px solid rgba(55.25000050663948,55.25000050663948,55.25000050663948,1);
+}
+.StyleGuide_StyleGuide .Container .UIElements .Icons_3 .Radio .SelectedTrue_1 .Radio_2 .Vector_22 {
+	position: absolute;
+	left: 3px;
+	top: 5.24267578125px;
+	width: 66.66666666666666%;
+	height: 44.44444444444444%;
+}
+.StyleGuide_StyleGuide .Container .UIElements .Icons_3 .Radio .SelectedTrue_1 .Radio_2 .Vector_23 {
+	position: absolute;
+	left: 2px;
+	top: 4.24267578125px;
+	width: 77.77777777777779%;
+	height: 50%;
+}
+.StyleGuide_StyleGuide .Container .UIElements .Icons_3 .Radio .SelectedTrue_1 .Label_10 {
+	position: relative;
+	flex: none;
+	margin-right: 12px;
+	width: 46px;
+	height: 24px;
+	display: flex;
+	align-items: center;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 400;
+	line-height: 24px;
+}
+.StyleGuide_StyleGuide .Container .UIElements .Icons_4 {
+	position: relative;
+	flex: none;
+	margin-bottom: 48px;
+	height: 84px;
+	align-self: stretch;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+}
+.StyleGuide_StyleGuide .Container .UIElements .Icons_4 .Subheading_6 {
+	position: relative;
+	flex: none;
+	margin-bottom: 24px;
+	width: 65px;
+	height: 36px;
+	color: rgba(22,22,22,1.00);
+	font-family: Poppins;
+	font-size: 24px;
+	font-weight: 500;
+	line-height: 36px;
+}
+.StyleGuide_StyleGuide .Container .UIElements .Icons_4 .Frame274 {
+	position: relative;
+	flex: none;
+	margin-bottom: 24px;
+	width: 784px;
+	height: 24px;
+	display: flex;
+	box-sizing: border-box;
+}
+.StyleGuide_StyleGuide .Container .UIElements .Icons_4 .Frame274 .IconRelume_20 {
+	width: 24px;
+	height: 24px;
+}
+.StyleGuide_StyleGuide .Container .UIElements .Icons_4 .Frame274 .IconRelume_20 .Vector_24 {
+	position: absolute;
+	left: 3px;
+	top: 2px;
+	width: 74.99996821085611%;
+	height: 83.33366711934408%;
+}
+.StyleGuide_StyleGuide .Container .UIElements .Icons_4 .Frame274 .IconGoogle {
+	width: 24px;
+	height: 24px;
+}
+.StyleGuide_StyleGuide .Container .UIElements .Icons_4 .Frame274 .IconGoogle .Vector_25 {
+	position: absolute;
+	left: 3px;
+	top: 2.999755859375px;
+	width: 75.00220139821371%;
+	height: 75.00186761220297%;
+}
+.StyleGuide_StyleGuide .Container .UIElements .Icons_4 .Frame274 .IconFacebook {
+	width: 24px;
+	height: 24px;
+}
+.StyleGuide_StyleGuide .Container .UIElements .Icons_4 .Frame274 .IconFacebook .Vector_26 {
+	position: absolute;
+	left: 7px;
+	top: 3px;
+	width: 41.66666666666667%;
+	height: 75%;
+}
+.StyleGuide_StyleGuide .Container .UIElements .Icons_4 .Frame274 .IconApple {
+	width: 24px;
+	height: 24px;
+}
+.StyleGuide_StyleGuide .Container .UIElements .Icons_4 .Frame274 .IconApple .Vector_27 {
+	position: absolute;
+	left: 2.99658203125px;
+	top: 1.985595703125px;
+	width: 70.18091678619385%;
+	height: 83.3933432896932%;
+}
+.StyleGuide_StyleGuide .Container .UIElements .Icons_4 .Frame274 .IconInstagram {
+	width: 24px;
+	height: 24px;
+}
+.StyleGuide_StyleGuide .Container .UIElements .Icons_4 .Frame274 .IconInstagram .Vector_28 {
+	position: absolute;
+	left: 3px;
+	top: 3px;
+	width: 75%;
+	height: 75%;
+}
+.StyleGuide_StyleGuide .Container .UIElements .Icons_4 .Frame274 .IconLinkedIn {
+	width: 24px;
+	height: 24px;
+}
+.StyleGuide_StyleGuide .Container .UIElements .Icons_4 .Frame274 .IconLinkedIn .Vector_29 {
+	position: absolute;
+	left: 3px;
+	top: 3px;
+	width: 75%;
+	height: 75%;
+}
+.StyleGuide_StyleGuide .Container .UIElements .Icons_4 .Frame274 .IconTwitter {
+	width: 24px;
+	height: 24px;
+}
+.StyleGuide_StyleGuide .Container .UIElements .Icons_4 .Frame274 .IconTwitter .Vector_30 {
+	position: absolute;
+	left: 2.9991455078125px;
+	top: 4.5px;
+	width: 74.99996821085611%;
+	height: 63.74988158543905%;
+}
+.StyleGuide_StyleGuide .Container .UIElements .Icons_4 .Frame274 .IconDribble {
+	width: 24px;
+	height: 24px;
+}
+.StyleGuide_StyleGuide .Container .UIElements .Icons_4 .Frame274 .IconDribble .Vector_31 {
+	position: absolute;
+	left: 3px;
+	top: 3px;
+	width: 75%;
+	height: 75%;
+}
+.StyleGuide_StyleGuide .Container .UIElements .Icons_4 .Frame274 .IconChevronDown_1 {
+	width: 24px;
+	height: 24px;
+}
+.StyleGuide_StyleGuide .Container .UIElements .Icons_4 .Frame274 .IconChevronDown_1 .Vector_32 {
+	position: absolute;
+	left: 5.70263671875px;
+	top: 8.24267578125px;
+	width: 52.47788429260254%;
+	height: 29.687654972076416%;
+}
+.StyleGuide_StyleGuide .Container .UIElements .Icons_4 .Frame274 .IconChevronUp {
+	width: 24px;
+	height: 24px;
+}
+.StyleGuide_StyleGuide .Container .UIElements .Icons_4 .Frame274 .IconChevronUp .Vector_33 {
+	position: absolute;
+	left: 5.702640533447266px;
+	top: 8.117637486888725px;
+	width: 52.47788688797973%;
+	height: 29.687659559838647%;
+}
+.StyleGuide_StyleGuide .Container .UIElements .Icons_4 .Frame274 .IconChevronLeft {
+	width: 24px;
+	height: 24px;
+}
+.StyleGuide_StyleGuide .Container .UIElements .Icons_4 .Frame274 .IconChevronLeft .Vector_34 {
+	position: absolute;
+	left: 7.87496280670166px;
+	top: 5.24267578125px;
+	width: 29.68765559786893%;
+	height: 52.47788464662335%;
+}
+.StyleGuide_StyleGuide .Container .UIElements .Icons_4 .Frame274 .IconChevronRight {
+	width: 24px;
+	height: 24px;
+}
+.StyleGuide_StyleGuide .Container .UIElements .Icons_4 .Frame274 .IconChevronRight .Vector_35 {
+	position: absolute;
+	left: 8px;
+	top: 5.242710113525391px;
+	width: 29.68765559786893%;
+	height: 52.47788464662335%;
+}
+.StyleGuide_StyleGuide .Container .UIElements .Icons_4 .Frame274 .IconFilters {
+	width: 24px;
+	height: 24px;
+}
+.StyleGuide_StyleGuide .Container .UIElements .Icons_4 .Frame274 .IconFilters .Vector_36 {
+	position: absolute;
+	left: 3px;
+	top: 5px;
+	width: 75%;
+	height: 58.333333333333336%;
+}
+.StyleGuide_StyleGuide .Container .UIElements .Icons_4 .Frame274 .IconLink {
+	width: 24px;
+	height: 24px;
+}
+.StyleGuide_StyleGuide .Container .UIElements .Icons_4 .Frame274 .IconLink .Vector_37 {
+	position: absolute;
+	left: 3px;
+	top: 3px;
+	width: 74.99959468841553%;
+	height: 74.99986489613852%;
+}
+.StyleGuide_StyleGuide .Container .UIElements .Icons_4 .Frame274 .IconEmail {
+	width: 24px;
+	height: 24px;
+}
+.StyleGuide_StyleGuide .Container .UIElements .Icons_4 .Frame274 .IconEmail .Vector_38 {
+	position: absolute;
+	left: 1.999969482421875px;
+	top: 4.00048828125px;
+	width: 83.33333333333334%;
+	height: 66.66666666666666%;
+}
+.StyleGuide_StyleGuide .Container .UIElements .Icons_4 .Frame274 .IconLiveChat {
+	width: 24px;
+	height: 24px;
+}
+.StyleGuide_StyleGuide .Container .UIElements .Icons_4 .Frame274 .IconLiveChat .Vector_39 {
+	position: absolute;
+	left: 2px;
+	top: 2px;
+	width: 83.33333333333334%;
+	height: 83.33333333333334%;
+}
+.StyleGuide_StyleGuide .Container .UIElements .Icons_4 .Frame274 .IconPhone {
+	width: 24px;
+	height: 24px;
+}
+.StyleGuide_StyleGuide .Container .UIElements .Icons_4 .Frame274 .IconPhone .Vector_40 {
+	position: absolute;
+	left: 3px;
+	top: 2.99853515625px;
+	width: 75.0070889790853%;
+	height: 75.00730355580649%;
+}
+.StyleGuide_StyleGuide .Container .UIElements .Icons_4 .Frame274 .IconPin {
+	width: 24px;
+	height: 24px;
+}
+.StyleGuide_StyleGuide .Container .UIElements .Icons_4 .Frame274 .IconPin .Vector_41 {
+	position: absolute;
+	left: 4.75689697265625px;
+	top: 1.99951171875px;
+	width: 60.36024888356527%;
+	height: 83.33307107289633%;
+}
+.StyleGuide_StyleGuide .Container .UIElements .Icons_4 .Frame274 .IconClock {
+	width: 24px;
+	height: 24px;
+}
+.StyleGuide_StyleGuide .Container .UIElements .Icons_4 .Frame274 .IconClock .Vector_42 {
+	position: absolute;
+	left: 2px;
+	top: 2px;
+	width: 83.33333333333334%;
+	height: 83.33333333333334%;
+}
+.StyleGuide_StyleGuide .Container .UIElements .Icons_4 .Frame274 .IconMenu {
+	width: 24px;
+	height: 24px;
+}
+.StyleGuide_StyleGuide .Container .UIElements .Icons_4 .Frame274 .IconMenu .Vector_43 {
+	position: absolute;
+	left: 3px;
+	top: 6px;
+	width: 75%;
+	height: 50%;
+}

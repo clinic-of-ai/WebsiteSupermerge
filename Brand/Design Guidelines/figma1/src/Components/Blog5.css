@@ -1,0 +1,1347 @@
+
+.Blog5_Blog5 {
+	position: relative;
+	left: 0px;
+	top: 0px;
+	margin: auto;
+	width: 100%;
+	height: 100vh;
+	overflow: auto;
+	display: flex;
+	flex-direction: column;
+	padding-top: 112px;
+	padding-right: 64px;
+	padding-bottom: 112px;
+	padding-left: 64px;
+	box-sizing: border-box;
+	background: rgba(249,248,244,1.00);
+}
+.Blog5_Blog5 .SectionTitle {
+	position: relative;
+	flex: none;
+	margin-bottom: 80px;
+	width: 768px;
+	height: 158px;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+}
+.Blog5_Blog5 .SectionTitle .Blog {
+	position: relative;
+	flex: none;
+	margin-bottom: 16px;
+	width: 36px;
+	height: 24px;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 600;
+	line-height: 24px;
+}
+.Blog5_Blog5 .SectionTitle .Content {
+	position: relative;
+	flex: none;
+	margin-bottom: 16px;
+	height: 118px;
+	align-self: stretch;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+	align-items: center;
+}
+.Blog5_Blog5 .SectionTitle .Content .Shortheadinggoeshere {
+	position: relative;
+	flex: none;
+	margin-bottom: 24px;
+	height: 67px;
+	align-self: stretch;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 56px;
+	font-weight: 700;
+	line-height: 67.20000457763672px;
+}
+.Blog5_Blog5 .SectionTitle .Content .Loremipsumdolorsitametconsecteturadipiscingelit {
+	position: relative;
+	flex: none;
+	margin-bottom: 24px;
+	height: 27px;
+	align-self: stretch;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 18px;
+	font-weight: 400;
+	line-height: 27px;
+}
+.Blog5_Blog5 .Content_1 {
+	position: relative;
+	flex: none;
+	margin-bottom: 80px;
+	height: 1786px;
+	align-self: stretch;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+	align-items: center;
+}
+.Blog5_Blog5 .Content_1 .Card {
+	position: relative;
+	flex: none;
+	margin-bottom: 88px;
+	height: 500px;
+	align-self: stretch;
+	display: flex;
+	box-sizing: border-box;
+	align-items: center;
+}
+.Blog5_Blog5 .Content_1 .Card .PlaceholderImage {
+	position: relative;
+	flex: none;
+	margin-right: NaNpx;
+	width: 656px;
+	height: 500px;
+	object-fit: cover;
+	overflow: hidden;
+}
+.Blog5_Blog5 .Content_1 .Card .Content_2 {
+	position: relative;
+	flex: none;
+	margin-right: NaNpx;
+	width: 656px;
+	height: 199px;
+	display: flex;
+	flex-direction: column;
+	padding-left: 48px;
+	box-sizing: border-box;
+}
+.Blog5_Blog5 .Content_1 .Card .Content_2 .Content_3 {
+	position: relative;
+	flex: none;
+	margin-bottom: 24px;
+	height: 127px;
+	align-self: stretch;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+}
+.Blog5_Blog5 .Content_1 .Card .Content_2 .Content_3 .Category {
+	position: relative;
+	flex: none;
+	margin-bottom: 8px;
+	height: 21px;
+	align-self: stretch;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 14px;
+	font-weight: 600;
+	line-height: 21px;
+}
+.Blog5_Blog5 .Content_1 .Card .Content_2 .Content_3 .Blogtitleheadingwillgohere {
+	position: relative;
+	flex: none;
+	margin-bottom: 8px;
+	height: 42px;
+	align-self: stretch;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 32px;
+	font-weight: 700;
+	line-height: 41.599998474121094px;
+}
+.Blog5_Blog5 .Content_1 .Card .Content_2 .Content_3 .LoremipsumdolorsitametconsecteturadipiscingelitSuspendissevariusenimineros {
+	position: relative;
+	flex: none;
+	margin-bottom: 8px;
+	height: 48px;
+	align-self: stretch;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 400;
+	line-height: 24px;
+}
+.Blog5_Blog5 .Content_1 .Card .Content_2 .Avatar {
+	position: relative;
+	flex: none;
+	margin-bottom: 24px;
+	height: 48px;
+	align-self: stretch;
+	display: flex;
+	box-sizing: border-box;
+	align-items: center;
+}
+.Blog5_Blog5 .Content_1 .Card .Content_2 .Avatar .PlaceholderImage_1 {
+	position: relative;
+	flex: none;
+	margin-right: 16px;
+	width: 48px;
+	height: 48px;
+	object-fit: cover;
+	overflow: hidden;
+}
+.Blog5_Blog5 .Content_1 .Card .Content_2 .Avatar .Content_4 {
+	position: relative;
+	flex: none;
+	margin-right: 16px;
+	width: 544px;
+	height: 48px;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+}
+.Blog5_Blog5 .Content_1 .Card .Content_2 .Avatar .Content_4 .Fullname {
+	position: relative;
+	flex: none;
+	margin-bottom: NaNpx;
+	height: 21px;
+	align-self: stretch;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 14px;
+	font-weight: 600;
+	line-height: 21px;
+}
+.Blog5_Blog5 .Content_1 .Card .Content_2 .Avatar .Content_4 .Time {
+	position: relative;
+	flex: none;
+	margin-bottom: NaNpx;
+	height: 27px;
+	align-self: stretch;
+	display: flex;
+	box-sizing: border-box;
+	align-items: center;
+}
+.Blog5_Blog5 .Content_1 .Card .Content_2 .Avatar .Content_4 .Time ._11Jan2022 {
+	position: relative;
+	flex: none;
+	margin-right: 8px;
+	width: 76px;
+	height: 21px;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 14px;
+	font-weight: 400;
+	line-height: 21px;
+}
+.Blog5_Blog5 .Content_1 .Card .Content_2 .Avatar .Content_4 .Time ._ {
+	position: relative;
+	flex: none;
+	margin-right: 8px;
+	width: 8px;
+	height: 27px;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 18px;
+	font-weight: 400;
+	line-height: 27px;
+}
+.Blog5_Blog5 .Content_1 .Card .Content_2 .Avatar .Content_4 .Time ._5minread {
+	position: relative;
+	flex: none;
+	margin-right: 8px;
+	width: 76px;
+	height: 21px;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 14px;
+	font-weight: 400;
+	line-height: 21px;
+}
+.Blog5_Blog5 .Content_1 .Content_5 {
+	position: relative;
+	flex: none;
+	margin-bottom: 88px;
+	width: 1312px;
+	height: 1198px;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+}
+.Blog5_Blog5 .Content_1 .Content_5 .Categories {
+	position: relative;
+	flex: none;
+	margin-bottom: 64px;
+	width: 673px;
+	height: 40px;
+	display: flex;
+	box-sizing: border-box;
+	align-items: center;
+}
+.Blog5_Blog5 .Content_1 .Content_5 .Categories .Button {
+	position: relative;
+	flex: none;
+	margin-right: NaNpx;
+	width: 93px;
+	height: 40px;
+	display: flex;
+	padding-top: 8px;
+	padding-right: 16px;
+	padding-bottom: 8px;
+	padding-left: 16px;
+	box-sizing: border-box;
+	justify-content: center;
+	align-items: center;
+	border: 1px solid rgba(55.25000050663948,55.25000050663948,55.25000050663948,1);
+	box-sizing: border-box;
+}
+.Blog5_Blog5 .Content_1 .Content_5 .Categories .Button .Viewall {
+	position: relative;
+	flex: none;
+	margin-right: 8px;
+	width: 61px;
+	height: 24px;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 400;
+	line-height: 24px;
+}
+.Blog5_Blog5 .Content_1 .Content_5 .Categories .Button_1 {
+	position: relative;
+	flex: none;
+	margin-right: NaNpx;
+	width: 142px;
+	height: 40px;
+	display: flex;
+	padding-top: 8px;
+	padding-right: 16px;
+	padding-bottom: 8px;
+	padding-left: 16px;
+	box-sizing: border-box;
+	justify-content: center;
+	align-items: center;
+}
+.Blog5_Blog5 .Content_1 .Content_5 .Categories .Button_1 .Categoryone {
+	position: relative;
+	flex: none;
+	margin-right: 8px;
+	width: 110px;
+	height: 24px;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 400;
+	line-height: 24px;
+}
+.Blog5_Blog5 .Content_1 .Content_5 .Categories .Button_2 {
+	position: relative;
+	flex: none;
+	margin-right: NaNpx;
+	width: 141px;
+	height: 40px;
+	display: flex;
+	padding-top: 8px;
+	padding-right: 16px;
+	padding-bottom: 8px;
+	padding-left: 16px;
+	box-sizing: border-box;
+	justify-content: center;
+	align-items: center;
+}
+.Blog5_Blog5 .Content_1 .Content_5 .Categories .Button_2 .Categorytwo {
+	position: relative;
+	flex: none;
+	margin-right: 8px;
+	width: 109px;
+	height: 24px;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 400;
+	line-height: 24px;
+}
+.Blog5_Blog5 .Content_1 .Content_5 .Categories .Button_3 {
+	position: relative;
+	flex: none;
+	margin-right: NaNpx;
+	width: 154px;
+	height: 40px;
+	display: flex;
+	padding-top: 8px;
+	padding-right: 16px;
+	padding-bottom: 8px;
+	padding-left: 16px;
+	box-sizing: border-box;
+	justify-content: center;
+	align-items: center;
+}
+.Blog5_Blog5 .Content_1 .Content_5 .Categories .Button_3 .Categorythree {
+	position: relative;
+	flex: none;
+	margin-right: 8px;
+	width: 122px;
+	height: 24px;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 400;
+	line-height: 24px;
+}
+.Blog5_Blog5 .Content_1 .Content_5 .Categories .Button_4 {
+	position: relative;
+	flex: none;
+	margin-right: NaNpx;
+	width: 143px;
+	height: 40px;
+	display: flex;
+	padding-top: 8px;
+	padding-right: 16px;
+	padding-bottom: 8px;
+	padding-left: 16px;
+	box-sizing: border-box;
+	justify-content: center;
+	align-items: center;
+}
+.Blog5_Blog5 .Content_1 .Content_5 .Categories .Button_4 .Categoryfour {
+	position: relative;
+	flex: none;
+	margin-right: 8px;
+	width: 111px;
+	height: 24px;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 400;
+	line-height: 24px;
+}
+.Blog5_Blog5 .Content_1 .Content_5 .Content_6 {
+	position: relative;
+	flex: none;
+	margin-bottom: 64px;
+	height: 1094px;
+	align-self: stretch;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+	align-items: center;
+}
+.Blog5_Blog5 .Content_1 .Content_5 .Content_6 .Row {
+	position: relative;
+	flex: none;
+	margin-bottom: 64px;
+	width: 1312px;
+	height: 515px;
+	display: flex;
+	box-sizing: border-box;
+}
+.Blog5_Blog5 .Content_1 .Content_5 .Content_6 .Row .Card_1 {
+	position: relative;
+	flex: none;
+	margin-right: 32px;
+	width: 416px;
+	height: 515px;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+}
+.Blog5_Blog5 .Content_1 .Content_5 .Content_6 .Row .Card_1 .PlaceholderImage_2 {
+	position: relative;
+	flex: none;
+	margin-bottom: 24px;
+	height: 300px;
+	align-self: stretch;
+	object-fit: cover;
+	overflow: hidden;
+}
+.Blog5_Blog5 .Content_1 .Content_5 .Content_6 .Row .Card_1 .Content_7 {
+	position: relative;
+	flex: none;
+	margin-bottom: 24px;
+	height: 119px;
+	align-self: stretch;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+}
+.Blog5_Blog5 .Content_1 .Content_5 .Content_6 .Row .Card_1 .Content_7 .Category_1 {
+	position: relative;
+	flex: none;
+	margin-bottom: 8px;
+	height: 21px;
+	align-self: stretch;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 14px;
+	font-weight: 600;
+	line-height: 21px;
+}
+.Blog5_Blog5 .Content_1 .Content_5 .Content_6 .Row .Card_1 .Content_7 .Blogtitleheadingwillgohere_1 {
+	position: relative;
+	flex: none;
+	margin-bottom: 8px;
+	height: 34px;
+	align-self: stretch;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 24px;
+	font-weight: 700;
+	line-height: 33.599998474121094px;
+}
+.Blog5_Blog5 .Content_1 .Content_5 .Content_6 .Row .Card_1 .Content_7 .LoremipsumdolorsitametconsecteturadipiscingelitSuspendissevariusenimineros_1 {
+	position: relative;
+	flex: none;
+	margin-bottom: 8px;
+	height: 48px;
+	align-self: stretch;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 400;
+	line-height: 24px;
+}
+.Blog5_Blog5 .Content_1 .Content_5 .Content_6 .Row .Card_1 .Avatar_1 {
+	position: relative;
+	flex: none;
+	margin-bottom: 24px;
+	height: 48px;
+	align-self: stretch;
+	display: flex;
+	box-sizing: border-box;
+	align-items: center;
+}
+.Blog5_Blog5 .Content_1 .Content_5 .Content_6 .Row .Card_1 .Avatar_1 .PlaceholderImage_3 {
+	position: relative;
+	flex: none;
+	margin-right: 16px;
+	width: 48px;
+	height: 48px;
+	object-fit: cover;
+	overflow: hidden;
+}
+.Blog5_Blog5 .Content_1 .Content_5 .Content_6 .Row .Card_1 .Avatar_1 .Content_8 {
+	position: relative;
+	flex: none;
+	margin-right: 16px;
+	width: 352px;
+	height: 48px;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+}
+.Blog5_Blog5 .Content_1 .Content_5 .Content_6 .Row .Card_1 .Avatar_1 .Content_8 .Fullname_1 {
+	position: relative;
+	flex: none;
+	margin-bottom: NaNpx;
+	height: 21px;
+	align-self: stretch;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 14px;
+	font-weight: 600;
+	line-height: 21px;
+}
+.Blog5_Blog5 .Content_1 .Content_5 .Content_6 .Row .Card_1 .Avatar_1 .Content_8 .Time_1 {
+	position: relative;
+	flex: none;
+	margin-bottom: NaNpx;
+	height: 27px;
+	align-self: stretch;
+	display: flex;
+	box-sizing: border-box;
+	align-items: center;
+}
+.Blog5_Blog5 .Content_1 .Content_5 .Content_6 .Row .Card_1 .Avatar_1 .Content_8 .Time_1 ._11Jan2022_1 {
+	position: relative;
+	flex: none;
+	margin-right: 8px;
+	width: 76px;
+	height: 21px;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 14px;
+	font-weight: 400;
+	line-height: 21px;
+}
+.Blog5_Blog5 .Content_1 .Content_5 .Content_6 .Row .Card_1 .Avatar_1 .Content_8 .Time_1 .__1 {
+	position: relative;
+	flex: none;
+	margin-right: 8px;
+	width: 8px;
+	height: 27px;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 18px;
+	font-weight: 400;
+	line-height: 27px;
+}
+.Blog5_Blog5 .Content_1 .Content_5 .Content_6 .Row .Card_1 .Avatar_1 .Content_8 .Time_1 ._5minread_1 {
+	position: relative;
+	flex: none;
+	margin-right: 8px;
+	width: 76px;
+	height: 21px;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 14px;
+	font-weight: 400;
+	line-height: 21px;
+}
+.Blog5_Blog5 .Content_1 .Content_5 .Content_6 .Row .Card_2 {
+	position: relative;
+	flex: none;
+	margin-right: 32px;
+	width: 416px;
+	height: 515px;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+}
+.Blog5_Blog5 .Content_1 .Content_5 .Content_6 .Row .Card_2 .PlaceholderImage_4 {
+	position: relative;
+	flex: none;
+	margin-bottom: 24px;
+	height: 300px;
+	align-self: stretch;
+	object-fit: cover;
+	overflow: hidden;
+}
+.Blog5_Blog5 .Content_1 .Content_5 .Content_6 .Row .Card_2 .Content_9 {
+	position: relative;
+	flex: none;
+	margin-bottom: 24px;
+	height: 119px;
+	align-self: stretch;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+}
+.Blog5_Blog5 .Content_1 .Content_5 .Content_6 .Row .Card_2 .Content_9 .Category_2 {
+	position: relative;
+	flex: none;
+	margin-bottom: 8px;
+	height: 21px;
+	align-self: stretch;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 14px;
+	font-weight: 600;
+	line-height: 21px;
+}
+.Blog5_Blog5 .Content_1 .Content_5 .Content_6 .Row .Card_2 .Content_9 .Blogtitleheadingwillgohere_2 {
+	position: relative;
+	flex: none;
+	margin-bottom: 8px;
+	height: 34px;
+	align-self: stretch;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 24px;
+	font-weight: 700;
+	line-height: 33.599998474121094px;
+}
+.Blog5_Blog5 .Content_1 .Content_5 .Content_6 .Row .Card_2 .Content_9 .LoremipsumdolorsitametconsecteturadipiscingelitSuspendissevariusenimineros_2 {
+	position: relative;
+	flex: none;
+	margin-bottom: 8px;
+	height: 48px;
+	align-self: stretch;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 400;
+	line-height: 24px;
+}
+.Blog5_Blog5 .Content_1 .Content_5 .Content_6 .Row .Card_2 .Avatar_2 {
+	position: relative;
+	flex: none;
+	margin-bottom: 24px;
+	height: 48px;
+	align-self: stretch;
+	display: flex;
+	box-sizing: border-box;
+	align-items: center;
+}
+.Blog5_Blog5 .Content_1 .Content_5 .Content_6 .Row .Card_2 .Avatar_2 .PlaceholderImage_5 {
+	position: relative;
+	flex: none;
+	margin-right: 16px;
+	width: 48px;
+	height: 48px;
+	object-fit: cover;
+	overflow: hidden;
+}
+.Blog5_Blog5 .Content_1 .Content_5 .Content_6 .Row .Card_2 .Avatar_2 .Content_10 {
+	position: relative;
+	flex: none;
+	margin-right: 16px;
+	width: 352px;
+	height: 48px;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+}
+.Blog5_Blog5 .Content_1 .Content_5 .Content_6 .Row .Card_2 .Avatar_2 .Content_10 .Fullname_2 {
+	position: relative;
+	flex: none;
+	margin-bottom: NaNpx;
+	height: 21px;
+	align-self: stretch;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 14px;
+	font-weight: 600;
+	line-height: 21px;
+}
+.Blog5_Blog5 .Content_1 .Content_5 .Content_6 .Row .Card_2 .Avatar_2 .Content_10 .Time_2 {
+	position: relative;
+	flex: none;
+	margin-bottom: NaNpx;
+	height: 27px;
+	align-self: stretch;
+	display: flex;
+	box-sizing: border-box;
+	align-items: center;
+}
+.Blog5_Blog5 .Content_1 .Content_5 .Content_6 .Row .Card_2 .Avatar_2 .Content_10 .Time_2 ._11Jan2022_2 {
+	position: relative;
+	flex: none;
+	margin-right: 8px;
+	width: 76px;
+	height: 21px;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 14px;
+	font-weight: 400;
+	line-height: 21px;
+}
+.Blog5_Blog5 .Content_1 .Content_5 .Content_6 .Row .Card_2 .Avatar_2 .Content_10 .Time_2 .__2 {
+	position: relative;
+	flex: none;
+	margin-right: 8px;
+	width: 8px;
+	height: 27px;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 18px;
+	font-weight: 400;
+	line-height: 27px;
+}
+.Blog5_Blog5 .Content_1 .Content_5 .Content_6 .Row .Card_2 .Avatar_2 .Content_10 .Time_2 ._5minread_2 {
+	position: relative;
+	flex: none;
+	margin-right: 8px;
+	width: 76px;
+	height: 21px;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 14px;
+	font-weight: 400;
+	line-height: 21px;
+}
+.Blog5_Blog5 .Content_1 .Content_5 .Content_6 .Row .Card_3 {
+	position: relative;
+	flex: none;
+	margin-right: 32px;
+	width: 416px;
+	height: 515px;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+}
+.Blog5_Blog5 .Content_1 .Content_5 .Content_6 .Row .Card_3 .PlaceholderImage_6 {
+	position: relative;
+	flex: none;
+	margin-bottom: 24px;
+	height: 300px;
+	align-self: stretch;
+	object-fit: cover;
+	overflow: hidden;
+}
+.Blog5_Blog5 .Content_1 .Content_5 .Content_6 .Row .Card_3 .Content_11 {
+	position: relative;
+	flex: none;
+	margin-bottom: 24px;
+	height: 119px;
+	align-self: stretch;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+}
+.Blog5_Blog5 .Content_1 .Content_5 .Content_6 .Row .Card_3 .Content_11 .Category_3 {
+	position: relative;
+	flex: none;
+	margin-bottom: 8px;
+	height: 21px;
+	align-self: stretch;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 14px;
+	font-weight: 600;
+	line-height: 21px;
+}
+.Blog5_Blog5 .Content_1 .Content_5 .Content_6 .Row .Card_3 .Content_11 .Blogtitleheadingwillgohere_3 {
+	position: relative;
+	flex: none;
+	margin-bottom: 8px;
+	height: 34px;
+	align-self: stretch;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 24px;
+	font-weight: 700;
+	line-height: 33.599998474121094px;
+}
+.Blog5_Blog5 .Content_1 .Content_5 .Content_6 .Row .Card_3 .Content_11 .LoremipsumdolorsitametconsecteturadipiscingelitSuspendissevariusenimineros_3 {
+	position: relative;
+	flex: none;
+	margin-bottom: 8px;
+	height: 48px;
+	align-self: stretch;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 400;
+	line-height: 24px;
+}
+.Blog5_Blog5 .Content_1 .Content_5 .Content_6 .Row .Card_3 .Avatar_3 {
+	position: relative;
+	flex: none;
+	margin-bottom: 24px;
+	height: 48px;
+	align-self: stretch;
+	display: flex;
+	box-sizing: border-box;
+	align-items: center;
+}
+.Blog5_Blog5 .Content_1 .Content_5 .Content_6 .Row .Card_3 .Avatar_3 .PlaceholderImage_7 {
+	position: relative;
+	flex: none;
+	margin-right: 16px;
+	width: 48px;
+	height: 48px;
+	object-fit: cover;
+	overflow: hidden;
+}
+.Blog5_Blog5 .Content_1 .Content_5 .Content_6 .Row .Card_3 .Avatar_3 .Content_12 {
+	position: relative;
+	flex: none;
+	margin-right: 16px;
+	width: 352px;
+	height: 48px;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+}
+.Blog5_Blog5 .Content_1 .Content_5 .Content_6 .Row .Card_3 .Avatar_3 .Content_12 .Fullname_3 {
+	position: relative;
+	flex: none;
+	margin-bottom: NaNpx;
+	height: 21px;
+	align-self: stretch;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 14px;
+	font-weight: 600;
+	line-height: 21px;
+}
+.Blog5_Blog5 .Content_1 .Content_5 .Content_6 .Row .Card_3 .Avatar_3 .Content_12 .Time_3 {
+	position: relative;
+	flex: none;
+	margin-bottom: NaNpx;
+	height: 27px;
+	align-self: stretch;
+	display: flex;
+	box-sizing: border-box;
+	align-items: center;
+}
+.Blog5_Blog5 .Content_1 .Content_5 .Content_6 .Row .Card_3 .Avatar_3 .Content_12 .Time_3 ._11Jan2022_3 {
+	position: relative;
+	flex: none;
+	margin-right: 8px;
+	width: 76px;
+	height: 21px;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 14px;
+	font-weight: 400;
+	line-height: 21px;
+}
+.Blog5_Blog5 .Content_1 .Content_5 .Content_6 .Row .Card_3 .Avatar_3 .Content_12 .Time_3 .__3 {
+	position: relative;
+	flex: none;
+	margin-right: 8px;
+	width: 8px;
+	height: 27px;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 18px;
+	font-weight: 400;
+	line-height: 27px;
+}
+.Blog5_Blog5 .Content_1 .Content_5 .Content_6 .Row .Card_3 .Avatar_3 .Content_12 .Time_3 ._5minread_3 {
+	position: relative;
+	flex: none;
+	margin-right: 8px;
+	width: 76px;
+	height: 21px;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 14px;
+	font-weight: 400;
+	line-height: 21px;
+}
+.Blog5_Blog5 .Content_1 .Content_5 .Content_6 .Row_1 {
+	position: relative;
+	flex: none;
+	margin-bottom: 64px;
+	width: 1312px;
+	height: 515px;
+	display: flex;
+	box-sizing: border-box;
+}
+.Blog5_Blog5 .Content_1 .Content_5 .Content_6 .Row_1 .Card_4 {
+	position: relative;
+	flex: none;
+	margin-right: 32px;
+	width: 416px;
+	height: 515px;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+}
+.Blog5_Blog5 .Content_1 .Content_5 .Content_6 .Row_1 .Card_4 .PlaceholderImage_8 {
+	position: relative;
+	flex: none;
+	margin-bottom: 24px;
+	height: 300px;
+	align-self: stretch;
+	object-fit: cover;
+	overflow: hidden;
+}
+.Blog5_Blog5 .Content_1 .Content_5 .Content_6 .Row_1 .Card_4 .Content_13 {
+	position: relative;
+	flex: none;
+	margin-bottom: 24px;
+	height: 119px;
+	align-self: stretch;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+}
+.Blog5_Blog5 .Content_1 .Content_5 .Content_6 .Row_1 .Card_4 .Content_13 .Category_4 {
+	position: relative;
+	flex: none;
+	margin-bottom: 8px;
+	height: 21px;
+	align-self: stretch;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 14px;
+	font-weight: 600;
+	line-height: 21px;
+}
+.Blog5_Blog5 .Content_1 .Content_5 .Content_6 .Row_1 .Card_4 .Content_13 .Blogtitleheadingwillgohere_4 {
+	position: relative;
+	flex: none;
+	margin-bottom: 8px;
+	height: 34px;
+	align-self: stretch;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 24px;
+	font-weight: 700;
+	line-height: 33.599998474121094px;
+}
+.Blog5_Blog5 .Content_1 .Content_5 .Content_6 .Row_1 .Card_4 .Content_13 .LoremipsumdolorsitametconsecteturadipiscingelitSuspendissevariusenimineros_4 {
+	position: relative;
+	flex: none;
+	margin-bottom: 8px;
+	height: 48px;
+	align-self: stretch;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 400;
+	line-height: 24px;
+}
+.Blog5_Blog5 .Content_1 .Content_5 .Content_6 .Row_1 .Card_4 .Avatar_4 {
+	position: relative;
+	flex: none;
+	margin-bottom: 24px;
+	height: 48px;
+	align-self: stretch;
+	display: flex;
+	box-sizing: border-box;
+	align-items: center;
+}
+.Blog5_Blog5 .Content_1 .Content_5 .Content_6 .Row_1 .Card_4 .Avatar_4 .PlaceholderImage_9 {
+	position: relative;
+	flex: none;
+	margin-right: 16px;
+	width: 48px;
+	height: 48px;
+	object-fit: cover;
+	overflow: hidden;
+}
+.Blog5_Blog5 .Content_1 .Content_5 .Content_6 .Row_1 .Card_4 .Avatar_4 .Content_14 {
+	position: relative;
+	flex: none;
+	margin-right: 16px;
+	width: 352px;
+	height: 48px;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+}
+.Blog5_Blog5 .Content_1 .Content_5 .Content_6 .Row_1 .Card_4 .Avatar_4 .Content_14 .Fullname_4 {
+	position: relative;
+	flex: none;
+	margin-bottom: NaNpx;
+	height: 21px;
+	align-self: stretch;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 14px;
+	font-weight: 600;
+	line-height: 21px;
+}
+.Blog5_Blog5 .Content_1 .Content_5 .Content_6 .Row_1 .Card_4 .Avatar_4 .Content_14 .Time_4 {
+	position: relative;
+	flex: none;
+	margin-bottom: NaNpx;
+	height: 27px;
+	align-self: stretch;
+	display: flex;
+	box-sizing: border-box;
+	align-items: center;
+}
+.Blog5_Blog5 .Content_1 .Content_5 .Content_6 .Row_1 .Card_4 .Avatar_4 .Content_14 .Time_4 ._11Jan2022_4 {
+	position: relative;
+	flex: none;
+	margin-right: 8px;
+	width: 76px;
+	height: 21px;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 14px;
+	font-weight: 400;
+	line-height: 21px;
+}
+.Blog5_Blog5 .Content_1 .Content_5 .Content_6 .Row_1 .Card_4 .Avatar_4 .Content_14 .Time_4 .__4 {
+	position: relative;
+	flex: none;
+	margin-right: 8px;
+	width: 8px;
+	height: 27px;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 18px;
+	font-weight: 400;
+	line-height: 27px;
+}
+.Blog5_Blog5 .Content_1 .Content_5 .Content_6 .Row_1 .Card_4 .Avatar_4 .Content_14 .Time_4 ._5minread_4 {
+	position: relative;
+	flex: none;
+	margin-right: 8px;
+	width: 76px;
+	height: 21px;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 14px;
+	font-weight: 400;
+	line-height: 21px;
+}
+.Blog5_Blog5 .Content_1 .Content_5 .Content_6 .Row_1 .Card_5 {
+	position: relative;
+	flex: none;
+	margin-right: 32px;
+	width: 416px;
+	height: 515px;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+}
+.Blog5_Blog5 .Content_1 .Content_5 .Content_6 .Row_1 .Card_5 .PlaceholderImage_10 {
+	position: relative;
+	flex: none;
+	margin-bottom: 24px;
+	height: 300px;
+	align-self: stretch;
+	object-fit: cover;
+	overflow: hidden;
+}
+.Blog5_Blog5 .Content_1 .Content_5 .Content_6 .Row_1 .Card_5 .Content_15 {
+	position: relative;
+	flex: none;
+	margin-bottom: 24px;
+	height: 119px;
+	align-self: stretch;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+}
+.Blog5_Blog5 .Content_1 .Content_5 .Content_6 .Row_1 .Card_5 .Content_15 .Category_5 {
+	position: relative;
+	flex: none;
+	margin-bottom: 8px;
+	height: 21px;
+	align-self: stretch;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 14px;
+	font-weight: 600;
+	line-height: 21px;
+}
+.Blog5_Blog5 .Content_1 .Content_5 .Content_6 .Row_1 .Card_5 .Content_15 .Blogtitleheadingwillgohere_5 {
+	position: relative;
+	flex: none;
+	margin-bottom: 8px;
+	height: 34px;
+	align-self: stretch;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 24px;
+	font-weight: 700;
+	line-height: 33.599998474121094px;
+}
+.Blog5_Blog5 .Content_1 .Content_5 .Content_6 .Row_1 .Card_5 .Content_15 .LoremipsumdolorsitametconsecteturadipiscingelitSuspendissevariusenimineros_5 {
+	position: relative;
+	flex: none;
+	margin-bottom: 8px;
+	height: 48px;
+	align-self: stretch;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 400;
+	line-height: 24px;
+}
+.Blog5_Blog5 .Content_1 .Content_5 .Content_6 .Row_1 .Card_5 .Avatar_5 {
+	position: relative;
+	flex: none;
+	margin-bottom: 24px;
+	height: 48px;
+	align-self: stretch;
+	display: flex;
+	box-sizing: border-box;
+	align-items: center;
+}
+.Blog5_Blog5 .Content_1 .Content_5 .Content_6 .Row_1 .Card_5 .Avatar_5 .PlaceholderImage_11 {
+	position: relative;
+	flex: none;
+	margin-right: 16px;
+	width: 48px;
+	height: 48px;
+	object-fit: cover;
+	overflow: hidden;
+}
+.Blog5_Blog5 .Content_1 .Content_5 .Content_6 .Row_1 .Card_5 .Avatar_5 .Content_16 {
+	position: relative;
+	flex: none;
+	margin-right: 16px;
+	width: 352px;
+	height: 48px;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+}
+.Blog5_Blog5 .Content_1 .Content_5 .Content_6 .Row_1 .Card_5 .Avatar_5 .Content_16 .Fullname_5 {
+	position: relative;
+	flex: none;
+	margin-bottom: NaNpx;
+	height: 21px;
+	align-self: stretch;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 14px;
+	font-weight: 600;
+	line-height: 21px;
+}
+.Blog5_Blog5 .Content_1 .Content_5 .Content_6 .Row_1 .Card_5 .Avatar_5 .Content_16 .Time_5 {
+	position: relative;
+	flex: none;
+	margin-bottom: NaNpx;
+	height: 27px;
+	align-self: stretch;
+	display: flex;
+	box-sizing: border-box;
+	align-items: center;
+}
+.Blog5_Blog5 .Content_1 .Content_5 .Content_6 .Row_1 .Card_5 .Avatar_5 .Content_16 .Time_5 ._11Jan2022_5 {
+	position: relative;
+	flex: none;
+	margin-right: 8px;
+	width: 76px;
+	height: 21px;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 14px;
+	font-weight: 400;
+	line-height: 21px;
+}
+.Blog5_Blog5 .Content_1 .Content_5 .Content_6 .Row_1 .Card_5 .Avatar_5 .Content_16 .Time_5 .__5 {
+	position: relative;
+	flex: none;
+	margin-right: 8px;
+	width: 8px;
+	height: 27px;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 18px;
+	font-weight: 400;
+	line-height: 27px;
+}
+.Blog5_Blog5 .Content_1 .Content_5 .Content_6 .Row_1 .Card_5 .Avatar_5 .Content_16 .Time_5 ._5minread_5 {
+	position: relative;
+	flex: none;
+	margin-right: 8px;
+	width: 76px;
+	height: 21px;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 14px;
+	font-weight: 400;
+	line-height: 21px;
+}
+.Blog5_Blog5 .Content_1 .Content_5 .Content_6 .Row_1 .Card_6 {
+	position: relative;
+	flex: none;
+	margin-right: 32px;
+	width: 416px;
+	height: 515px;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+}
+.Blog5_Blog5 .Content_1 .Content_5 .Content_6 .Row_1 .Card_6 .PlaceholderImage_12 {
+	position: relative;
+	flex: none;
+	margin-bottom: 24px;
+	height: 300px;
+	align-self: stretch;
+	object-fit: cover;
+	overflow: hidden;
+}
+.Blog5_Blog5 .Content_1 .Content_5 .Content_6 .Row_1 .Card_6 .Content_17 {
+	position: relative;
+	flex: none;
+	margin-bottom: 24px;
+	height: 119px;
+	align-self: stretch;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+}
+.Blog5_Blog5 .Content_1 .Content_5 .Content_6 .Row_1 .Card_6 .Content_17 .Category_6 {
+	position: relative;
+	flex: none;
+	margin-bottom: 8px;
+	height: 21px;
+	align-self: stretch;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 14px;
+	font-weight: 600;
+	line-height: 21px;
+}
+.Blog5_Blog5 .Content_1 .Content_5 .Content_6 .Row_1 .Card_6 .Content_17 .Blogtitleheadingwillgohere_6 {
+	position: relative;
+	flex: none;
+	margin-bottom: 8px;
+	height: 34px;
+	align-self: stretch;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 24px;
+	font-weight: 700;
+	line-height: 33.599998474121094px;
+}
+.Blog5_Blog5 .Content_1 .Content_5 .Content_6 .Row_1 .Card_6 .Content_17 .LoremipsumdolorsitametconsecteturadipiscingelitSuspendissevariusenimineros_6 {
+	position: relative;
+	flex: none;
+	margin-bottom: 8px;
+	height: 48px;
+	align-self: stretch;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 400;
+	line-height: 24px;
+}
+.Blog5_Blog5 .Content_1 .Content_5 .Content_6 .Row_1 .Card_6 .Avatar_6 {
+	position: relative;
+	flex: none;
+	margin-bottom: 24px;
+	height: 48px;
+	align-self: stretch;
+	display: flex;
+	box-sizing: border-box;
+	align-items: center;
+}
+.Blog5_Blog5 .Content_1 .Content_5 .Content_6 .Row_1 .Card_6 .Avatar_6 .PlaceholderImage_13 {
+	position: relative;
+	flex: none;
+	margin-right: 16px;
+	width: 48px;
+	height: 48px;
+	object-fit: cover;
+	overflow: hidden;
+}
+.Blog5_Blog5 .Content_1 .Content_5 .Content_6 .Row_1 .Card_6 .Avatar_6 .Content_18 {
+	position: relative;
+	flex: none;
+	margin-right: 16px;
+	width: 352px;
+	height: 48px;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+}
+.Blog5_Blog5 .Content_1 .Content_5 .Content_6 .Row_1 .Card_6 .Avatar_6 .Content_18 .Fullname_6 {
+	position: relative;
+	flex: none;
+	margin-bottom: NaNpx;
+	height: 21px;
+	align-self: stretch;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 14px;
+	font-weight: 600;
+	line-height: 21px;
+}
+.Blog5_Blog5 .Content_1 .Content_5 .Content_6 .Row_1 .Card_6 .Avatar_6 .Content_18 .Time_6 {
+	position: relative;
+	flex: none;
+	margin-bottom: NaNpx;
+	height: 27px;
+	align-self: stretch;
+	display: flex;
+	box-sizing: border-box;
+	align-items: center;
+}
+.Blog5_Blog5 .Content_1 .Content_5 .Content_6 .Row_1 .Card_6 .Avatar_6 .Content_18 .Time_6 ._11Jan2022_6 {
+	position: relative;
+	flex: none;
+	margin-right: 8px;
+	width: 76px;
+	height: 21px;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 14px;
+	font-weight: 400;
+	line-height: 21px;
+}
+.Blog5_Blog5 .Content_1 .Content_5 .Content_6 .Row_1 .Card_6 .Avatar_6 .Content_18 .Time_6 .__6 {
+	position: relative;
+	flex: none;
+	margin-right: 8px;
+	width: 8px;
+	height: 27px;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 18px;
+	font-weight: 400;
+	line-height: 27px;
+}
+.Blog5_Blog5 .Content_1 .Content_5 .Content_6 .Row_1 .Card_6 .Avatar_6 .Content_18 .Time_6 ._5minread_6 {
+	position: relative;
+	flex: none;
+	margin-right: 8px;
+	width: 76px;
+	height: 21px;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 14px;
+	font-weight: 400;
+	line-height: 21px;
+}

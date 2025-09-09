@@ -1,0 +1,1034 @@
+
+.Team5_Team5 {
+	position: relative;
+	left: 0px;
+	top: 0px;
+	margin: auto;
+	width: 100%;
+	height: 100vh;
+	overflow: auto;
+	display: flex;
+	flex-direction: column;
+	padding-top: 112px;
+	padding-right: 64px;
+	padding-bottom: 112px;
+	padding-left: 64px;
+	box-sizing: border-box;
+	align-items: center;
+	background: rgba(249,248,244,1.00);
+}
+.Team5_Team5 .SectionTitle {
+	position: relative;
+	flex: none;
+	margin-bottom: 80px;
+	width: 768px;
+	height: 149px;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+	align-items: center;
+}
+.Team5_Team5 .SectionTitle .Tagline {
+	position: relative;
+	flex: none;
+	margin-bottom: 16px;
+	width: 61px;
+	height: 24px;
+	display: flex;
+	justify-content: center;
+	text-align: center;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 600;
+	line-height: 24px;
+}
+.Team5_Team5 .SectionTitle .Content {
+	position: relative;
+	flex: none;
+	margin-bottom: 16px;
+	height: 109px;
+	align-self: stretch;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+	align-items: center;
+}
+.Team5_Team5 .SectionTitle .Content .Ourteam {
+	position: relative;
+	flex: none;
+	margin-bottom: 24px;
+	height: 58px;
+	align-self: stretch;
+	display: flex;
+	justify-content: center;
+	text-align: center;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 48px;
+	font-weight: 700;
+	line-height: 57.60000228881836px;
+}
+.Team5_Team5 .SectionTitle .Content .Loremipsumdolorsitametconsecteturadipiscingelit {
+	position: relative;
+	flex: none;
+	margin-bottom: 24px;
+	height: 27px;
+	align-self: stretch;
+	display: flex;
+	justify-content: center;
+	text-align: center;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 18px;
+	font-weight: 400;
+	line-height: 27px;
+}
+.Team5_Team5 .Content_1 {
+	position: relative;
+	flex: none;
+	margin-bottom: 80px;
+	width: 1280px;
+	height: 911px;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+	align-items: center;
+}
+.Team5_Team5 .Content_1 .Content_2 {
+	position: relative;
+	flex: none;
+	margin-bottom: 96px;
+	height: 658px;
+	align-self: stretch;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+}
+.Team5_Team5 .Content_1 .Content_2 .Row {
+	position: relative;
+	flex: none;
+	margin-bottom: 64px;
+	height: 297px;
+	align-self: stretch;
+	display: flex;
+	box-sizing: border-box;
+}
+.Team5_Team5 .Content_1 .Content_2 .Row .Card {
+	position: relative;
+	flex: none;
+	margin-right: 48px;
+	width: 394.6666564941406px;
+	height: 297px;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+	align-items: center;
+}
+.Team5_Team5 .Content_1 .Content_2 .Row .Card .PlaceholderImage {
+	position: relative;
+	flex: none;
+	margin-bottom: 24px;
+	width: 80px;
+	height: 80px;
+	object-fit: cover;
+	overflow: hidden;
+}
+.Team5_Team5 .Content_1 .Content_2 .Row .Card .Content_3 {
+	position: relative;
+	flex: none;
+	margin-bottom: 24px;
+	height: 145px;
+	align-self: stretch;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+	align-items: center;
+}
+.Team5_Team5 .Content_1 .Content_2 .Row .Card .Content_3 .Title {
+	position: relative;
+	flex: none;
+	margin-bottom: 16px;
+	height: 57px;
+	align-self: stretch;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+	align-items: center;
+}
+.Team5_Team5 .Content_1 .Content_2 .Row .Card .Content_3 .Title .Fullname {
+	position: relative;
+	flex: none;
+	margin-bottom: NaNpx;
+	height: 30px;
+	align-self: stretch;
+	display: flex;
+	justify-content: center;
+	text-align: center;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 20px;
+	font-weight: 600;
+	line-height: 30px;
+}
+.Team5_Team5 .Content_1 .Content_2 .Row .Card .Content_3 .Title .Jobtitle {
+	position: relative;
+	flex: none;
+	margin-bottom: NaNpx;
+	height: 27px;
+	align-self: stretch;
+	display: flex;
+	justify-content: center;
+	text-align: center;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 18px;
+	font-weight: 400;
+	line-height: 27px;
+}
+.Team5_Team5 .Content_1 .Content_2 .Row .Card .Content_3 .LoremipsumdolorsitametconsecteturadipiscingelitSuspendissevariusenimineroselementumtristique {
+	position: relative;
+	flex: none;
+	margin-bottom: 16px;
+	height: 72px;
+	align-self: stretch;
+	display: flex;
+	justify-content: center;
+	text-align: center;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 400;
+	line-height: 24px;
+}
+.Team5_Team5 .Content_1 .Content_2 .Row .Card .SocialIcons {
+	position: relative;
+	flex: none;
+	margin-bottom: 24px;
+	width: 100px;
+	height: 24px;
+	display: flex;
+	box-sizing: border-box;
+}
+.Team5_Team5 .Content_1 .Content_2 .Row .Card .SocialIcons .IconLinkedIn {
+	position: relative;
+	flex: none;
+	margin-right: 14px;
+	width: 24px;
+	height: 24px;
+}
+.Team5_Team5 .Content_1 .Content_2 .Row .Card .SocialIcons .IconLinkedIn .Vector {
+	position: absolute;
+	left: 3px;
+	top: 3px;
+	width: 75%;
+	height: 75%;
+}
+.Team5_Team5 .Content_1 .Content_2 .Row .Card .SocialIcons .IconTwitter {
+	position: relative;
+	flex: none;
+	margin-right: 14px;
+	width: 24px;
+	height: 24px;
+}
+.Team5_Team5 .Content_1 .Content_2 .Row .Card .SocialIcons .IconTwitter .Vector_1 {
+	position: absolute;
+	left: 2.9990234375px;
+	top: 4.5px;
+	width: 74.99996821085611%;
+	height: 63.74988158543905%;
+}
+.Team5_Team5 .Content_1 .Content_2 .Row .Card .SocialIcons .IconDribble {
+	position: relative;
+	flex: none;
+	margin-right: 14px;
+	width: 24px;
+	height: 24px;
+}
+.Team5_Team5 .Content_1 .Content_2 .Row .Card .SocialIcons .IconDribble .Vector_2 {
+	position: absolute;
+	left: 3px;
+	top: 3px;
+	width: 75%;
+	height: 75%;
+}
+.Team5_Team5 .Content_1 .Content_2 .Row .Card_1 {
+	position: relative;
+	flex: none;
+	margin-right: 48px;
+	width: 394.6666564941406px;
+	height: 297px;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+	align-items: center;
+}
+.Team5_Team5 .Content_1 .Content_2 .Row .Card_1 .PlaceholderImage_1 {
+	position: relative;
+	flex: none;
+	margin-bottom: 24px;
+	width: 80px;
+	height: 80px;
+	object-fit: cover;
+	overflow: hidden;
+}
+.Team5_Team5 .Content_1 .Content_2 .Row .Card_1 .Content_4 {
+	position: relative;
+	flex: none;
+	margin-bottom: 24px;
+	height: 145px;
+	align-self: stretch;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+	align-items: center;
+}
+.Team5_Team5 .Content_1 .Content_2 .Row .Card_1 .Content_4 .Title_1 {
+	position: relative;
+	flex: none;
+	margin-bottom: 16px;
+	height: 57px;
+	align-self: stretch;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+	align-items: center;
+}
+.Team5_Team5 .Content_1 .Content_2 .Row .Card_1 .Content_4 .Title_1 .Fullname_1 {
+	position: relative;
+	flex: none;
+	margin-bottom: NaNpx;
+	height: 30px;
+	align-self: stretch;
+	display: flex;
+	justify-content: center;
+	text-align: center;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 20px;
+	font-weight: 600;
+	line-height: 30px;
+}
+.Team5_Team5 .Content_1 .Content_2 .Row .Card_1 .Content_4 .Title_1 .Jobtitle_1 {
+	position: relative;
+	flex: none;
+	margin-bottom: NaNpx;
+	height: 27px;
+	align-self: stretch;
+	display: flex;
+	justify-content: center;
+	text-align: center;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 18px;
+	font-weight: 400;
+	line-height: 27px;
+}
+.Team5_Team5 .Content_1 .Content_2 .Row .Card_1 .Content_4 .LoremipsumdolorsitametconsecteturadipiscingelitSuspendissevariusenimineroselementumtristique_1 {
+	position: relative;
+	flex: none;
+	margin-bottom: 16px;
+	height: 72px;
+	align-self: stretch;
+	display: flex;
+	justify-content: center;
+	text-align: center;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 400;
+	line-height: 24px;
+}
+.Team5_Team5 .Content_1 .Content_2 .Row .Card_1 .SocialIcons_1 {
+	position: relative;
+	flex: none;
+	margin-bottom: 24px;
+	width: 100px;
+	height: 24px;
+	display: flex;
+	box-sizing: border-box;
+}
+.Team5_Team5 .Content_1 .Content_2 .Row .Card_1 .SocialIcons_1 .IconLinkedIn_1 {
+	position: relative;
+	flex: none;
+	margin-right: 14px;
+	width: 24px;
+	height: 24px;
+}
+.Team5_Team5 .Content_1 .Content_2 .Row .Card_1 .SocialIcons_1 .IconLinkedIn_1 .Vector_3 {
+	position: absolute;
+	left: 3px;
+	top: 3px;
+	width: 75%;
+	height: 75%;
+}
+.Team5_Team5 .Content_1 .Content_2 .Row .Card_1 .SocialIcons_1 .IconTwitter_1 {
+	position: relative;
+	flex: none;
+	margin-right: 14px;
+	width: 24px;
+	height: 24px;
+}
+.Team5_Team5 .Content_1 .Content_2 .Row .Card_1 .SocialIcons_1 .IconTwitter_1 .Vector_4 {
+	position: absolute;
+	left: 2.9990234375px;
+	top: 4.5px;
+	width: 74.99996821085611%;
+	height: 63.74988158543905%;
+}
+.Team5_Team5 .Content_1 .Content_2 .Row .Card_1 .SocialIcons_1 .IconDribble_1 {
+	position: relative;
+	flex: none;
+	margin-right: 14px;
+	width: 24px;
+	height: 24px;
+}
+.Team5_Team5 .Content_1 .Content_2 .Row .Card_1 .SocialIcons_1 .IconDribble_1 .Vector_5 {
+	position: absolute;
+	left: 3px;
+	top: 3px;
+	width: 75%;
+	height: 75%;
+}
+.Team5_Team5 .Content_1 .Content_2 .Row .Card_2 {
+	position: relative;
+	flex: none;
+	margin-right: 48px;
+	width: 394.6666564941406px;
+	height: 297px;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+	align-items: center;
+}
+.Team5_Team5 .Content_1 .Content_2 .Row .Card_2 .PlaceholderImage_2 {
+	position: relative;
+	flex: none;
+	margin-bottom: 24px;
+	width: 80px;
+	height: 80px;
+	object-fit: cover;
+	overflow: hidden;
+}
+.Team5_Team5 .Content_1 .Content_2 .Row .Card_2 .Content_5 {
+	position: relative;
+	flex: none;
+	margin-bottom: 24px;
+	height: 145px;
+	align-self: stretch;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+	align-items: center;
+}
+.Team5_Team5 .Content_1 .Content_2 .Row .Card_2 .Content_5 .Title_2 {
+	position: relative;
+	flex: none;
+	margin-bottom: 16px;
+	height: 57px;
+	align-self: stretch;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+	align-items: center;
+}
+.Team5_Team5 .Content_1 .Content_2 .Row .Card_2 .Content_5 .Title_2 .Fullname_2 {
+	position: relative;
+	flex: none;
+	margin-bottom: NaNpx;
+	height: 30px;
+	align-self: stretch;
+	display: flex;
+	justify-content: center;
+	text-align: center;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 20px;
+	font-weight: 600;
+	line-height: 30px;
+}
+.Team5_Team5 .Content_1 .Content_2 .Row .Card_2 .Content_5 .Title_2 .Jobtitle_2 {
+	position: relative;
+	flex: none;
+	margin-bottom: NaNpx;
+	height: 27px;
+	align-self: stretch;
+	display: flex;
+	justify-content: center;
+	text-align: center;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 18px;
+	font-weight: 400;
+	line-height: 27px;
+}
+.Team5_Team5 .Content_1 .Content_2 .Row .Card_2 .Content_5 .LoremipsumdolorsitametconsecteturadipiscingelitSuspendissevariusenimineroselementumtristique_2 {
+	position: relative;
+	flex: none;
+	margin-bottom: 16px;
+	height: 72px;
+	align-self: stretch;
+	display: flex;
+	justify-content: center;
+	text-align: center;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 400;
+	line-height: 24px;
+}
+.Team5_Team5 .Content_1 .Content_2 .Row .Card_2 .SocialIcons_2 {
+	position: relative;
+	flex: none;
+	margin-bottom: 24px;
+	width: 100px;
+	height: 24px;
+	display: flex;
+	box-sizing: border-box;
+}
+.Team5_Team5 .Content_1 .Content_2 .Row .Card_2 .SocialIcons_2 .IconLinkedIn_2 {
+	position: relative;
+	flex: none;
+	margin-right: 14px;
+	width: 24px;
+	height: 24px;
+}
+.Team5_Team5 .Content_1 .Content_2 .Row .Card_2 .SocialIcons_2 .IconLinkedIn_2 .Vector_6 {
+	position: absolute;
+	left: 3px;
+	top: 3px;
+	width: 75%;
+	height: 75%;
+}
+.Team5_Team5 .Content_1 .Content_2 .Row .Card_2 .SocialIcons_2 .IconTwitter_2 {
+	position: relative;
+	flex: none;
+	margin-right: 14px;
+	width: 24px;
+	height: 24px;
+}
+.Team5_Team5 .Content_1 .Content_2 .Row .Card_2 .SocialIcons_2 .IconTwitter_2 .Vector_7 {
+	position: absolute;
+	left: 2.9990234375px;
+	top: 4.5px;
+	width: 74.99996821085611%;
+	height: 63.74988158543905%;
+}
+.Team5_Team5 .Content_1 .Content_2 .Row .Card_2 .SocialIcons_2 .IconDribble_2 {
+	position: relative;
+	flex: none;
+	margin-right: 14px;
+	width: 24px;
+	height: 24px;
+}
+.Team5_Team5 .Content_1 .Content_2 .Row .Card_2 .SocialIcons_2 .IconDribble_2 .Vector_8 {
+	position: absolute;
+	left: 3px;
+	top: 3px;
+	width: 75%;
+	height: 75%;
+}
+.Team5_Team5 .Content_1 .Content_2 .Row_1 {
+	position: relative;
+	flex: none;
+	margin-bottom: 64px;
+	height: 297px;
+	align-self: stretch;
+	display: flex;
+	box-sizing: border-box;
+}
+.Team5_Team5 .Content_1 .Content_2 .Row_1 .Card_3 {
+	position: relative;
+	flex: none;
+	margin-right: 48px;
+	width: 394.6666564941406px;
+	height: 297px;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+	align-items: center;
+}
+.Team5_Team5 .Content_1 .Content_2 .Row_1 .Card_3 .PlaceholderImage_3 {
+	position: relative;
+	flex: none;
+	margin-bottom: 24px;
+	width: 80px;
+	height: 80px;
+	object-fit: cover;
+	overflow: hidden;
+}
+.Team5_Team5 .Content_1 .Content_2 .Row_1 .Card_3 .Content_6 {
+	position: relative;
+	flex: none;
+	margin-bottom: 24px;
+	height: 145px;
+	align-self: stretch;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+	align-items: center;
+}
+.Team5_Team5 .Content_1 .Content_2 .Row_1 .Card_3 .Content_6 .Title_3 {
+	position: relative;
+	flex: none;
+	margin-bottom: 16px;
+	height: 57px;
+	align-self: stretch;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+	align-items: center;
+}
+.Team5_Team5 .Content_1 .Content_2 .Row_1 .Card_3 .Content_6 .Title_3 .Fullname_3 {
+	position: relative;
+	flex: none;
+	margin-bottom: NaNpx;
+	height: 30px;
+	align-self: stretch;
+	display: flex;
+	justify-content: center;
+	text-align: center;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 20px;
+	font-weight: 600;
+	line-height: 30px;
+}
+.Team5_Team5 .Content_1 .Content_2 .Row_1 .Card_3 .Content_6 .Title_3 .Jobtitle_3 {
+	position: relative;
+	flex: none;
+	margin-bottom: NaNpx;
+	height: 27px;
+	align-self: stretch;
+	display: flex;
+	justify-content: center;
+	text-align: center;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 18px;
+	font-weight: 400;
+	line-height: 27px;
+}
+.Team5_Team5 .Content_1 .Content_2 .Row_1 .Card_3 .Content_6 .LoremipsumdolorsitametconsecteturadipiscingelitSuspendissevariusenimineroselementumtristique_3 {
+	position: relative;
+	flex: none;
+	margin-bottom: 16px;
+	height: 72px;
+	align-self: stretch;
+	display: flex;
+	justify-content: center;
+	text-align: center;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 400;
+	line-height: 24px;
+}
+.Team5_Team5 .Content_1 .Content_2 .Row_1 .Card_3 .SocialIcons_3 {
+	position: relative;
+	flex: none;
+	margin-bottom: 24px;
+	width: 100px;
+	height: 24px;
+	display: flex;
+	box-sizing: border-box;
+}
+.Team5_Team5 .Content_1 .Content_2 .Row_1 .Card_3 .SocialIcons_3 .IconLinkedIn_3 {
+	position: relative;
+	flex: none;
+	margin-right: 14px;
+	width: 24px;
+	height: 24px;
+}
+.Team5_Team5 .Content_1 .Content_2 .Row_1 .Card_3 .SocialIcons_3 .IconLinkedIn_3 .Vector_9 {
+	position: absolute;
+	left: 3px;
+	top: 3px;
+	width: 75%;
+	height: 75%;
+}
+.Team5_Team5 .Content_1 .Content_2 .Row_1 .Card_3 .SocialIcons_3 .IconTwitter_3 {
+	position: relative;
+	flex: none;
+	margin-right: 14px;
+	width: 24px;
+	height: 24px;
+}
+.Team5_Team5 .Content_1 .Content_2 .Row_1 .Card_3 .SocialIcons_3 .IconTwitter_3 .Vector_10 {
+	position: absolute;
+	left: 2.9990234375px;
+	top: 4.5px;
+	width: 74.99996821085611%;
+	height: 63.74988158543905%;
+}
+.Team5_Team5 .Content_1 .Content_2 .Row_1 .Card_3 .SocialIcons_3 .IconDribble_3 {
+	position: relative;
+	flex: none;
+	margin-right: 14px;
+	width: 24px;
+	height: 24px;
+}
+.Team5_Team5 .Content_1 .Content_2 .Row_1 .Card_3 .SocialIcons_3 .IconDribble_3 .Vector_11 {
+	position: absolute;
+	left: 3px;
+	top: 3px;
+	width: 75%;
+	height: 75%;
+}
+.Team5_Team5 .Content_1 .Content_2 .Row_1 .Card_4 {
+	position: relative;
+	flex: none;
+	margin-right: 48px;
+	width: 394.6666564941406px;
+	height: 297px;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+	align-items: center;
+}
+.Team5_Team5 .Content_1 .Content_2 .Row_1 .Card_4 .PlaceholderImage_4 {
+	position: relative;
+	flex: none;
+	margin-bottom: 24px;
+	width: 80px;
+	height: 80px;
+	object-fit: cover;
+	overflow: hidden;
+}
+.Team5_Team5 .Content_1 .Content_2 .Row_1 .Card_4 .Content_7 {
+	position: relative;
+	flex: none;
+	margin-bottom: 24px;
+	height: 145px;
+	align-self: stretch;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+	align-items: center;
+}
+.Team5_Team5 .Content_1 .Content_2 .Row_1 .Card_4 .Content_7 .Title_4 {
+	position: relative;
+	flex: none;
+	margin-bottom: 16px;
+	height: 57px;
+	align-self: stretch;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+	align-items: center;
+}
+.Team5_Team5 .Content_1 .Content_2 .Row_1 .Card_4 .Content_7 .Title_4 .Fullname_4 {
+	position: relative;
+	flex: none;
+	margin-bottom: NaNpx;
+	height: 30px;
+	align-self: stretch;
+	display: flex;
+	justify-content: center;
+	text-align: center;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 20px;
+	font-weight: 600;
+	line-height: 30px;
+}
+.Team5_Team5 .Content_1 .Content_2 .Row_1 .Card_4 .Content_7 .Title_4 .Jobtitle_4 {
+	position: relative;
+	flex: none;
+	margin-bottom: NaNpx;
+	height: 27px;
+	align-self: stretch;
+	display: flex;
+	justify-content: center;
+	text-align: center;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 18px;
+	font-weight: 400;
+	line-height: 27px;
+}
+.Team5_Team5 .Content_1 .Content_2 .Row_1 .Card_4 .Content_7 .LoremipsumdolorsitametconsecteturadipiscingelitSuspendissevariusenimineroselementumtristique_4 {
+	position: relative;
+	flex: none;
+	margin-bottom: 16px;
+	height: 72px;
+	align-self: stretch;
+	display: flex;
+	justify-content: center;
+	text-align: center;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 400;
+	line-height: 24px;
+}
+.Team5_Team5 .Content_1 .Content_2 .Row_1 .Card_4 .SocialIcons_4 {
+	position: relative;
+	flex: none;
+	margin-bottom: 24px;
+	width: 100px;
+	height: 24px;
+	display: flex;
+	box-sizing: border-box;
+}
+.Team5_Team5 .Content_1 .Content_2 .Row_1 .Card_4 .SocialIcons_4 .IconLinkedIn_4 {
+	position: relative;
+	flex: none;
+	margin-right: 14px;
+	width: 24px;
+	height: 24px;
+}
+.Team5_Team5 .Content_1 .Content_2 .Row_1 .Card_4 .SocialIcons_4 .IconLinkedIn_4 .Vector_12 {
+	position: absolute;
+	left: 3px;
+	top: 3px;
+	width: 75%;
+	height: 75%;
+}
+.Team5_Team5 .Content_1 .Content_2 .Row_1 .Card_4 .SocialIcons_4 .IconTwitter_4 {
+	position: relative;
+	flex: none;
+	margin-right: 14px;
+	width: 24px;
+	height: 24px;
+}
+.Team5_Team5 .Content_1 .Content_2 .Row_1 .Card_4 .SocialIcons_4 .IconTwitter_4 .Vector_13 {
+	position: absolute;
+	left: 2.9990234375px;
+	top: 4.5px;
+	width: 74.99996821085611%;
+	height: 63.74988158543905%;
+}
+.Team5_Team5 .Content_1 .Content_2 .Row_1 .Card_4 .SocialIcons_4 .IconDribble_4 {
+	position: relative;
+	flex: none;
+	margin-right: 14px;
+	width: 24px;
+	height: 24px;
+}
+.Team5_Team5 .Content_1 .Content_2 .Row_1 .Card_4 .SocialIcons_4 .IconDribble_4 .Vector_14 {
+	position: absolute;
+	left: 3px;
+	top: 3px;
+	width: 75%;
+	height: 75%;
+}
+.Team5_Team5 .Content_1 .Content_2 .Row_1 .Card_5 {
+	position: relative;
+	flex: none;
+	margin-right: 48px;
+	width: 394.6666564941406px;
+	height: 297px;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+	align-items: center;
+}
+.Team5_Team5 .Content_1 .Content_2 .Row_1 .Card_5 .PlaceholderImage_5 {
+	position: relative;
+	flex: none;
+	margin-bottom: 24px;
+	width: 80px;
+	height: 80px;
+	object-fit: cover;
+	overflow: hidden;
+}
+.Team5_Team5 .Content_1 .Content_2 .Row_1 .Card_5 .Content_8 {
+	position: relative;
+	flex: none;
+	margin-bottom: 24px;
+	height: 145px;
+	align-self: stretch;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+	align-items: center;
+}
+.Team5_Team5 .Content_1 .Content_2 .Row_1 .Card_5 .Content_8 .Title_5 {
+	position: relative;
+	flex: none;
+	margin-bottom: 16px;
+	height: 57px;
+	align-self: stretch;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+	align-items: center;
+}
+.Team5_Team5 .Content_1 .Content_2 .Row_1 .Card_5 .Content_8 .Title_5 .Fullname_5 {
+	position: relative;
+	flex: none;
+	margin-bottom: NaNpx;
+	height: 30px;
+	align-self: stretch;
+	display: flex;
+	justify-content: center;
+	text-align: center;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 20px;
+	font-weight: 600;
+	line-height: 30px;
+}
+.Team5_Team5 .Content_1 .Content_2 .Row_1 .Card_5 .Content_8 .Title_5 .Jobtitle_5 {
+	position: relative;
+	flex: none;
+	margin-bottom: NaNpx;
+	height: 27px;
+	align-self: stretch;
+	display: flex;
+	justify-content: center;
+	text-align: center;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 18px;
+	font-weight: 400;
+	line-height: 27px;
+}
+.Team5_Team5 .Content_1 .Content_2 .Row_1 .Card_5 .Content_8 .LoremipsumdolorsitametconsecteturadipiscingelitSuspendissevariusenimineroselementumtristique_5 {
+	position: relative;
+	flex: none;
+	margin-bottom: 16px;
+	height: 72px;
+	align-self: stretch;
+	display: flex;
+	justify-content: center;
+	text-align: center;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 400;
+	line-height: 24px;
+}
+.Team5_Team5 .Content_1 .Content_2 .Row_1 .Card_5 .SocialIcons_5 {
+	position: relative;
+	flex: none;
+	margin-bottom: 24px;
+	width: 100px;
+	height: 24px;
+	display: flex;
+	box-sizing: border-box;
+}
+.Team5_Team5 .Content_1 .Content_2 .Row_1 .Card_5 .SocialIcons_5 .IconLinkedIn_5 {
+	position: relative;
+	flex: none;
+	margin-right: 14px;
+	width: 24px;
+	height: 24px;
+}
+.Team5_Team5 .Content_1 .Content_2 .Row_1 .Card_5 .SocialIcons_5 .IconLinkedIn_5 .Vector_15 {
+	position: absolute;
+	left: 3px;
+	top: 3px;
+	width: 75%;
+	height: 75%;
+}
+.Team5_Team5 .Content_1 .Content_2 .Row_1 .Card_5 .SocialIcons_5 .IconTwitter_5 {
+	position: relative;
+	flex: none;
+	margin-right: 14px;
+	width: 24px;
+	height: 24px;
+}
+.Team5_Team5 .Content_1 .Content_2 .Row_1 .Card_5 .SocialIcons_5 .IconTwitter_5 .Vector_16 {
+	position: absolute;
+	left: 2.9990234375px;
+	top: 4.5px;
+	width: 74.99996821085611%;
+	height: 63.74988158543905%;
+}
+.Team5_Team5 .Content_1 .Content_2 .Row_1 .Card_5 .SocialIcons_5 .IconDribble_5 {
+	position: relative;
+	flex: none;
+	margin-right: 14px;
+	width: 24px;
+	height: 24px;
+}
+.Team5_Team5 .Content_1 .Content_2 .Row_1 .Card_5 .SocialIcons_5 .IconDribble_5 .Vector_17 {
+	position: absolute;
+	left: 3px;
+	top: 3px;
+	width: 75%;
+	height: 75%;
+}
+.Team5_Team5 .Content_1 .Content_9 {
+	position: relative;
+	flex: none;
+	margin-bottom: 96px;
+	width: 768px;
+	height: 157px;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+	align-items: center;
+}
+.Team5_Team5 .Content_1 .Content_9 .Content_10 {
+	position: relative;
+	flex: none;
+	margin-bottom: 24px;
+	width: 768px;
+	height: 85px;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+	align-items: center;
+}
+.Team5_Team5 .Content_1 .Content_9 .Content_10 .Werehiring {
+	position: relative;
+	flex: none;
+	margin-bottom: 16px;
+	height: 42px;
+	align-self: stretch;
+	display: flex;
+	justify-content: center;
+	text-align: center;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 32px;
+	font-weight: 700;
+	line-height: 41.599998474121094px;
+}
+.Team5_Team5 .Content_1 .Content_9 .Content_10 .Loremipsumdolorsitametconsecteturadipiscingelit_1 {
+	position: relative;
+	flex: none;
+	margin-bottom: 16px;
+	height: 27px;
+	align-self: stretch;
+	display: flex;
+	justify-content: center;
+	text-align: center;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 18px;
+	font-weight: 400;
+	line-height: 27px;
+}
+.Team5_Team5 .Content_1 .Content_9 .Button {
+	position: relative;
+	flex: none;
+	margin-bottom: 24px;
+	width: 168px;
+	height: 48px;
+	display: flex;
+	padding-top: 12px;
+	padding-right: 24px;
+	padding-bottom: 12px;
+	padding-left: 24px;
+	box-sizing: border-box;
+	justify-content: center;
+	align-items: center;
+	border-radius: 100px;
+	border: 1px solid rgba(55.25000050663948,55.25000050663948,55.25000050663948,1);
+}
+.Team5_Team5 .Content_1 .Content_9 .Button .Button_1 {
+	position: relative;
+	flex: none;
+	margin-right: 8px;
+	width: 120px;
+	height: 24px;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 400;
+	line-height: 24px;
+}

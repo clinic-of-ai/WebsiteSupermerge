@@ -1,0 +1,711 @@
+
+.Pricing11_Pricing11 {
+	position: relative;
+	left: 0px;
+	top: 0px;
+	margin: auto;
+	width: 100%;
+	height: 100vh;
+	overflow: auto;
+	display: flex;
+	flex-direction: column;
+	padding-top: 112px;
+	padding-right: 64px;
+	padding-bottom: 112px;
+	padding-left: 64px;
+	box-sizing: border-box;
+	align-items: center;
+	background: rgba(249,248,244,1.00);
+}
+.Pricing11_Pricing11 .SectionTitle {
+	position: relative;
+	flex: none;
+	margin-bottom: 80px;
+	width: 768px;
+	height: 149px;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+	align-items: center;
+}
+.Pricing11_Pricing11 .SectionTitle .Tagline {
+	position: relative;
+	flex: none;
+	margin-bottom: 16px;
+	height: 24px;
+	align-self: stretch;
+	display: flex;
+	justify-content: center;
+	text-align: center;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 600;
+	line-height: 24px;
+}
+.Pricing11_Pricing11 .SectionTitle .Content {
+	position: relative;
+	flex: none;
+	margin-bottom: 16px;
+	height: 109px;
+	align-self: stretch;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+	align-items: center;
+}
+.Pricing11_Pricing11 .SectionTitle .Content .Pricingplan {
+	position: relative;
+	flex: none;
+	margin-bottom: 24px;
+	width: 295px;
+	height: 58px;
+	display: flex;
+	justify-content: center;
+	text-align: center;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 48px;
+	font-weight: 700;
+	line-height: 57.60000228881836px;
+}
+.Pricing11_Pricing11 .SectionTitle .Content .Loremipsumdolorsitametconsecteturadipiscingelit {
+	position: relative;
+	flex: none;
+	margin-bottom: 24px;
+	width: 497px;
+	height: 27px;
+	display: flex;
+	justify-content: center;
+	text-align: center;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 18px;
+	font-weight: 400;
+	line-height: 27px;
+}
+.Pricing11_Pricing11 .Content_1 {
+	position: relative;
+	flex: none;
+	margin-bottom: 80px;
+	width: 1024px;
+	height: 663px;
+	display: flex;
+	box-sizing: border-box;
+}
+.Pricing11_Pricing11 .Content_1 .Column {
+	position: relative;
+	flex: none;
+	margin-right: 32px;
+	height: 663px;
+	align-self: stretch;
+	display: flex;
+	flex-direction: column;
+	padding-top: 32px;
+	padding-right: 32px;
+	padding-bottom: 32px;
+	padding-left: 32px;
+	box-sizing: border-box;
+	justify-content: space-between;
+	border: 1px solid rgba(55.25000050663948,55.25000050663948,55.25000050663948,1);
+	box-sizing: border-box;
+}
+.Pricing11_Pricing11 .Content_1 .Column .Content_2 {
+	position: relative;
+	flex: none;
+	height: 439px;
+	align-self: stretch;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+	align-items: flex-end;
+}
+.Pricing11_Pricing11 .Content_1 .Column .Content_2 .IconRelume {
+	position: relative;
+	flex: none;
+	margin-bottom: 32px;
+	width: 48px;
+	height: 48px;
+}
+.Pricing11_Pricing11 .Content_1 .Column .Content_2 .IconRelume .Vector {
+	position: absolute;
+	left: 6px;
+	top: 4px;
+	width: 74.99996821085611%;
+	height: 83.33366711934408%;
+}
+.Pricing11_Pricing11 .Content_1 .Column .Content_2 .Price {
+	position: relative;
+	flex: none;
+	margin-bottom: 32px;
+	height: 135px;
+	align-self: stretch;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+}
+.Pricing11_Pricing11 .Content_1 .Column .Content_2 .Price .Basicplan {
+	position: relative;
+	flex: none;
+	margin-bottom: 8px;
+	width: 107px;
+	height: 28px;
+	display: flex;
+	justify-content: center;
+	text-align: center;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 20px;
+	font-weight: 700;
+	line-height: 28px;
+}
+.Pricing11_Pricing11 .Content_1 .Column .Content_2 .Price ._19mo {
+	position: relative;
+	flex: none;
+	margin-bottom: 8px;
+	width: 162px;
+	height: 67px;
+	display: flex;
+	justify-content: center;
+	text-align: center;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 20px;
+	font-weight: 700;
+	line-height: 28px;
+}
+.Pricing11_Pricing11 .Content_1 .Column .Content_2 .Price .or199yearly {
+	position: relative;
+	flex: none;
+	margin-bottom: 8px;
+	width: 109px;
+	height: 24px;
+	display: flex;
+	justify-content: center;
+	text-align: center;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 400;
+	line-height: 24px;
+}
+.Pricing11_Pricing11 .Content_1 .Column .Content_2 .Divider {
+	position: relative;
+	flex: none;
+	margin-bottom: 32px;
+	height: 0px;
+	align-self: stretch;
+	border: 1px solid rgba(55.25000050663948,55.25000050663948,55.25000050663948,1);
+}
+.Pricing11_Pricing11 .Content_1 .Column .Content_2 .Content_3 {
+	position: relative;
+	flex: none;
+	margin-bottom: 32px;
+	height: 160px;
+	align-self: stretch;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+}
+.Pricing11_Pricing11 .Content_1 .Column .Content_2 .Content_3 .Includes {
+	position: relative;
+	flex: none;
+	margin-bottom: 16px;
+	width: 71px;
+	height: 24px;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 400;
+	line-height: 24px;
+}
+.Pricing11_Pricing11 .Content_1 .Column .Content_2 .Content_3 .List {
+	position: relative;
+	flex: none;
+	margin-bottom: 16px;
+	height: 120px;
+	align-self: stretch;
+	display: flex;
+	flex-direction: column;
+	padding-top: 8px;
+	padding-bottom: 8px;
+	box-sizing: border-box;
+}
+.Pricing11_Pricing11 .Content_1 .Column .Content_2 .Content_3 .List .ListItem {
+	position: relative;
+	flex: none;
+	margin-bottom: 16px;
+	height: 24px;
+	align-self: stretch;
+	display: flex;
+	box-sizing: border-box;
+}
+.Pricing11_Pricing11 .Content_1 .Column .Content_2 .Content_3 .List .ListItem .Check {
+	position: relative;
+	flex: none;
+	margin-right: 16px;
+	width: 24px;
+	height: 24px;
+}
+.Pricing11_Pricing11 .Content_1 .Column .Content_2 .Content_3 .List .ListItem .Check .Vector_1 {
+	position: absolute;
+	left: 3.5px;
+	top: 6px;
+	width: 70.81583340962729%;
+	height: 51.298769315083824%;
+}
+.Pricing11_Pricing11 .Content_1 .Column .Content_2 .Content_3 .List .ListItem .Featuretextgoeshere {
+	position: relative;
+	flex: none;
+	margin-right: 16px;
+	width: 179px;
+	height: 24px;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 400;
+	line-height: 24px;
+}
+.Pricing11_Pricing11 .Content_1 .Column .Content_2 .Content_3 .List .ListItem_1 {
+	position: relative;
+	flex: none;
+	margin-bottom: 16px;
+	height: 24px;
+	align-self: stretch;
+	display: flex;
+	box-sizing: border-box;
+}
+.Pricing11_Pricing11 .Content_1 .Column .Content_2 .Content_3 .List .ListItem_1 .Check_1 {
+	position: relative;
+	flex: none;
+	margin-right: 16px;
+	width: 24px;
+	height: 24px;
+}
+.Pricing11_Pricing11 .Content_1 .Column .Content_2 .Content_3 .List .ListItem_1 .Check_1 .Vector_2 {
+	position: absolute;
+	left: 3.5px;
+	top: 6px;
+	width: 70.81583340962729%;
+	height: 51.298769315083824%;
+}
+.Pricing11_Pricing11 .Content_1 .Column .Content_2 .Content_3 .List .ListItem_1 .Featuretextgoeshere_1 {
+	position: relative;
+	flex: none;
+	margin-right: 16px;
+	width: 179px;
+	height: 24px;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 400;
+	line-height: 24px;
+}
+.Pricing11_Pricing11 .Content_1 .Column .Content_2 .Content_3 .List .ListItem_2 {
+	position: relative;
+	flex: none;
+	margin-bottom: 16px;
+	height: 24px;
+	align-self: stretch;
+	display: flex;
+	box-sizing: border-box;
+}
+.Pricing11_Pricing11 .Content_1 .Column .Content_2 .Content_3 .List .ListItem_2 .Check_2 {
+	position: relative;
+	flex: none;
+	margin-right: 16px;
+	width: 24px;
+	height: 24px;
+}
+.Pricing11_Pricing11 .Content_1 .Column .Content_2 .Content_3 .List .ListItem_2 .Check_2 .Vector_3 {
+	position: absolute;
+	left: 3.5px;
+	top: 6px;
+	width: 70.81583340962729%;
+	height: 51.298769315083824%;
+}
+.Pricing11_Pricing11 .Content_1 .Column .Content_2 .Content_3 .List .ListItem_2 .Featuretextgoeshere_2 {
+	position: relative;
+	flex: none;
+	margin-right: 16px;
+	width: 179px;
+	height: 24px;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 400;
+	line-height: 24px;
+}
+.Pricing11_Pricing11 .Content_1 .Column .Button {
+	position: relative;
+	flex: none;
+	height: 48px;
+	align-self: stretch;
+	display: flex;
+	padding-top: 12px;
+	padding-right: 24px;
+	padding-bottom: 12px;
+	padding-left: 24px;
+	box-sizing: border-box;
+	justify-content: center;
+	align-items: center;
+	background: rgba(55,55,55,1.00);
+	border-radius: 100px;
+	border: 1px solid rgba(55.25000050663948,55.25000050663948,55.25000050663948,1);
+}
+.Pricing11_Pricing11 .Content_1 .Column .Button .Button_1 {
+	position: relative;
+	flex: none;
+	margin-right: 8px;
+	width: 90px;
+	height: 24px;
+	color: rgba(249,248,244,1.00);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 400;
+	line-height: 24px;
+}
+.Pricing11_Pricing11 .Content_1 .Column_1 {
+	position: relative;
+	flex: none;
+	margin-right: 32px;
+	width: 496px;
+	height: 663px;
+	display: flex;
+	flex-direction: column;
+	padding-top: 32px;
+	padding-right: 32px;
+	padding-bottom: 32px;
+	padding-left: 32px;
+	box-sizing: border-box;
+	align-items: flex-end;
+	border: 1px solid rgba(55.25000050663948,55.25000050663948,55.25000050663948,1);
+	box-sizing: border-box;
+}
+.Pricing11_Pricing11 .Content_1 .Column_1 .Price_1 {
+	position: relative;
+	flex: none;
+	margin-bottom: 32px;
+	height: 519px;
+	align-self: stretch;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+	align-items: flex-end;
+}
+.Pricing11_Pricing11 .Content_1 .Column_1 .Price_1 .IconRelume_1 {
+	position: relative;
+	flex: none;
+	margin-bottom: 32px;
+	width: 48px;
+	height: 48px;
+}
+.Pricing11_Pricing11 .Content_1 .Column_1 .Price_1 .IconRelume_1 .Vector_4 {
+	position: absolute;
+	left: 6px;
+	top: 4px;
+	width: 74.99996821085611%;
+	height: 83.33366711934408%;
+}
+.Pricing11_Pricing11 .Content_1 .Column_1 .Price_1 .Price_2 {
+	position: relative;
+	flex: none;
+	margin-bottom: 32px;
+	height: 135px;
+	align-self: stretch;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+}
+.Pricing11_Pricing11 .Content_1 .Column_1 .Price_1 .Price_2 .Businessplan {
+	position: relative;
+	flex: none;
+	margin-bottom: 8px;
+	width: 143px;
+	height: 28px;
+	display: flex;
+	justify-content: center;
+	text-align: center;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 20px;
+	font-weight: 700;
+	line-height: 28px;
+}
+.Pricing11_Pricing11 .Content_1 .Column_1 .Price_1 .Price_2 ._29mo {
+	position: relative;
+	flex: none;
+	margin-bottom: 8px;
+	width: 173px;
+	height: 67px;
+	display: flex;
+	justify-content: center;
+	text-align: center;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 20px;
+	font-weight: 700;
+	line-height: 28px;
+}
+.Pricing11_Pricing11 .Content_1 .Column_1 .Price_1 .Price_2 .or299yearly {
+	position: relative;
+	flex: none;
+	margin-bottom: 8px;
+	width: 113px;
+	height: 24px;
+	display: flex;
+	justify-content: center;
+	text-align: center;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 400;
+	line-height: 24px;
+}
+.Pricing11_Pricing11 .Content_1 .Column_1 .Price_1 .Divider_1 {
+	position: relative;
+	flex: none;
+	margin-bottom: 32px;
+	height: 0px;
+	align-self: stretch;
+	border: 1px solid rgba(55.25000050663948,55.25000050663948,55.25000050663948,1);
+}
+.Pricing11_Pricing11 .Content_1 .Column_1 .Price_1 .Content_4 {
+	position: relative;
+	flex: none;
+	margin-bottom: 32px;
+	height: 240px;
+	align-self: stretch;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+}
+.Pricing11_Pricing11 .Content_1 .Column_1 .Price_1 .Content_4 .Includes_1 {
+	position: relative;
+	flex: none;
+	margin-bottom: 16px;
+	width: 71px;
+	height: 24px;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 400;
+	line-height: 24px;
+}
+.Pricing11_Pricing11 .Content_1 .Column_1 .Price_1 .Content_4 .List_1 {
+	position: relative;
+	flex: none;
+	margin-bottom: 16px;
+	height: 200px;
+	align-self: stretch;
+	display: flex;
+	flex-direction: column;
+	padding-top: 8px;
+	padding-bottom: 8px;
+	box-sizing: border-box;
+}
+.Pricing11_Pricing11 .Content_1 .Column_1 .Price_1 .Content_4 .List_1 .ListItem_3 {
+	position: relative;
+	flex: none;
+	margin-bottom: 16px;
+	height: 24px;
+	align-self: stretch;
+	display: flex;
+	box-sizing: border-box;
+}
+.Pricing11_Pricing11 .Content_1 .Column_1 .Price_1 .Content_4 .List_1 .ListItem_3 .Check_3 {
+	position: relative;
+	flex: none;
+	margin-right: 16px;
+	width: 24px;
+	height: 24px;
+}
+.Pricing11_Pricing11 .Content_1 .Column_1 .Price_1 .Content_4 .List_1 .ListItem_3 .Check_3 .Vector_5 {
+	position: absolute;
+	left: 3.5px;
+	top: 6px;
+	width: 70.81583340962729%;
+	height: 51.298769315083824%;
+}
+.Pricing11_Pricing11 .Content_1 .Column_1 .Price_1 .Content_4 .List_1 .ListItem_3 .Featuretextgoeshere_3 {
+	position: relative;
+	flex: none;
+	margin-right: 16px;
+	width: 179px;
+	height: 24px;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 400;
+	line-height: 24px;
+}
+.Pricing11_Pricing11 .Content_1 .Column_1 .Price_1 .Content_4 .List_1 .ListItem_4 {
+	position: relative;
+	flex: none;
+	margin-bottom: 16px;
+	height: 24px;
+	align-self: stretch;
+	display: flex;
+	box-sizing: border-box;
+}
+.Pricing11_Pricing11 .Content_1 .Column_1 .Price_1 .Content_4 .List_1 .ListItem_4 .Check_4 {
+	position: relative;
+	flex: none;
+	margin-right: 16px;
+	width: 24px;
+	height: 24px;
+}
+.Pricing11_Pricing11 .Content_1 .Column_1 .Price_1 .Content_4 .List_1 .ListItem_4 .Check_4 .Vector_6 {
+	position: absolute;
+	left: 3.5px;
+	top: 6px;
+	width: 70.81583340962729%;
+	height: 51.298769315083824%;
+}
+.Pricing11_Pricing11 .Content_1 .Column_1 .Price_1 .Content_4 .List_1 .ListItem_4 .Featuretextgoeshere_4 {
+	position: relative;
+	flex: none;
+	margin-right: 16px;
+	width: 179px;
+	height: 24px;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 400;
+	line-height: 24px;
+}
+.Pricing11_Pricing11 .Content_1 .Column_1 .Price_1 .Content_4 .List_1 .ListItem_5 {
+	position: relative;
+	flex: none;
+	margin-bottom: 16px;
+	height: 24px;
+	align-self: stretch;
+	display: flex;
+	box-sizing: border-box;
+}
+.Pricing11_Pricing11 .Content_1 .Column_1 .Price_1 .Content_4 .List_1 .ListItem_5 .Check_5 {
+	position: relative;
+	flex: none;
+	margin-right: 16px;
+	width: 24px;
+	height: 24px;
+}
+.Pricing11_Pricing11 .Content_1 .Column_1 .Price_1 .Content_4 .List_1 .ListItem_5 .Check_5 .Vector_7 {
+	position: absolute;
+	left: 3.5px;
+	top: 6px;
+	width: 70.81583340962729%;
+	height: 51.298769315083824%;
+}
+.Pricing11_Pricing11 .Content_1 .Column_1 .Price_1 .Content_4 .List_1 .ListItem_5 .Featuretextgoeshere_5 {
+	position: relative;
+	flex: none;
+	margin-right: 16px;
+	width: 179px;
+	height: 24px;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 400;
+	line-height: 24px;
+}
+.Pricing11_Pricing11 .Content_1 .Column_1 .Price_1 .Content_4 .List_1 .ListItem_6 {
+	position: relative;
+	flex: none;
+	margin-bottom: 16px;
+	height: 24px;
+	align-self: stretch;
+	display: flex;
+	box-sizing: border-box;
+}
+.Pricing11_Pricing11 .Content_1 .Column_1 .Price_1 .Content_4 .List_1 .ListItem_6 .Check_6 {
+	position: relative;
+	flex: none;
+	margin-right: 16px;
+	width: 24px;
+	height: 24px;
+}
+.Pricing11_Pricing11 .Content_1 .Column_1 .Price_1 .Content_4 .List_1 .ListItem_6 .Check_6 .Vector_8 {
+	position: absolute;
+	left: 3.5px;
+	top: 6px;
+	width: 70.81583340962729%;
+	height: 51.298769315083824%;
+}
+.Pricing11_Pricing11 .Content_1 .Column_1 .Price_1 .Content_4 .List_1 .ListItem_6 .Featuretextgoeshere_6 {
+	position: relative;
+	flex: none;
+	margin-right: 16px;
+	width: 179px;
+	height: 24px;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 400;
+	line-height: 24px;
+}
+.Pricing11_Pricing11 .Content_1 .Column_1 .Price_1 .Content_4 .List_1 .ListItem_7 {
+	position: relative;
+	flex: none;
+	margin-bottom: 16px;
+	height: 24px;
+	align-self: stretch;
+	display: flex;
+	box-sizing: border-box;
+}
+.Pricing11_Pricing11 .Content_1 .Column_1 .Price_1 .Content_4 .List_1 .ListItem_7 .Check_7 {
+	position: relative;
+	flex: none;
+	margin-right: 16px;
+	width: 24px;
+	height: 24px;
+}
+.Pricing11_Pricing11 .Content_1 .Column_1 .Price_1 .Content_4 .List_1 .ListItem_7 .Check_7 .Vector_9 {
+	position: absolute;
+	left: 3.5px;
+	top: 6px;
+	width: 70.81583340962729%;
+	height: 51.298769315083824%;
+}
+.Pricing11_Pricing11 .Content_1 .Column_1 .Price_1 .Content_4 .List_1 .ListItem_7 .Featuretextgoeshere_7 {
+	position: relative;
+	flex: none;
+	margin-right: 16px;
+	width: 179px;
+	height: 24px;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 400;
+	line-height: 24px;
+}
+.Pricing11_Pricing11 .Content_1 .Column_1 .Button_2 {
+	position: relative;
+	flex: none;
+	margin-bottom: 32px;
+	height: 48px;
+	align-self: stretch;
+	display: flex;
+	padding-top: 12px;
+	padding-right: 24px;
+	padding-bottom: 12px;
+	padding-left: 24px;
+	box-sizing: border-box;
+	justify-content: center;
+	align-items: center;
+	background: rgba(55,55,55,1.00);
+	border-radius: 100px;
+	border: 1px solid rgba(55.25000050663948,55.25000050663948,55.25000050663948,1);
+}
+.Pricing11_Pricing11 .Content_1 .Column_1 .Button_2 .Button_3 {
+	position: relative;
+	flex: none;
+	margin-right: 8px;
+	width: 90px;
+	height: 24px;
+	color: rgba(249,248,244,1.00);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 400;
+	line-height: 24px;
+}

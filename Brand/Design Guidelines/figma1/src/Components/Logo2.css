@@ -1,0 +1,196 @@
+
+.Logo2_Logo2 {
+	position: relative;
+	left: 0px;
+	top: 0px;
+	margin: auto;
+	width: 100%;
+	height: 100vh;
+	overflow: auto;
+	display: flex;
+	padding-top: 80px;
+	padding-right: 64px;
+	padding-bottom: 80px;
+	padding-left: 64px;
+	box-sizing: border-box;
+	justify-content: center;
+	align-items: center;
+	background: rgba(249,248,244,1.00);
+}
+.Logo2_Logo2 .Usedbytheworldsmostaveragecompanies {
+	position: relative;
+	flex: none;
+	margin-right: 64px;
+	width: 320px;
+	height: 68px;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 24px;
+	font-weight: 700;
+	line-height: 33.599998474121094px;
+}
+.Logo2_Logo2 .Content {
+	position: relative;
+	flex: none;
+	margin-right: 64px;
+	width: 928px;
+	height: 56px;
+	display: flex;
+	box-sizing: border-box;
+	justify-content: flex-end;
+	align-items: center;
+}
+.Logo2_Logo2 .Content .WebflowBlack {
+	position: relative;
+	flex: none;
+	margin-right: 32px;
+	width: 120px;
+	height: 48px;
+}
+.Logo2_Logo2 .Content .WebflowBlack .Vector {
+	position: absolute;
+	left: 3px;
+	top: 9.75px;
+	width: 95%;
+	height: 59.74609057108561%;
+}
+.Logo2_Logo2 .Content .RelumeBlack {
+	position: relative;
+	flex: none;
+	margin-right: 32px;
+	width: 140px;
+	height: 56px;
+}
+.Logo2_Logo2 .Content .RelumeBlack .Vector_1 {
+	position: absolute;
+	left: 49.615234375px;
+	top: 18.5791015625px;
+	width: 10.590250832693918%;
+	height: 32.97922270638602%;
+}
+.Logo2_Logo2 .Content .RelumeBlack .Vector_2 {
+	position: absolute;
+	left: 64.52734375px;
+	top: 23.228515625px;
+	width: 9.667810712541852%;
+	height: 25.18406254904611%;
+}
+.Logo2_Logo2 .Content .RelumeBlack .Vector_3 {
+	position: absolute;
+	left: 79.8427734375px;
+	top: 17.416748046875px;
+	width: 2.656811305454799%;
+	height: 35.0548471723284%;
+}
+.Logo2_Logo2 .Content .RelumeBlack .Vector_4 {
+	position: absolute;
+	left: 86.1005859375px;
+	top: 23.5384521484375px;
+	width: 9.003372192382812%;
+	height: 24.63062150137765%;
+}
+.Logo2_Logo2 .Content .RelumeBlack .Vector_5 {
+	position: absolute;
+	left: 101.244140625px;
+	top: 23.228515625px;
+	width: 14.741875784737724%;
+	height: 24.67672143663679%;
+}
+.Logo2_Logo2 .Content .RelumeBlack .Vector_6 {
+	position: absolute;
+	left: 123.48046875px;
+	top: 23.228515625px;
+	width: 9.66813223702567%;
+	height: 25.18406254904611%;
+}
+.Logo2_Logo2 .Content .RelumeBlack .Vector_7 {
+	position: absolute;
+	left: 3.5px;
+	top: 10.5px;
+	width: 23.062373570033483%;
+	height: 64.06246594020298%;
+}
+.Logo2_Logo2 .Content .WebflowBlack_1 {
+	position: relative;
+	flex: none;
+	margin-right: 32px;
+	width: 120px;
+	height: 48px;
+}
+.Logo2_Logo2 .Content .WebflowBlack_1 .Vector_8 {
+	position: absolute;
+	left: 3px;
+	top: 9.75px;
+	width: 95%;
+	height: 59.74609057108561%;
+}
+.Logo2_Logo2 .Content .RelumeBlack_1 {
+	position: relative;
+	flex: none;
+	margin-right: 32px;
+	width: 140px;
+	height: 56px;
+}
+.Logo2_Logo2 .Content .RelumeBlack_1 .Vector_9 {
+	position: absolute;
+	left: 49.615234375px;
+	top: 18.5791015625px;
+	width: 10.590250832693918%;
+	height: 32.97922270638602%;
+}
+.Logo2_Logo2 .Content .RelumeBlack_1 .Vector_10 {
+	position: absolute;
+	left: 64.52734375px;
+	top: 23.228515625px;
+	width: 9.667810712541852%;
+	height: 25.18406254904611%;
+}
+.Logo2_Logo2 .Content .RelumeBlack_1 .Vector_11 {
+	position: absolute;
+	left: 79.8427734375px;
+	top: 17.416748046875px;
+	width: 2.656811305454799%;
+	height: 35.0548471723284%;
+}
+.Logo2_Logo2 .Content .RelumeBlack_1 .Vector_12 {
+	position: absolute;
+	left: 86.1005859375px;
+	top: 23.5384521484375px;
+	width: 9.003372192382812%;
+	height: 24.63062150137765%;
+}
+.Logo2_Logo2 .Content .RelumeBlack_1 .Vector_13 {
+	position: absolute;
+	left: 101.244140625px;
+	top: 23.228515625px;
+	width: 14.741875784737724%;
+	height: 24.67672143663679%;
+}
+.Logo2_Logo2 .Content .RelumeBlack_1 .Vector_14 {
+	position: absolute;
+	left: 123.48046875px;
+	top: 23.228515625px;
+	width: 9.66813223702567%;
+	height: 25.18406254904611%;
+}
+.Logo2_Logo2 .Content .RelumeBlack_1 .Vector_15 {
+	position: absolute;
+	left: 3.5px;
+	top: 10.5px;
+	width: 23.062373570033483%;
+	height: 64.06246594020298%;
+}
+.Logo2_Logo2 .Content .WebflowBlack_2 {
+	position: relative;
+	flex: none;
+	margin-right: 32px;
+	width: 120px;
+	height: 48px;
+}
+.Logo2_Logo2 .Content .WebflowBlack_2 .Vector_16 {
+	position: absolute;
+	left: 3px;
+	top: 9.75px;
+	width: 95%;
+	height: 59.74609057108561%;
+}

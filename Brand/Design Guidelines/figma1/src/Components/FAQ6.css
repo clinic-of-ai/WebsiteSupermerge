@@ -1,0 +1,306 @@
+
+.FAQ6_FAQ6 {
+	position: relative;
+	left: 0px;
+	top: 0px;
+	margin: auto;
+	width: 100%;
+	height: 100vh;
+	overflow: auto;
+	display: flex;
+	padding-top: 112px;
+	padding-right: 64px;
+	padding-bottom: 112px;
+	padding-left: 64px;
+	box-sizing: border-box;
+	justify-content: center;
+	background: rgba(249,248,244,1.00);
+}
+.FAQ6_FAQ6 .SectionTitle {
+	position: relative;
+	flex: none;
+	margin-right: 80px;
+	width: 500px;
+	height: 208px;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+}
+.FAQ6_FAQ6 .SectionTitle .FAQs {
+	position: relative;
+	flex: none;
+	margin-bottom: 24px;
+	height: 58px;
+	align-self: stretch;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 48px;
+	font-weight: 700;
+	line-height: 57.60000228881836px;
+}
+.FAQ6_FAQ6 .SectionTitle .LoremipsumdolorsitametconsecteturadipiscingelitSuspendissevariusenimineroselementumtristique {
+	position: relative;
+	flex: none;
+	margin-bottom: 24px;
+	height: 54px;
+	align-self: stretch;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 18px;
+	font-weight: 400;
+	line-height: 27px;
+}
+.FAQ6_FAQ6 .SectionTitle .Button {
+	position: relative;
+	flex: none;
+	margin-bottom: 24px;
+	width: 114px;
+	height: 48px;
+	display: flex;
+	padding-top: 12px;
+	padding-right: 24px;
+	padding-bottom: 12px;
+	padding-left: 24px;
+	box-sizing: border-box;
+	justify-content: center;
+	align-items: center;
+	border-radius: 100px;
+	border: 1px solid rgba(55.25000050663948,55.25000050663948,55.25000050663948,1);
+}
+.FAQ6_FAQ6 .SectionTitle .Button .Button_1 {
+	position: relative;
+	flex: none;
+	margin-right: 8px;
+	width: 66px;
+	height: 24px;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 16px;
+	font-weight: 400;
+	line-height: 24px;
+}
+.FAQ6_FAQ6 .Accordion {
+	position: relative;
+	flex: none;
+	margin-right: 80px;
+	width: 732px;
+	height: 424px;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+}
+.FAQ6_FAQ6 .Accordion .AccordionItem {
+	position: relative;
+	flex: none;
+	margin-bottom: 16px;
+	height: 72px;
+	align-self: stretch;
+	display: flex;
+	padding-top: 20px;
+	padding-right: 24px;
+	padding-bottom: 20px;
+	padding-left: 24px;
+	box-sizing: border-box;
+	justify-content: center;
+	align-items: center;
+	border: 1px solid rgba(55.25000050663948,55.25000050663948,55.25000050663948,1);
+	box-sizing: border-box;
+}
+.FAQ6_FAQ6 .Accordion .AccordionItem .Questiontextgoeshere {
+	position: relative;
+	flex: none;
+	margin-right: NaNpx;
+	width: 100%;
+	height: 27px;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 18px;
+	font-weight: 700;
+	line-height: 27px;
+}
+.FAQ6_FAQ6 .Accordion .AccordionItem .Plus {
+	position: relative;
+	flex: none;
+	margin-right: NaNpx;
+	width: 32px;
+	height: 32px;
+}
+.FAQ6_FAQ6 .Accordion .AccordionItem .Plus .Vector {
+	position: absolute;
+	left: 6.6669921875px;
+	top: 6.6669921875px;
+	width: 58.33321809768677%;
+	height: 58.333247900009155%;
+}
+.FAQ6_FAQ6 .Accordion .AccordionItem_1 {
+	position: relative;
+	flex: none;
+	margin-bottom: 16px;
+	height: 72px;
+	align-self: stretch;
+	display: flex;
+	padding-top: 20px;
+	padding-right: 24px;
+	padding-bottom: 20px;
+	padding-left: 24px;
+	box-sizing: border-box;
+	justify-content: center;
+	align-items: center;
+	border: 1px solid rgba(55.25000050663948,55.25000050663948,55.25000050663948,1);
+	box-sizing: border-box;
+}
+.FAQ6_FAQ6 .Accordion .AccordionItem_1 .Questiontextgoeshere_1 {
+	position: relative;
+	flex: none;
+	margin-right: NaNpx;
+	width: 100%;
+	height: 27px;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 18px;
+	font-weight: 700;
+	line-height: 27px;
+}
+.FAQ6_FAQ6 .Accordion .AccordionItem_1 .Plus_1 {
+	position: relative;
+	flex: none;
+	margin-right: NaNpx;
+	width: 32px;
+	height: 32px;
+}
+.FAQ6_FAQ6 .Accordion .AccordionItem_1 .Plus_1 .Vector_1 {
+	position: absolute;
+	left: 6.6669921875px;
+	top: 6.6669921875px;
+	width: 58.33321809768677%;
+	height: 58.333247900009155%;
+}
+.FAQ6_FAQ6 .Accordion .AccordionItem_2 {
+	position: relative;
+	flex: none;
+	margin-bottom: 16px;
+	height: 72px;
+	align-self: stretch;
+	display: flex;
+	padding-top: 20px;
+	padding-right: 24px;
+	padding-bottom: 20px;
+	padding-left: 24px;
+	box-sizing: border-box;
+	justify-content: center;
+	align-items: center;
+	border: 1px solid rgba(55.25000050663948,55.25000050663948,55.25000050663948,1);
+	box-sizing: border-box;
+}
+.FAQ6_FAQ6 .Accordion .AccordionItem_2 .Questiontextgoeshere_2 {
+	position: relative;
+	flex: none;
+	margin-right: NaNpx;
+	width: 100%;
+	height: 27px;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 18px;
+	font-weight: 700;
+	line-height: 27px;
+}
+.FAQ6_FAQ6 .Accordion .AccordionItem_2 .Plus_2 {
+	position: relative;
+	flex: none;
+	margin-right: NaNpx;
+	width: 32px;
+	height: 32px;
+}
+.FAQ6_FAQ6 .Accordion .AccordionItem_2 .Plus_2 .Vector_2 {
+	position: absolute;
+	left: 6.6669921875px;
+	top: 6.6669921875px;
+	width: 58.33321809768677%;
+	height: 58.333247900009155%;
+}
+.FAQ6_FAQ6 .Accordion .AccordionItem_3 {
+	position: relative;
+	flex: none;
+	margin-bottom: 16px;
+	height: 72px;
+	align-self: stretch;
+	display: flex;
+	padding-top: 20px;
+	padding-right: 24px;
+	padding-bottom: 20px;
+	padding-left: 24px;
+	box-sizing: border-box;
+	justify-content: center;
+	align-items: center;
+	border: 1px solid rgba(55.25000050663948,55.25000050663948,55.25000050663948,1);
+	box-sizing: border-box;
+}
+.FAQ6_FAQ6 .Accordion .AccordionItem_3 .Questiontextgoeshere_3 {
+	position: relative;
+	flex: none;
+	margin-right: NaNpx;
+	width: 100%;
+	height: 27px;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 18px;
+	font-weight: 700;
+	line-height: 27px;
+}
+.FAQ6_FAQ6 .Accordion .AccordionItem_3 .Plus_3 {
+	position: relative;
+	flex: none;
+	margin-right: NaNpx;
+	width: 32px;
+	height: 32px;
+}
+.FAQ6_FAQ6 .Accordion .AccordionItem_3 .Plus_3 .Vector_3 {
+	position: absolute;
+	left: 6.6669921875px;
+	top: 6.6669921875px;
+	width: 58.33321809768677%;
+	height: 58.333247900009155%;
+}
+.FAQ6_FAQ6 .Accordion .AccordionItem_4 {
+	position: relative;
+	flex: none;
+	margin-bottom: 16px;
+	height: 72px;
+	align-self: stretch;
+	display: flex;
+	padding-top: 20px;
+	padding-right: 24px;
+	padding-bottom: 20px;
+	padding-left: 24px;
+	box-sizing: border-box;
+	justify-content: center;
+	align-items: center;
+	border: 1px solid rgba(55.25000050663948,55.25000050663948,55.25000050663948,1);
+	box-sizing: border-box;
+}
+.FAQ6_FAQ6 .Accordion .AccordionItem_4 .Questiontextgoeshere_4 {
+	position: relative;
+	flex: none;
+	margin-right: NaNpx;
+	width: 100%;
+	height: 27px;
+	color: rgba(55,55,55,1.00);
+	font-family: Poppins;
+	font-size: 18px;
+	font-weight: 700;
+	line-height: 27px;
+}
+.FAQ6_FAQ6 .Accordion .AccordionItem_4 .Plus_4 {
+	position: relative;
+	flex: none;
+	margin-right: NaNpx;
+	width: 32px;
+	height: 32px;
+}
+.FAQ6_FAQ6 .Accordion .AccordionItem_4 .Plus_4 .Vector_4 {
+	position: absolute;
+	left: 6.6669921875px;
+	top: 6.6669921875px;
+	width: 58.33321809768677%;
+	height: 58.333247900009155%;
+}
