@@ -11,8 +11,8 @@ import { Analytics } from "@vercel/analytics/react";
 import LayoutContent from "./LayoutContent";
 
 export const metadata: Metadata = {
-  title: "Clinic of AI",
-  description: "AI-powered solutions for modern businesses",
+  title: "NovaHuman",
+  description: "Forward Deployed AI Engineers and Solutions by Philippe Kung",
 };
 
 type RootLayoutProps = Readonly<{
