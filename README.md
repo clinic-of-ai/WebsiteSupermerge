@@ -57,3 +57,7 @@ The website is centered around Philippe Kung (Datakult) as the brand, focusing o
 - Contact and About sections
 
 This repository is designed to provide Devin 2.0 with comprehensive context for making informed decisions on merging, branding, and development.
+
+## OctoCode MCP Integration
+
+This repository now includes OctoCode MCP integration for AI-powered code analysis and research. See `OCTOCODE_SETUP.md` for configuration details.
